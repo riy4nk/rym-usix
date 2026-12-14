@@ -4,8 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       blazify_zip_url:
-        description: HTTPS URL to the Blazify project ZIP archive
+        description: Blazify source ZIP URL (default: upstream main)
         required: true
+        default: https://github.com/rajendra7169/blazify/archive/refs/heads/main.zip
         type: string
       target_branch:
         description: Existing destination branch
@@ -47,8 +48,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/blazify/unpacked"
-          curl --fail --location --silent --show-error "$ZIP_URL" \
-            --output "$RUNNER_TEMP/blazify/source.zip"
+          curl --fail --location --silent --show-error "$ZIP_URL" --output "$RUNNER_TEMP/blazify/source.zip"
           unzip -q "$RUNNER_TEMP/blazify/source.zip" -d "$RUNNER_TEMP/blazify/unpacked"
           shopt -s dotglob nullglob
           entries=("$RUNNER_TEMP/blazify/unpacked"/*)
@@ -62,49 +62,51 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          rsync -a --exclude='.git/' --exclude='.github/' --exclude='README.md' \
-            "$SOURCE_DIR"/ "$GITHUB_WORKSPACE"/
+          rsync -a --exclude='.git/' --exclude='.github/' --exclude='README.md' "$SOURCE_DIR"/ "$GITHUB_WORKSPACE"/
 
       - name: Write rymusix project README
         shell: bash
         env:
-          ZIP_URL: ${{ inputs.blazify_zip_url }}
           TARGET_BRANCH: ${{ inputs.target_branch }}
+          ZIP_URL: ${{ inputs.blazify_zip_url }}
         run: |
           cat > README.md <<EOF
           # rymusix
 
-          **rym-usix** adalah aplikasi pemutar musik Android. Branch `$TARGET_BRANCH` digunakan untuk mengembangkan versi baru rymusix berdasarkan source project yang diimpor dari arsip ZIP Blazify.
+          **rym-usix** adalah aplikasi pemutar musik Android yang dikembangkan dari source project [Blazify](https://github.com/rajendra7169/blazify). Branch `$TARGET_BRANCH` menjadi ruang pengembangan versi rymusix.
+
+          ## Sumber dan lisensi
+
+          - Source: https://github.com/rajendra7169/blazify
+          - Arsip: $ZIP_URL
+          - Lisensi upstream: GNU GPL-3.0
+          - File `LICENSE` dan `NOTICE` dari upstream dipertahankan. Perubahan dan distribusi harus tetap mematuhi GPL-3.0 serta mencantumkan atribusi dan pemberitahuan yang diwajibkan.
 
           ## Alur kerja
 
-          1. Siapkan URL HTTPS arsip ZIP project dari Blazify.
-          2. Jalankan workflow **Import Blazify ZIP to rymusix branch** melalui tab **Actions**.
-          3. Masukkan URL ZIP dan pilih branch tujuan (default: `rymusix-v2`).
-          4. GitHub Actions mengunduh dan mengekstrak arsip, lalu menyalin source ke branch tujuan tanpa menimpa workflow dan README pengelola.
-          5. Lakukan modifikasi, penyesuaian identitas aplikasi, fitur, dan versi rymusix pada branch tersebut.
-          6. Build dan uji aplikasi sebelum membuat Pull Request untuk menggabungkan perubahan.
+          1. Jalankan workflow **Import Blazify ZIP to rymusix branch** dari tab Actions.
+          2. Gunakan URL ZIP Blazify (default mengarah ke branch upstream `main`).
+          3. Pilih branch tujuan `rymusix-v2`.
+          4. GitHub Actions mengunduh dan mengekstrak ZIP, lalu mengimpor source tanpa mengganti workflow dan README pengelola.
+          5. Modifikasi identitas aplikasi, package ID, tampilan, fitur, dan versi untuk rymusix.
+          6. Build dan uji aplikasi. Setelah siap, ajukan Pull Request ke `main`.
 
-          ## Identitas commit otomatis
+          ## Identitas commit
 
-          Commit yang dibuat oleh workflow menggunakan:
-          - **Nama:** riy4nk
-          - **Email:** aryaagusti30@gmail.com
+          Workflow mengatur Git author/committer menjadi:
+          - Nama: **riy4nk**
+          - Email: **aryaagusti30@gmail.com**
 
-          Workflow mengatur identitas Git secara eksplisit agar commit hasil impor tercatat sebagai commit pengguna, bukan `github-actions[bot]`. Ini mengatur metadata author/committer; pastikan email tersebut terverifikasi pada akun GitHub agar kontribusi terhubung ke profil.
+          Email harus terverifikasi pada akun GitHub agar kontribusi ditautkan ke profil. Identitas metadata commit bukan pengganti tanda tangan commit (signature).
 
           ## Branch
 
-          - `main`: branch utama, dijaga terpisah dari proses impor dan modifikasi.
-          - `rymusix-v2`: branch pengembangan versi baru hasil impor Blazify.
-
-          ## Catatan sumber
-
-          Arsip diimpor dari URL yang diberikan saat workflow dijalankan. Pastikan sumber ZIP memang milik atau boleh digunakan oleh proyek ini, dan tinjau dependensi serta lisensinya sebelum distribusi.
+          - `main`: dokumentasi dan konfigurasi workflow.
+          - `rymusix-v2`: source Blazify yang akan dimodifikasi menjadi rymusix versi baru.
 
           ## Build dan pengujian
 
-          Instruksi build, versi Android SDK, dependensi, dan prosedur pengujian akan disesuaikan setelah struktur source hasil impor diperiksa.
+          Instruksi build final akan disesuaikan setelah source diimpor dan struktur proyek diverifikasi.
           EOF
 
       - name: Commit and push as riy4nk
