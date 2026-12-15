@@ -127,7 +127,7 @@ def main(tag):
     }
     out = SITE / "public/rym-usix/home.json"
     out.write_text(json.dumps(home, indent=2, ensure_ascii=False) + "\n")
-    git = ["git", "-C", str(SITE), "-c", "user.name=Rajendra Pandey",
+    git = ["git", "-C", str(SITE), "-c", "user.name=Riyank Azis",
            "-c", "user.email=rajendrapandey199971@gmail.com"]
     subprocess.run(git + ["add", "public/rym-usix/home.json"], check=True)
     if subprocess.run(git + ["diff", "--cached", "--quiet"]).returncode:

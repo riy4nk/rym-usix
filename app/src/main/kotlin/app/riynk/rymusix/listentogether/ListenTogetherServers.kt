@@ -28,7 +28,7 @@ object ListenTogetherServers {
             "name": "rymusix",
             "url": "wss://rymusix-together.onrender.com/ws",
             "location": "Singapore",
-            "operator": "Rajendra Pandey"
+            "operator": "Riyank Azis"
           },
           {
             "name": "The Meowery",

@@ -582,7 +582,6 @@ fun AccountSettings(
 
             Spacer(Modifier.height(18.dp))
 
-            app.riynk.rymusix.ui.component.DeveloperApps()
 
             Spacer(Modifier.height(10.dp))
 
