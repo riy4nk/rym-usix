@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
   workflow_run:
     workflows:
-      - "Import and rebrand source for rymusix-v3"
+      - "Import and rebrand source for main"
     types:
       - completed
 
