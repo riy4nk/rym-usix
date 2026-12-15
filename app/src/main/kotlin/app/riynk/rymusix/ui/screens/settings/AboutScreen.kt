@@ -210,8 +210,6 @@ fun AboutScreen(
 
                 Spacer(Modifier.height(22.dp))
 
-                app.riynk.rymusix.ui.component.DeveloperApps()
-
                 Spacer(Modifier.height(22.dp))
 
                 Button(
