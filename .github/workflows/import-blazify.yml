@@ -1,4 +1,4 @@
-name: Import and rebrand source for rymusix-v3
+name: Import and rebrand source for main
 
 on:
   push:
@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: blazify-import-rymusix-v3
+  group: blazify-import-main
   cancel-in-progress: false
 
 jobs:
@@ -19,7 +19,7 @@ jobs:
       - name: Checkout destination branch
         uses: actions/checkout@v4
         with:
-          ref: rymusix-v3
+          ref: main
           fetch-depth: 0
 
       - name: Download and replace project files
@@ -280,8 +280,8 @@ jobs:
                   updated = updated.replace("blaze", "rymusix")
                   updated = updated.replace("https://www.instagram.com/raja.indra7169", "https://www.instagram.com/riy4nk")
                   updated = updated.replace("https://www.github.com/riy4nk/", "https://github.com/riy4nk")
-                  updated = updated.replace("/blob/main/ROADMAP.md", "/blob/rymusix-v3/ROADMAP.md")
-                  updated = updated.replace("/blob/main/LICENSE", "/blob/rymusix-v3/LICENSE")
+                  updated = updated.replace("/blob/main/ROADMAP.md", "/blob/main/ROADMAP.md")
+                  updated = updated.replace("/blob/main/LICENSE", "/blob/main/LICENSE")
                   updated = updated.replace("One developer, Riyank Azis, in Kathmandu, Nepal.", "Maintained by Riyank Azis.")
                   updated = updated.replace("It is made by one developer, Riyank Azis, in Kathmandu, Nepal.", "It is maintained by Riyank Azis.")
               if docs in path.parents and path.suffix.lower() == ".html":
@@ -479,7 +479,7 @@ jobs:
               s = s.replace('https://www.rajendrapandey.info.np/', 'https://riy4nk.github.io/rym-usix/')
               s = s.replace('https://github.com/rajendra7169', 'https://github.com/riy4nk')
               s = s.replace('https://github.com/riy4nk/rymusix', 'https://github.com/riy4nk/rym-usix')
-              s = s.replace('https://github.com/riy4nk/rym-usix/blob/main/LICENSE', 'https://github.com/riy4nk/rym-usix/blob/rymusix-v3/LICENSE')
+              s = s.replace('https://github.com/riy4nk/rym-usix/blob/main/LICENSE', 'https://github.com/riy4nk/rym-usix/blob/main/LICENSE')
               s = s.replace('https://www.instagram.com/raja.indra7169', 'https://www.instagram.com/riy4nk')
               s = s.replace('https://github.com/riy4nk.png', 'https://avatars.githubusercontent.com/u/353579729?v=4')
               s = s.replace("Rajendra Pandey", "Riyank Azis")
@@ -652,4 +652,4 @@ jobs:
             exit 0
           fi
           git commit -m "feat: complete rymusix identity migration"
-          git push --force origin HEAD:refs/heads/rymusix-v3
+          git push --force origin HEAD:refs/heads/main
