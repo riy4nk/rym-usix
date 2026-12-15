@@ -39,6 +39,17 @@ Workflow: [Import Blazify ZIP to rymusix branch](https://github.com/riy4nk/rym-u
 
 Workflow impor menyinkronkan source upstream ke branch target. Jalankan ulang workflow impor sebelum modifikasi lokal dianggap final, karena sinkronisasi dapat mengganti file pada branch target sesuai isi ZIP upstream.
 
+## Website dan deep link
+
+Website proyek diarahkan ke GitHub Pages pada repository ini:
+
+- **URL:** https://riy4nk.github.io/rym-usix/
+- **Sumber website:** folder `docs/` pada branch `rymusix-v3`
+- **Deployment:** workflow [Deploy rymusix website](.github/workflows/deploy-pages.yml)
+- **Deep link:** host `riy4nk.github.io` dengan path `/rym-usix/...`
+
+Workflow deployment menyalin folder `docs/` dari branch source dan menerbitkannya melalui GitHub Pages. Pastikan GitHub Pages repository menggunakan **GitHub Actions** sebagai deployment source.
+
 ## Identitas commit workflow
 
 Workflow mengatur identitas Git sebagai:
