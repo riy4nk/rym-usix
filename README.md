@@ -48,7 +48,7 @@ Website proyek diarahkan ke GitHub Pages pada repository ini:
 - **Deployment:** workflow [Deploy rymusix website](.github/workflows/deploy-pages.yml)
 - **Deep link:** host `riy4nk.github.io` dengan path `/rym-usix/...`
 
-Workflow deployment menyalin folder `docs/` dari branch source dan menerbitkannya melalui GitHub Pages. Pastikan GitHub Pages repository menggunakan **GitHub Actions** sebagai deployment source.
+Workflow deployment menyalin folder `docs/` dari branch source dan menerbitkannya melalui GitHub Pages. Aktifkan **Settings → Pages → Build and deployment → Source: GitHub Actions** pada repository sebelum deployment pertama. Workflow sudah disiapkan; eksekusi pertama terhenti karena Pages belum diaktifkan.
 
 ## Identitas commit workflow
 
@@ -63,10 +63,10 @@ Email harus diverifikasi pada akun GitHub agar commit dapat dikaitkan dengan pro
 
 - [x] Source Blazify diimpor ke `rymusix-v3`.
 - [x] README source upstream tersedia pada branch hasil impor.
-- [ ] Rebranding seluruh nama aplikasi menjadi rymusix/rym-usix.
-- [ ] Migrasi package ID ke `app.riynk.rymusix` di seluruh konfigurasi aplikasi.
-- [ ] Verifikasi build dan instalasi menggunakan identitas aplikasi baru.
-- [ ] Tinjau perubahan dan integrasikan hasil yang siap ke `main`.
+- [x] Rebranding nama aplikasi menjadi rymusix/rym-usix.
+- [x] Migrasi package ID dan namespace ke `app.riynk.rymusix` pada source dan konfigurasi utama.
+- [ ] Verifikasi build dan instalasi APK (belum lulus; dependency Hilt upstream gagal di-resolve pada runner).
+- [ ] Tinjau hasil akhir dan integrasikan source yang siap ke `main`.
 
 Status daftar ini adalah catatan alur kerja; item modifikasi hanya ditandai selesai setelah perubahan source dan hasil build diverifikasi.
 
