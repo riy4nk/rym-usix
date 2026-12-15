@@ -45,9 +45,9 @@ class PlaylistLinkTest {
     fun `links that are not ours are left alone`() {
         listOf(
             "https://music.youtube.com/playlist?list=RDCLAK5uy",
-            "https://riy4nk.github.io/rymusix/listen#abc",
-            "https://riy4nk.github.io/rymusix/playlist",
-            "https://riy4nk.github.io/rymusix/playlist#2.abc.def",
+            "https://riy4nk.github.io/rym-usix/listen#abc",
+            "https://riy4nk.github.io/rym-usix/playlist",
+            "https://riy4nk.github.io/rym-usix/playlist#2.abc.def",
         ).forEach { assertNull(it, PlaylistLink.parse(Uri.parse(it))) }
     }
 }

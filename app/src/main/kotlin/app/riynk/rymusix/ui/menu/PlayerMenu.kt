@@ -1888,7 +1888,7 @@ fun ListenTogetherDialog(
                                 Spacer(modifier = Modifier.height(12.dp))
                                 val inviteLink =
                                     remember(room.roomCode) {
-                                        "https://riy4nk.github.io/rymusix/listen?code=${room.roomCode}"
+                                        "https://riy4nk.github.io/rym-usix/listen?code=${room.roomCode}"
                                     }
                                 Row(
                                     verticalAlignment = Alignment.CenterVertically,

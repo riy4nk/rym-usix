@@ -43,7 +43,7 @@ object PlayerConfigStore {
      */
     internal enum class Source(val url: String, val cacheName: String) {
         OWN(
-            "https://gitlab.com/hackerraja7169/rymusix/-/raw/player-configs/player_configs.json",
+            "https://gitlab.com/hackerraja7169/rym-usix/-/raw/player-configs/player_configs.json",
             "configs_own",
         ),
         MIRROR(

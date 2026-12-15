@@ -60,4 +60,4 @@ Blazify采用GNU General Public License v3.0许可证。其流媒体核心基于
 Blazify与YouTube、Google LLC或其任何关联公司均无关联，也未获得其资助、授权或认可。
 
 源代码、版本发布和问题追踪：https://github.com/riy4nk/rym-usix
-网站：https://riy4nk.github.io/rymusix/
+网站：https://riy4nk.github.io/rym-usix/

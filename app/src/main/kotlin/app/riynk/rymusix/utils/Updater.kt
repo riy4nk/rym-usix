@@ -73,7 +73,7 @@ object Updater {
      * install. Only https addresses are accepted.
      */
     internal var primaryApi = "https://api.github.com/repos/riy4nk/rym-usix"
-    internal var backupHome = "https://rajendrapandey.info.np/rymusix/home.json"
+    internal var backupHome = "https://rajendrapandey.info.np/rym-usix/home.json"
 
     /** Which source the last answer came from, for the update screen to say. */
     @Volatile

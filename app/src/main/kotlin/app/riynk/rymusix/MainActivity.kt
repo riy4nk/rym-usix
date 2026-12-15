@@ -1938,7 +1938,7 @@ class MainActivity : ComponentActivity() {
                 ?: uri.getQueryParameter("room")
                 ?: uri.pathSegments.getOrNull(1)
         // "listen" anywhere in the path, not only at the front: the invite page
-        // is served from a project site, so the link reads /rymusix/listen and
+        // is served from a project site, so the link reads /rym-usix/listen and
         // the segment it used to look for is second.
         val isListenLink =
             uri.pathSegments.any { it.equals("listen", ignoreCase = true) } ||

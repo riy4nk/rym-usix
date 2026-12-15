@@ -60,4 +60,4 @@ rymusix steht unter der GNU General Public License v3.0. Der Streaming-Kern baut
 rymusix steht in keiner Verbindung zu YouTube, Google LLC oder deren verbundenen Unternehmen und wird von diesen weder finanziert noch autorisiert oder befürwortet.
 
 Quellcode, Releases und Issue-Tracker: https://github.com/riy4nk/rym-usix
-Website: https://riy4nk.github.io/rymusix/
+Website: https://riy4nk.github.io/rym-usix/
