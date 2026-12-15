@@ -706,7 +706,7 @@ internal fun ThemePhonePreview(
                 Icon(painterResource(R.drawable.person), null, tint = cs.onSurface.copy(alpha = 0.75f), modifier = Modifier.size(13.dp))
                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(3.dp)) {
                     Image(
-                        painter = painterResource(if (useDark) R.drawable.blaze_logo_white else R.drawable.blaze_logo),
+                        painter = painterResource(if (useDark) R.drawable.rymusix_logo_white else R.drawable.rymusix_logo),
                         contentDescription = null,
                         modifier = Modifier.size(13.dp),
                     )
@@ -731,7 +731,7 @@ internal fun ThemePhonePreview(
                 // keeps its bottom a few dp INSIDE the card, so it never overflows below.
                 // No clip so the transparent PNG blends like on the real home.
                 Image(
-                    painter = painterResource(if (useDark) R.drawable.blaze_home_dark else R.drawable.blaze_home_light),
+                    painter = painterResource(if (useDark) R.drawable.rymusix_home_dark else R.drawable.rymusix_home_light),
                     contentDescription = null,
                     contentScale = ContentScale.Crop,
                     modifier = Modifier

@@ -491,7 +491,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         // The launcher theme carries the branded splash window background; swap back
         // to the normal theme now that we're about to draw the real UI.
-        setTheme(R.style.Theme_Blazify)
+        setTheme(R.style.Theme_Rymusix)
         super.onCreate(savedInstanceState)
         holdFirstFrameUntilHomeIsBuilt()
         // Android takes its launch screen away by itself the moment the first frame is drawn.
@@ -1424,7 +1424,7 @@ class MainActivity : ComponentActivity() {
                                                     onClick = { navController.navigate("listen_together_from_topbar") },
                                                 ) {
                                                     Image(
-                                                        painter = painterResource(R.drawable.blaze_logo),
+                                                        painter = painterResource(R.drawable.rymusix_logo),
                                                         contentDescription = null,
                                                         modifier = Modifier.size(20.dp),
                                                     )

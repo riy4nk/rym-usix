@@ -651,8 +651,8 @@ private fun FillingFlame(
     val back = MaterialTheme.colorScheme.surfaceContainer
     val rim = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.12f)
     val ring = AlertDialogDefaults.containerColor
-    val orange = ImageBitmap.imageResource(R.drawable.blaze_logo)
-    val white = ImageBitmap.imageResource(R.drawable.blaze_logo_white)
+    val orange = ImageBitmap.imageResource(R.drawable.rymusix_logo)
+    val white = ImageBitmap.imageResource(R.drawable.rymusix_logo_white)
     val note = painterResource(R.drawable.music_note)
 
     val level by animateFloatAsState(

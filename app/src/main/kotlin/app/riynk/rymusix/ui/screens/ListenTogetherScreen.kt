@@ -477,7 +477,7 @@ fun ListenTogetherScreen(
             title = {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Image(
-                        painter = painterResource(R.drawable.blaze_logo),
+                        painter = painterResource(R.drawable.rymusix_logo),
                         contentDescription = null,
                         modifier = Modifier.size(26.dp),
                     )

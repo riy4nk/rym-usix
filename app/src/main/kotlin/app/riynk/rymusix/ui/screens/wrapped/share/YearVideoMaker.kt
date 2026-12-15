@@ -150,8 +150,8 @@ internal class YearVideoMaker(
                 topArtist = state.topArtists.firstOrNull()?.artist?.name,
                 songs = songs,
                 strings = strings,
-                logo = BitmapFactory.decodeResource(r, R.drawable.blaze_logo),
-                logoWhite = BitmapFactory.decodeResource(r, R.drawable.blaze_logo_white),
+                logo = BitmapFactory.decodeResource(r, R.drawable.rymusix_logo),
+                logoWhite = BitmapFactory.decodeResource(r, R.drawable.rymusix_logo_white),
             )
         }
 
@@ -287,7 +287,7 @@ internal class YearVideoMaker(
         val b = createBitmap(800, 800)
         val c = Canvas(b)
         c.drawColor(0xff2a1a0c.toInt())
-        BitmapFactory.decodeResource(context.resources, R.drawable.blaze_logo)?.let { c.drawBitmap(it, null, RectF(250f, 250f, 550f, 550f), null) }
+        BitmapFactory.decodeResource(context.resources, R.drawable.rymusix_logo)?.let { c.drawBitmap(it, null, RectF(250f, 250f, 550f, 550f), null) }
         return b
     }
 

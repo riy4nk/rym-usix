@@ -152,7 +152,7 @@ fun ChangelogScreen(
                         )
                         Image(
                             painter = painterResource(
-                                if (dark) R.drawable.blaze_logo_white else R.drawable.blaze_logo,
+                                if (dark) R.drawable.rymusix_logo_white else R.drawable.rymusix_logo,
                             ),
                             contentDescription = null,
                             modifier = Modifier

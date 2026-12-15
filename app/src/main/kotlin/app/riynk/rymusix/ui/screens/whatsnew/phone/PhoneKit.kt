@@ -140,11 +140,11 @@ internal fun rememberPhoneAssets(): PhoneAssets {
     val hero =
         rememberAsyncImagePainter(
             ImageRequest.Builder(context)
-                .data(if (dark) R.drawable.blaze_home_dark else R.drawable.blaze_home_light)
+                .data(if (dark) R.drawable.rymusix_home_dark else R.drawable.rymusix_home_light)
                 .size(240)
                 .build(),
         )
-    val logo = rememberAsyncImagePainter(ImageRequest.Builder(context).data(R.drawable.blaze_logo).size(64).build())
+    val logo = rememberAsyncImagePainter(ImageRequest.Builder(context).data(R.drawable.rymusix_logo).size(64).build())
     return PhoneAssets(
         person = painterResource(R.drawable.person),
         settings = painterResource(R.drawable.settings),

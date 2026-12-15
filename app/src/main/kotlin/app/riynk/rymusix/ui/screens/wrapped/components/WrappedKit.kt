@@ -789,7 +789,7 @@ fun PulseLogo(size: Dp) {
                 ),
     ) {
         Image(
-            painter = painterResource(R.drawable.blaze_logo),
+            painter = painterResource(R.drawable.rymusix_logo),
             contentDescription = null,
             modifier =
                 Modifier.size(size).graphicsLayer {

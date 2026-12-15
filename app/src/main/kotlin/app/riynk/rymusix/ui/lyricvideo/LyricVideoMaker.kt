@@ -246,8 +246,8 @@ internal class LyricVideoMaker(
     @Volatile private var art: Art? = null
 
     private val logos by lazy {
-        BitmapFactory.decodeResource(context.resources, R.drawable.blaze_logo) to
-            BitmapFactory.decodeResource(context.resources, R.drawable.blaze_logo_white)
+        BitmapFactory.decodeResource(context.resources, R.drawable.rymusix_logo) to
+            BitmapFactory.decodeResource(context.resources, R.drawable.rymusix_logo_white)
     }
 
     /** Colours that suit the photos, or the cover when there are none. */
