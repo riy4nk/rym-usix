@@ -180,7 +180,7 @@
     <string name="scrobble_delay_minutes">Zpoždění scrobblování (minuty)</string>
     <string name="swipe_song_to_remove">Posuňte pro odstranění skladby z playlistu</string>
     <string name="last_fm_send_likes">Synchronizovat oblíbené</string>
-    <string name="last_fm_send_likes_description">Přidat/odebrat srdíčko u skladby v Last.fm, když ji přidáte/odeberete z oblíbených v Blazifyu</string>
+    <string name="last_fm_send_likes_description">Přidat/odebrat srdíčko u skladby v Last.fm, když ji přidáte/odeberete z oblíbených v rymusixu</string>
     <string name="lyrics_romanize_chinese">Přepsat čínské texty do latinky</string>
     <string name="google_cast">Google Cast</string>
     <string name="google_cast_description">Streamovat zvuk do Chromecastu a dalších zařízení kompatibilních s protokolem Cast</string>
@@ -252,7 +252,7 @@
     <string name="wrapped_total_artists_subtitle">různých umělců!</string>
     <string name="wrapped_total_songs_title">Poslouchali jste</string>
     <string name="wrapped_total_songs_subtitle">různých skladeb!</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">RYMUSIX</string>
     <string name="wrapped_intro_subtitle">je čas podívat se, co jsi tento rok poslouchal/a…</string>
     <string name="wrapped_intro_button">jdeme na to!</string>
     <string name="wrapped_logo_content_description">Logo rymusix</string>
@@ -444,7 +444,7 @@
     <string name="unblock">Odblokovat</string>
     <string name="user_blocked_by_host">Zablokován hostitelem</string>
     <string name="not_playing">Nehraje žádná skladba</string>
-    <string name="tap_to_play">Klepněte pro otevření Blazifyu</string>
+    <string name="tap_to_play">Klepněte pro otevření rymusixu</string>
     <string name="widget_music_player">Hudební přehrávač</string>
     <string name="widget_turntable">Gramofon</string>
     <string name="enter_room_code">Zadejte kód místnosti</string>
@@ -488,7 +488,7 @@
     <string name="song_title_column">Sloupec názvu skladby</string>
     <string name="recently_converted">Nedávno převedeno</string>
     <string name="importing_csv">Importuji CSV…</string>
-    <string name="play_on_app">Přehrát v Blazifyu</string>
+    <string name="play_on_app">Přehrát v rymusixu</string>
     <string name="listening">Poslouchám…</string>
     <string name="ai_api_key_required">Vyžadován klíč API</string>
     <string name="ai_error_unexpected">Neočekávaný výsledek překladu</string>
@@ -570,7 +570,7 @@
     <string name="listen_together_auto_approval_suggestions_desc">Automaticky schvalovat a zařazovat do fronty návrhy skladeb od hostů</string>
     <string name="changelog">Seznam změn</string>
     <string name="changelog_empty">Seznam změn není k dispozici</string>
-    <string name="github_releases_url">https://github.com/BlazifyGroup/rym-usix/releases</string>
+    <string name="github_releases_url">https://github.com/riy4nk/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Zobrazit na GitHubu</string>
     <string name="current_version">Aktuální verze</string>
@@ -604,7 +604,7 @@
     <string name="like_what_i_do">Líbí se vám, co dělám?</string>
     <string name="buy_mo_a_coffee">Kupte mi kávu!</string>
     <string name="community_and_info">Komunita a informace</string>
-    <string name="rymusix">BLAZIFY</string>
+    <string name="rymusix">rymusix</string>
     <string name="wanna_play_favorite_song">Chcete přehrát autorovu oblíbenou skladbu?</string>
     <string name="yeah">Jasně!</string>
     <string name="stands_with_palestine">Tento projekt podporuje Palestinu 🇵🇸</string>
@@ -780,7 +780,7 @@
     <string name="recognition_notification_processing">Identifikuji…</string>
     <string name="recognition_notification_no_match">Nenalezena žádná shoda</string>
     <string name="recognition_notification_failed">Rozpoznávání selhalo</string>
-    <string name="listen_on_rymusix">Přehrát v Blazifyu</string>
+    <string name="listen_on_rymusix">Přehrát v rymusixu</string>
     <string name="android_auto">Android Auto</string>
     <string name="android_auto_visible_sections">Viditelné sekce</string>
     <string name="android_auto_reorder_hint">Klepněte na sekci pro její povolení nebo zakázání.\nPodržte posuvník pro změnu pořadí. První sekce bude ve výchozím nastavení zobrazena</string>
@@ -1002,21 +1002,14 @@
     <string name="all_genres">Všechny žánry</string>
     <string name="fewer_genres">Méně žánrů</string>
     <string name="developer_heading">O vývojáři</string>
-    <string name="developer_role">Vyvíjí rymusix z Káthmándú</string>
-    <string name="developer_role_short">Vývojář, Káthmándú</string>
     <string name="developer_star">Hvězdička</string>
     <string name="update_check_idle">Klepnutím zkontrolovat</string>
     <string name="update_check_running">Kontrola…</string>
     <string name="update_check_latest">Máte nejnovější verzi</string>
     <string name="update_check_available">Vyšla verze %1$s. Klepnutím ji získáte</string>
     <string name="update_check_failed">Kontrola se nezdařila. Klepnutím zkusíte znovu</string>
-    <string name="developer_bio">rymusix vyvíjím sám a otevřeně. Začalo to tím, že jsem chtěl hudební přehrávač, který vypadá tak, jak si myslím, že by měl, a lidé se mě pořád ptali na kopii. Do každé verze jde hlavně to, o čem mi lidé napíšou, že nefunguje nebo chybí.</string>
     <string name="developer_website">Web</string>
     <string name="developer_github">GitHub</string>
-    <string name="developer_more_apps">Další moje aplikace</string>
-    <string name="developer_app_blazix">Videa bez reklam, offline i v okně</string>
-    <string name="developer_app_blazbuds">Ovládání bezdrátových sluchátek</string>
-    <string name="developer_app_fitevo">Fitness, jídlo a cvičení s AI</string>
     <string name="sleep_timer_stop_music_after">Zastavit hudbu za</string>
     <string name="sleep_timer_start">SPUSTIT</string>
     <string name="sleep_timer_reset">OBNOVIT</string>
@@ -1141,10 +1134,8 @@
     <string name="no_recently_played">Zatím žádné nedávno přehrávané skladby.</string>
     <string name="no_recommendations">Zatím žádná doporučení.</string>
     <string name="about_developer_role">Vývojář</string>
-    <string name="about_me_body">Jsem Rajendra Pandey, nezávislý vývojář aplikací z Nepálu, který rád mění nápady v uhlazené každodenní zážitky. rymusix je můj pohled na streamování hudby: rychlé, krásné a osobní, postavené od základu v Kotlinu a Jetpack Compose. Záleží mi na drobnostech, díky kterým působí aplikace samozřejmě, a pořád ji vylepšuji. Děkuji, že jste tu a že moje práce může být součástí vašeho dne.</string>
     <string name="buy_me_a_coffee">Kupte mi kávu</string>
     <string name="coffee_dialog_subtitle">Naskenujte kód a podpořte rymusix</string>
-    <string name="made_with_love">Vytvořil s ❤️ Rajendra Pandey</string>
     <string name="about_open_source">Svobodný a otevřený software pod licencí GPL-3.0</string>
     <string name="arrange">Uspořádat</string>
     <string name="created_by_you">Vytvořené vámi</string>
