@@ -1,6 +1,11 @@
 name: Import Blazify ZIP to rymusix branch
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/import-blazify.yml
   workflow_dispatch:
     inputs:
       blazify_zip_url:
@@ -18,7 +23,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: blazify-import-${{ inputs.target_branch }}
+  group: blazify-import-${{ inputs.target_branch || 'rymusix-v2' }}
   cancel-in-progress: false
 
 jobs:
@@ -28,8 +33,8 @@ jobs:
       - name: Validate inputs
         shell: bash
         env:
-          ZIP_URL: ${{ inputs.blazify_zip_url }}
-          TARGET_BRANCH: ${{ inputs.target_branch }}
+          ZIP_URL: ${{ inputs.blazify_zip_url || 'https://github.com/rajendra7169/blazify/archive/refs/heads/main.zip' }}
+          TARGET_BRANCH: ${{ inputs.target_branch || 'rymusix-v2' }}
         run: |
           set -euo pipefail
           [[ "$ZIP_URL" == https://* ]] || { echo "ZIP URL must use HTTPS"; exit 1; }
@@ -38,7 +43,7 @@ jobs:
       - name: Checkout destination branch
         uses: actions/checkout@v4
         with:
-          ref: ${{ inputs.target_branch }}
+          ref: ${{ inputs.target_branch || 'rymusix-v2' }}
           fetch-depth: 0
 
       - name: Download and extract Blazify ZIP
@@ -121,4 +126,4 @@ jobs:
             exit 0
           fi
           git commit -m "chore: import Blazify source for rymusix"
-          git push origin "HEAD:${{ inputs.target_branch }}"
+          git push origin "HEAD:${{ inputs.target_branch || 'rymusix-v2' }}"
