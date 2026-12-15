@@ -36,7 +36,7 @@ jobs:
       - name: Checkout rymusix website source
         uses: actions/checkout@v4
         with:
-          ref: rymusix-v3
+          ref: main
           path: website
 
       - name: Configure GitHub Pages
