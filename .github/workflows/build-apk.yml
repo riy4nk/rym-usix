@@ -15,6 +15,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Check for legacy app branding
+        shell: bash
+        run: |
+          if grep -RniE 'Blazify|BLAZIFY|blaze_' app/src \
+            --include='*.kt' --include='*.java' --include='*.xml' \
+            --include='*.json' --include='*.txt'; then
+            echo "::error::Legacy Blaze branding remains in app sources."
+            exit 1
+          fi
       - uses: actions/setup-java@v4
         with:
           distribution: temurin

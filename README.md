@@ -1,6 +1,6 @@
 # rym-usix
 
-**rym-usix (rymusix)** adalah fork Android music player berbasis source open-source Blazify.
+**rym-usix (rymusix)** adalah aplikasi pemutar musik Android open-source dengan identitas dan pemeliharaan proyek tersendiri.
 
 - Nama aplikasi: **rymusix**
 - Identitas proyek: **rym-usix**
