@@ -149,7 +149,7 @@
     <string name="release_notes">Notas da versión</string>
     <string name="changelog">Rexistro de cambios</string>
     <string name="changelog_empty">Rexistro de cambios non dispoñible</string>
-    <string name="github_releases_url">https://github.com/BlazifyGroup/rym-usix/releases</string>
+    <string name="github_releases_url">https://github.com/rym-usixGroup/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Ver no GitHub</string>
     <string name="current_version">Versión actual</string>
@@ -259,7 +259,7 @@
     <string name="wrapped_total_artists_subtitle">artistas únicos!</string>
     <string name="wrapped_total_songs_title">Escoitaches a</string>
     <string name="wrapped_total_songs_subtitle">cancións únicas!</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">RYMUSIX</string>
     <string name="wrapped_intro_subtitle">é hora de ver que escoitaches durante este ano…</string>
     <string name="wrapped_intro_button">imos!</string>
     <string name="wrapped_logo_content_description">Logotipo de rymusix</string>
@@ -537,7 +537,7 @@
     <string name="like_what_i_do">Gústache o que fago?</string>
     <string name="buy_mo_a_coffee">Convídame a un café!</string>
     <string name="community_and_info">Comunidade e información</string>
-    <string name="rymusix">BLAZIFY</string>
+    <string name="rymusix">RYMUSIX</string>
     <string name="wanna_play_favorite_song">Queres reproducir a súa canción favorita?</string>
     <string name="yeah">Si!</string>
     <string name="stands_with_palestine">Este proxecto apoia a Palestina 🇵🇸</string>

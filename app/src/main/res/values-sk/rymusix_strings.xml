@@ -180,7 +180,7 @@
     <string name="scrobble_delay_percent">Percentuálne oneskorenie Scrobble</string>
     <string name="scrobble_delay_minutes">Minúty oneskorenia Scrobble</string>
     <string name="last_fm_send_likes">Odoslať označenia Páči sa mi to/Nepáči sa mi to</string>
-    <string name="last_fm_send_likes_description">Piesne, ktoré sa mi páčia/nepáčia, sa mi páčia na Last.fm, keď sa mi páčia/nepáčia na Blazifye</string>
+    <string name="last_fm_send_likes_description">Piesne, ktoré sa mi páčia/nepáčia, sa mi páčia na Last.fm, keď sa mi páčia/nepáčia na rym-usixe</string>
     <string name="download_playlist_desc">Stiahnuť všetky skladby na počúvanie offline</string>
     <string name="remove_download_playlist_desc">Odstrániť všetky stiahnuté skladby z tohto playlistu</string>
     <string name="download_in_progress_desc">Prebieha sťahovanie</string>
@@ -251,7 +251,7 @@
     <string name="wrapped_total_artists_subtitle">Jedineční interpreti</string>
     <string name="wrapped_total_songs_title">Vypočuli ste si</string>
     <string name="wrapped_total_songs_subtitle">Jedinečné skladby</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">RYMUSIX</string>
     <string name="wrapped_intro_subtitle">Je čas zistiť, čo ste počúvali</string>
     <string name="wrapped_intro_button">poďme!</string>
     <string name="wrapped_logo_content_description">rymusix Logo</string>
@@ -1036,7 +1036,7 @@
     <string name="like_what_i_do">Páči sa vám, čo robím?</string>
     <string name="buy_mo_a_coffee">Kúpte mi kávu!</string>
     <string name="community_and_info">Komunita a informácie</string>
-    <string name="rymusix">BLAZIFY</string>
+    <string name="rymusix">RYMUSIX</string>
     <string name="wanna_play_favorite_song">Chcete prehrať ich obľúbenú skladbu?</string>
     <string name="yeah">Áno!</string>
     <string name="stands_with_palestine">Tento projekt stojí na strane Palestíny 🇵🇸</string>

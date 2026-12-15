@@ -202,7 +202,7 @@
     <string name="wrapped_total_artists_subtitle">unikalių kūrėjų</string>
     <string name="wrapped_total_songs_title">Jūs klausėtės</string>
     <string name="wrapped_total_songs_subtitle">unikalių dainų</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">RYMUSIX</string>
     <string name="wrapped_intro_subtitle">laikas pamatyti, ką jūs klausėtės</string>
     <string name="wrapped_intro_button">pirmyn!</string>
     <string name="wrapped_logo_content_description">„rymusix” logotipas</string>
@@ -323,7 +323,7 @@
     <string name="release_notes">Leidimo pastabos</string>
     <string name="changelog">Pakeitimų sąrašas</string>
     <string name="changelog_empty">Nėra galimų pakeitimų sąrašų</string>
-    <string name="github_releases_url">https://github.com/BlazifyGroup/rym-usix/releases</string>
+    <string name="github_releases_url">https://github.com/rym-usixGroup/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Peržiūrėti GitHub</string>
     <string name="current_version">Dabartinė versija</string>
@@ -1036,7 +1036,7 @@
     <string name="like_what_i_do">Patinka, ką darau?</string>
     <string name="buy_mo_a_coffee">Nupirkite man kavos!</string>
     <string name="community_and_info">Bendruomenė ir informacija</string>
-    <string name="rymusix">BLAZIFY</string>
+    <string name="rymusix">RYMUSIX</string>
     <string name="wanna_play_favorite_song">Norite paleisti jų mėgstamiausią dainą?</string>
     <string name="yeah">Taip!</string>
     <string name="stands_with_palestine">Šis projektas palaiko Palestiną 🇵🇸</string>

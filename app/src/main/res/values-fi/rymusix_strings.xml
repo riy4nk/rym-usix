@@ -483,7 +483,7 @@
     <string name="enable_scrobbling">Ota scrobblaus käyttöön</string>
     <string name="lastfm_now_playing">Lähetä Nyt soi -tila</string>
     <string name="last_fm_send_likes">Synkronoi Loved- ja Unloved-merkinnät</string>
-    <string name="last_fm_send_likes_description">Merkitse kappaleet Last.fm:ssä rakastetuiksi tai poista merkintä, kun tykkäät niistä tai poistat tykkäyksen Blazifyssä</string>
+    <string name="last_fm_send_likes_description">Merkitse kappaleet Last.fm:ssä rakastetuiksi tai poista merkintä, kun tykkäät niistä tai poistat tykkäyksen rym-usixssä</string>
     <string name="logging_in">Kirjaudutaan sisään…</string>
     <string name="japanese_dict_title">Japanin lukusanakirja</string>
     <string name="japanese_dict_needed">Lataa se, niin japaninkieliset sanoitukset näytetään latinalaisin kirjaimin (%1$d Mt, kerran)</string>
@@ -563,7 +563,7 @@
     <string name="wrapped_total_artists_subtitle">eri artistia!</string>
     <string name="wrapped_total_songs_title">Olet kuunnellut</string>
     <string name="wrapped_total_songs_subtitle">eri kappaletta!</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">RYMUSIX</string>
     <string name="wrapped_intro_subtitle">on aika katsoa, mitä olet kuunnellut tänä vuonna…</string>
     <string name="wrapped_intro_button">mennään!</string>
     <string name="wrapped_logo_content_description">rymusix-logo</string>
@@ -608,7 +608,7 @@
     <string name="plays">toistoa</string>
     <string name="casting_to">Suoratoistetaan laitteeseen %s</string>
     <string name="progress_percent">Edistyminen %s %%</string>
-    <string name="listening_to_rymusix">Kuuntelee Blazifyä</string>
+    <string name="listening_to_rymusix">Kuuntelee rym-usixä</string>
     <string name="open">Avaa</string>
     <string name="failed_to_create_image">Kuvan luominen epäonnistui: %s</string>
     <string name="copied_title">Nimi kopioitu</string>
@@ -663,7 +663,7 @@
     <string name="listen_together_disconnected">Yhteys katkaistu</string>
     <string name="listen_together_connecting">Yhdistetään…</string>
     <string name="listen_together_error">Yhteysvirhe</string>
-    <string name="listen_together_host_not_allowed">Tämä palvelin ei vielä salli Blazifyn isännöidä huoneita. Voit silti liittyä jonkun toisen luomaan huoneeseen.</string>
+    <string name="listen_together_host_not_allowed">Tämä palvelin ei vielä salli rym-usixn isännöidä huoneita. Voit silti liittyä jonkun toisen luomaan huoneeseen.</string>
     <string name="listen_together_create_room">Luo huone</string>
     <string name="listen_together_create_room_desc">Luo huone ja jaa koodi ystävillesi</string>
     <string name="listen_together_join_room">Liity huoneeseen</string>
@@ -773,7 +773,7 @@
     <string name="together_up_next">%d seuraavana</string>
     <string name="together_suggested_by">Ehdottanut %s</string>
     <string name="together_share_invite">Jaa</string>
-    <string name="together_invite_text">Kuuntele kanssani Blazifyssä. Huone %1$s: %2$s</string>
+    <string name="together_invite_text">Kuuntele kanssani rym-usixssä. Huone %1$s: %2$s</string>
     <string name="together_qr">QR-koodi</string>
     <string name="together_scan_to_join">Liity skannaamalla</string>
     <string name="together_scan_desc">Avaa kutsu osoittamalla puhelimen kameralla tätä koodia.</string>
@@ -823,7 +823,7 @@
     <string name="crash_description">Tapahtui odottamaton virhe. Jaa kaatumisraportti, jotta voimme korjata ongelman</string>
     <string name="crash_share_logs">Jaa lokit</string>
     <string name="crash_share_title">Jaa kaatumisraportti</string>
-    <string name="crash_report_subject">Blazifyn kaatumisraportti</string>
+    <string name="crash_report_subject">rym-usixn kaatumisraportti</string>
     <string name="crash_close">Sulje</string>
     <string name="crash_no_log">Kaatumislokia ei ole saatavilla</string>
     <string name="palette_dynamic">Dynaaminen</string>
@@ -874,7 +874,7 @@
     <string name="clear_recognition_history_confirm">Haluatko varmasti tyhjentää koko tunnistushistorian?</string>
     <string name="delete_from_history">Poista historiasta</string>
     <string name="re_listen">Kuuntele uudelleen</string>
-    <string name="play_on_app">Toista Blazifyssä</string>
+    <string name="play_on_app">Toista rym-usixssä</string>
     <string name="qs_tile_music_recognizer">Tunnista musiikki</string>
     <string name="recognition_notification_channel_name">Musiikintunnistus</string>
     <string name="recognition_notification_channel_desc">Näyttää ilmoituksen, kun kappaletta tunnistetaan pika-asetuksista</string>
@@ -882,7 +882,7 @@
     <string name="recognition_notification_processing">Tunnistetaan…</string>
     <string name="recognition_notification_no_match">Vastaavuutta ei löytynyt</string>
     <string name="recognition_notification_failed">Tunnistus epäonnistui</string>
-    <string name="listen_on_rymusix">Kuuntele Blazifyssä</string>
+    <string name="listen_on_rymusix">Kuuntele rym-usixssä</string>
     <string name="map_csv_columns">Määritä CSV-sarakkeet</string>
     <string name="first_row_is_header">Ensimmäinen rivi on otsikkorivi</string>
     <string name="artist_name_column">Artistin nimen sarake</string>
@@ -1006,7 +1006,7 @@
     <string name="like_what_i_do">Pidätkö työstäni?</string>
     <string name="buy_mo_a_coffee">Tarjoa minulle kahvi!</string>
     <string name="community_and_info">Yhteisö ja tiedot</string>
-    <string name="rymusix">BLAZIFY</string>
+    <string name="rymusix">RYMUSIX</string>
     <string name="wanna_play_favorite_song">Haluatko toistaa heidän lempikappaleensa?</string>
     <string name="yeah">Kyllä!</string>
     <string name="stands_with_palestine">Tämä projekti tukee Palestiinaa 🇵🇸</string>
@@ -1124,7 +1124,7 @@
     <string name="about_developer_role">Kehittäjä</string>
     <string name="about_me_body">Rymusix is maintained as an independent open-source music player, with a focus on simple, personal and reliable everyday listening. Thank you for supporting the project.</string>
     <string name="buy_me_a_coffee">Tarjoa minulle kahvi</string>
-    <string name="coffee_dialog_subtitle">Tue Blazifyä skannaamalla koodi</string>
+    <string name="coffee_dialog_subtitle">Tue rym-usixä skannaamalla koodi</string>
     <string name="made_with_love">Made with ❤️ by Riyank Azis</string>
     <string name="about_open_source">Vapaa ja avoin lähdekoodi GPL-3.0-lisenssillä</string>
     <string name="arrange">Järjestä</string>
@@ -1180,17 +1180,17 @@
     <string name="local_music_kb">%1$d kt</string>
     <string name="local_music_mb">%1$d Mt</string>
     <string name="edit_tags">Muokkaa tietoja</string>
-    <string name="edit_tags_desc">Vaihda Blazifyssä näkyvää nimeä, artistia tai albumia</string>
+    <string name="edit_tags_desc">Vaihda rym-usixssä näkyvää nimeä, artistia tai albumia</string>
     <string name="edit_tags_title">Nimi</string>
     <string name="edit_tags_artist">Artisti</string>
     <string name="edit_tags_album">Albumi</string>
     <string name="edit_tags_save">Tallenna</string>
     <string name="edit_tags_reset">Käytä tiedoston tageja</string>
-    <string name="edit_tags_note">Näkyy vain Blazifyssä. Itse tiedostoon ei kosketa, joten muut sovellukset näkevät edelleen sen alkuperäiset tagit.</string>
+    <string name="edit_tags_note">Näkyy vain rym-usixssä. Itse tiedostoon ei kosketa, joten muut sovellukset näkevät edelleen sen alkuperäiset tagit.</string>
     <string name="local_music_permission">rymusix tarvitsee luvan lukea äänitiedostoja</string>
     <string name="blaze_greeting_default_name">Musiikin ystävä</string>
-    <string name="star_on_github">Anna Blazifylle tähti GitHubissa</string>
-    <string name="star_prompt_title">Viihdytkö Blazifyn kanssa?</string>
+    <string name="star_on_github">Anna rym-usixlle tähti GitHubissa</string>
+    <string name="star_prompt_title">Viihdytkö rym-usixn kanssa?</string>
     <string name="star_prompt_body">Sen tekee yksi ihminen ja se on ilmainen, ilman mainoksia ja ilman seurantaa. Tähti GitHubissa on pääasiallinen tapa, jolla muut löytävät sen.</string>
     <string name="star_prompt_yes">Anna tähti</string>
     <string name="star_prompt_later">Myöhemmin</string>
@@ -1346,7 +1346,7 @@
     <string name="festival_turned_off">Juhlatila on pois päältä. Ota se takaisin käyttöön kohdassa Ulkoasu ja tuntuma › Etusivu.</string>
     <string name="artist_latest_release">Uusin julkaisu</string>
     <string name="artist_you_and">Sinä ja %1$s</string>
-    <string name="star_prompt_title_short">Nautitko Blazifystä?</string>
+    <string name="star_prompt_title_short">Nautitko rym-usixstä?</string>
     <string name="star_prompt_body_short">Tähti GitHubissa auttaa muita löytämään sen. Se on ilmainen ja mainokseton.</string>
     <string name="star_prompt_already">Tähti jo annettu</string>
     <string name="update_prompt_title">rymusix %s on täällä</string>
@@ -1459,7 +1459,7 @@
     <string name="wrapped_msg_3_reveal">**%d minuuttia** on lyhyt, makea ja ytimekäs.</string>
     <string name="wrapped_msg_4_tease">Vaikeneminen on kultaa, sanotaan...</string>
     <string name="wrapped_msg_4_reveal">Mutta sinä valitsit **%d minuuttia** ääntä.</string>
-    <string name="wrapped_msg_5_tease">Taidat olla löytänyt Blazifyn vasta äskettäin...</string>
+    <string name="wrapped_msg_5_tease">Taidat olla löytänyt rym-usixn vasta äskettäin...</string>
     <string name="wrapped_msg_5_reveal">Ja omistit sävelille **%d minuuttia**.</string>
     <string name="wrapped_msg_6_tease">Sinulla on elämä musiikin ulkopuolellakin.</string>
     <string name="wrapped_msg_6_reveal">**%d minuuttia** on terve tasapaino. Kunnioitamme sitä.</string>

@@ -252,7 +252,7 @@
     <string name="wrapped_total_artists_subtitle">унікальні артисти!</string>
     <string name="wrapped_total_songs_title">Ти слухав/слухала</string>
     <string name="wrapped_total_songs_subtitle">унікальні пісні!</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">RYMUSIX</string>
     <string name="wrapped_intro_subtitle">настав час подивитися, що ви слухали протягом усього цього року…</string>
     <string name="wrapped_intro_button">Ходімо!</string>
     <string name="wrapped_logo_content_description">Логотип rymusix</string>
@@ -365,7 +365,7 @@
     <string name="lyrics_provider_priority">Пріоритет постачальників текстів</string>
     <string name="lyrics_provider_priority_desc">Перетягуйте постачальників, щоб змінити їхній порядок. Чим вища позиція у списку, тим вищий пріоритет</string>
     <string name="choose_something_below">Виберіть щось із наведеного нижче</string>
-    <string name="github_releases_url">https://github.com/BlazifyGroup/rym-usix/releases</string>
+    <string name="github_releases_url">https://github.com/rym-usixGroup/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Переглянути на GitHub</string>
     <string name="current_version">Поточна версія</string>
@@ -1014,7 +1014,7 @@
     <string name="like_what_i_do">Подобається моя робота?</string>
     <string name="buy_mo_a_coffee">Пригостіть мене кавою!</string>
     <string name="community_and_info">Спільнота й інформація</string>
-    <string name="rymusix">BLAZIFY</string>
+    <string name="rymusix">RYMUSIX</string>
     <string name="wanna_play_favorite_song">Увімкнути їхню улюблену пісню?</string>
     <string name="yeah">Так!</string>
     <string name="stands_with_palestine">Цей проєкт підтримує Палестину 🇵🇸</string>

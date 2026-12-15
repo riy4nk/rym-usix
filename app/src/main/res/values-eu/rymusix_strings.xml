@@ -271,7 +271,7 @@
     <string name="export_option_save">Dokumentuetan gorde</string>
     <string name="changelog">Aldaketa-erregistroa</string>
     <string name="changelog_empty">Ez dago aldaketa-erregistrorik erabilgarri</string>
-    <string name="github_releases_url">https://github.com/BlazifyGroup/rym-usix/releases</string>
+    <string name="github_releases_url">https://github.com/rym-usixGroup/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">GitHub-en ikusi</string>
     <string name="current_version">Oraingo bertsioa</string>
@@ -374,7 +374,7 @@
     <string name="enable_scrobbling">Scrobbling-a gaitu</string>
     <string name="lastfm_now_playing">Bidali Orain Entzuten estatusa</string>
     <string name="last_fm_send_likes">Gustokoak eta Ez Gustokoak sinkronizatu</string>
-    <string name="last_fm_send_likes_description">Gustoko edo Ez Gustoko eman abestiei Last.fm-n Blazifyen hala egitean</string>
+    <string name="last_fm_send_likes_description">Gustoko edo Ez Gustoko eman abestiei Last.fm-n rym-usixen hala egitean</string>
     <string name="logging_in">Saioa hasten…</string>
     <string name="scrobbling_configuration">Scrobbling ezarpenak</string>
     <string name="scrobble_min_track_duration">(segunduak) baino luzeagoak diren abestiei scrobble egin</string>
@@ -430,7 +430,7 @@
     <string name="wrapped_top_song_listening_time">%d minutuz entzun duzu!</string>
     <string name="wrapped_total_artists_subtitle">egile ezberdin entzun dituzu!</string>
     <string name="wrapped_total_songs_subtitle">abesti ezberdin entzun dituzu!</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">RYMUSIX</string>
     <string name="wrapped_intro_subtitle">aurten entzuten egon zarena ikusteko unea iritsi da…</string>
     <string name="wrapped_intro_button">goazen!</string>
     <string name="wrapped_logo_content_description">rymusix Logoa</string>
@@ -529,7 +529,7 @@
     <string name="whats_new_core_player_designs_title">Aukeratzeko <annotation type="accent">zazpi erreproduzitzaile-diseinu</annotation></string>
     <string name="whats_new_core_player_designs_desc">Klasikoa, Eraztuna, Estalki osoa, Diskoa, Kasetea, Irratia eta Video Art, abestiaren koloreekin.</string>
     <string name="whats_new_import_title">Ekarri zerrendak <annotation type="accent">edozein aplikaziotatik</annotation></string>
-    <string name="whats_new_import_desc">Itsatsi Spotify, Apple Music, YouTube Music, JioSaavn, Deezer edo Gaana esteka bat. Blazifyk aplikazioa ezagutzen du eta abesti guztiak aurkitzen ditu.</string>
+    <string name="whats_new_import_desc">Itsatsi Spotify, Apple Music, YouTube Music, JioSaavn, Deezer edo Gaana esteka bat. rym-usixk aplikazioa ezagutzen du eta abesti guztiak aurkitzen ditu.</string>
     <string name="import_spotify_reading">Zerrenda irakurtzen…</string>
     <string name="import_spotify_done">%2$d abestitatik %1$d aurkitu dira.</string>
     <string name="import_spotify_missing">Ez da aurkitu: %1$s</string>

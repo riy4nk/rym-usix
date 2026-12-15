@@ -348,7 +348,7 @@
     <string name="stands_with_palestine">這個計畫支持巴勒斯坦🇵🇸</string>
     <string name="yeah">是的！</string>
     <string name="wanna_play_favorite_song">想播放他們最喜歡的歌曲嗎？</string>
-    <string name="rymusix">BLAZIFY</string>
+    <string name="rymusix">RYMUSIX</string>
     <string name="community_and_info">社區與資訊</string>
     <string name="buy_mo_a_coffee">請我喝杯咖啡吧！</string>
     <string name="like_what_i_do">喜歡我做的事嗎？</string>
@@ -490,7 +490,7 @@
     <string name="listen_together_blocked_users_count">%d 用戶已被阻止</string>
     <string name="listen_together_blocked_users">已封鎖用戶</string>
     <string name="prevent_duplicate_tracks_in_queue">防止佇列中出現重複曲目</string>
-    <string name="github_releases_url">https://github.com/BlazifyGroup/rym-usix/releases</string>
+    <string name="github_releases_url">https://github.com/rym-usixGroup/rym-usix/releases</string>
     <string name="version_format">版本：%s</string>
     <string name="latest_version_format">最新：%s</string>
     <string name="failed_to_check_updates">檢查更新失敗：%s</string>
@@ -546,7 +546,7 @@
     <string name="wrapped_total_artists_subtitle">獨特的藝術家!</string>
     <string name="wrapped_total_songs_title">你聽了</string>
     <string name="wrapped_total_songs_subtitle">獨特的歌曲!</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">RYMUSIX</string>
     <string name="wrapped_intro_subtitle">是時候看看你這一整年都在聽些什麼了…</string>
     <string name="wrapped_intro_button">我們開始吧！</string>
     <string name="wrapped_logo_content_description">rymusix 標誌</string>
@@ -638,7 +638,7 @@
     <string name="listen_together_auto_approval_suggestions">自動批准歌曲推薦</string>
     <string name="listen_together_auto_approval_suggestions_desc">自動批准並接收客人並加入播列表</string>
     <string name="listen_together_sync_volume_desc">訪客的音量將與主持人的音量同步</string>
-    <string name="listen_together_in_top_bar">在頂部欄中Blaze Together</string>
+    <string name="listen_together_in_top_bar">在頂部欄中rym-usix Together</string>
     <string name="listen_together_in_top_bar_desc">在頂部應用程式列中顯示“rym-usix Together”，而不是在導覽列中顯示</string>
     <string name="listen_together_description">與好友即時一起聽音樂。創建房間成為主持人，或使用代碼加入現有房間</string>
     <string name="listen_together_background_disconnect_note">注意：當您已連接但不在房間中時，rym-usix Together 會在背景運行 30 分鐘後斷開連接以節省電量</string>

@@ -467,10 +467,10 @@
     <string name="update_later">తర్వాత</string>
     <string name="update_saved_to_downloads">Downloadsలో %sగా సేవ్ చేయబడింది</string>
     <string name="update_failed">డౌన్‌లోడ్ విఫలమైంది: %s</string>
-    <string name="update_allow_installs">యాప్‌లను ఇన్‌స్టాల్ చేయడానికి Blazifyకి అనుమతి కావాలి. అనుమతి ఇచ్చి, మళ్లీ ఇన్‌స్టాల్ నొక్కండి.</string>
+    <string name="update_allow_installs">యాప్‌లను ఇన్‌స్టాల్ చేయడానికి rym-usixకి అనుమతి కావాలి. అనుమతి ఇచ్చి, మళ్లీ ఇన్‌స్టాల్ నొక్కండి.</string>
     <string name="update_allow_installs_button">సెట్టింగ్‌లు తెరువు</string>
     <string name="update_uninstall_first_title">ముందుగా ఈ వెర్షన్‌ను అన్‌ఇన్‌స్టాల్ చేయండి</string>
-    <string name="update_uninstall_first_body">ఈ బిల్డ్ వేరే కీతో సైన్ చేయబడింది, కాబట్టి Android దీన్ని ప్రస్తుత వెర్షన్‌పై ఇన్‌స్టాల్ చేయదు. డౌన్‌లోడ్ మీ Downloads ఫోల్డర్‌లో ఉంచబడింది, ఆ తర్వాత కూడా అక్కడే ఉంటుంది.\n\n1. ముందుగా బ్యాకప్ తీసుకోండి: సెట్టింగ్‌లు → బ్యాకప్ మరియు పునరుద్ధరణ → బ్యాకప్.\n2. Blazifyని అన్‌ఇన్‌స్టాల్ చేయండి.\n3. Downloads తెరిచి %s నొక్కండి.</string>
+    <string name="update_uninstall_first_body">ఈ బిల్డ్ వేరే కీతో సైన్ చేయబడింది, కాబట్టి Android దీన్ని ప్రస్తుత వెర్షన్‌పై ఇన్‌స్టాల్ చేయదు. డౌన్‌లోడ్ మీ Downloads ఫోల్డర్‌లో ఉంచబడింది, ఆ తర్వాత కూడా అక్కడే ఉంటుంది.\n\n1. ముందుగా బ్యాకప్ తీసుకోండి: సెట్టింగ్‌లు → బ్యాకప్ మరియు పునరుద్ధరణ → బ్యాకప్.\n2. rym-usixని అన్‌ఇన్‌స్టాల్ చేయండి.\n3. Downloads తెరిచి %s నొక్కండి.</string>
     <string name="update_open_downloads">Downloads తెరువు</string>
     <string name="update_no_download">ఈ విడుదలకు డౌన్‌లోడ్ చేయగల బిల్డ్ జత చేయబడలేదు.</string>
     <string name="update_up_to_date">మీరు తాజా వెర్షన్‌లో ఉన్నారు</string>
@@ -493,7 +493,7 @@
     <string name="enable_scrobbling">స్క్రాబ్లింగ్ ఆన్ చేయి</string>
     <string name="lastfm_now_playing">ఇప్పుడు ప్లే అవుతున్న స్టేటస్ పంపు</string>
     <string name="last_fm_send_likes">Loved మరియు Unloved సింక్ చేయి</string>
-    <string name="last_fm_send_likes_description">Blazifyలో పాటలను లైక్ లేదా అన్‌లైక్ చేసినప్పుడు Last.fmలో వాటిని love లేదా unlove చేయి</string>
+    <string name="last_fm_send_likes_description">rym-usixలో పాటలను లైక్ లేదా అన్‌లైక్ చేసినప్పుడు Last.fmలో వాటిని love లేదా unlove చేయి</string>
     <string name="logging_in">లాగిన్ అవుతోంది…</string>
     <string name="japanese_dict_title">జపనీస్ ఉచ్చారణ నిఘంటువు</string>
     <string name="japanese_dict_needed">జపనీస్ సాహిత్యాన్ని ఇంగ్లీష్ అక్షరాల్లో చూపడానికి దీన్ని డౌన్‌లోడ్ చేయండి (%1$d MB, ఒక్కసారి)</string>
@@ -573,7 +573,7 @@
     <string name="wrapped_total_artists_subtitle">వేర్వేరు కళాకారులు!</string>
     <string name="wrapped_total_songs_title">మీరు విన్నవి</string>
     <string name="wrapped_total_songs_subtitle">వేర్వేరు పాటలు!</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">RYMUSIX</string>
     <string name="wrapped_intro_subtitle">ఈ సంవత్సరం అంతా మీరు ఏమి విన్నారో చూసే సమయం వచ్చింది…</string>
     <string name="wrapped_intro_button">పదండి!</string>
     <string name="wrapped_logo_content_description">rymusix లోగో</string>
@@ -618,7 +618,7 @@
     <string name="plays">ప్లేలు</string>
     <string name="casting_to">%sకి క్యాస్ట్ చేస్తోంది</string>
     <string name="progress_percent">పురోగతి %s%%</string>
-    <string name="listening_to_rymusix">Blazifyలో వింటున్నారు</string>
+    <string name="listening_to_rymusix">rym-usixలో వింటున్నారు</string>
     <string name="open">తెరువు</string>
     <string name="failed_to_create_image">చిత్రాన్ని సృష్టించడం విఫలమైంది: %s</string>
     <string name="copied_title">శీర్షిక కాపీ చేయబడింది</string>
@@ -673,7 +673,7 @@
     <string name="listen_together_disconnected">డిస్‌కనెక్ట్ అయింది</string>
     <string name="listen_together_connecting">కనెక్ట్ అవుతోంది…</string>
     <string name="listen_together_error">కనెక్షన్ లోపం</string>
-    <string name="listen_together_host_not_allowed">ఈ సర్వర్ ఇంకా Blazifyని రూమ్‌లు హోస్ట్ చేయనివ్వదు. వేరొకరు సృష్టించిన రూమ్‌లో మీరు ఇప్పటికీ చేరవచ్చు.</string>
+    <string name="listen_together_host_not_allowed">ఈ సర్వర్ ఇంకా rym-usixని రూమ్‌లు హోస్ట్ చేయనివ్వదు. వేరొకరు సృష్టించిన రూమ్‌లో మీరు ఇప్పటికీ చేరవచ్చు.</string>
     <string name="listen_together_create_room">రూమ్ సృష్టించు</string>
     <string name="listen_together_create_room_desc">రూమ్ సృష్టించి, కోడ్‌ను మీ స్నేహితులతో షేర్ చేయండి</string>
     <string name="listen_together_join_room">రూమ్‌లో చేరు</string>
@@ -782,7 +782,7 @@
     <string name="together_up_next">తర్వాత %d</string>
     <string name="together_suggested_by">%s సూచించారు</string>
     <string name="together_share_invite">షేర్ చేయి</string>
-    <string name="together_invite_text">Blazifyలో నాతో కలిసి వినండి. రూమ్ %1$s: %2$s</string>
+    <string name="together_invite_text">rym-usixలో నాతో కలిసి వినండి. రూమ్ %1$s: %2$s</string>
     <string name="together_qr">QR కోడ్</string>
     <string name="together_scan_to_join">చేరడానికి స్కాన్ చేయండి</string>
     <string name="together_scan_desc">ఆహ్వానం తెరవడానికి ఫోన్ కెమెరాను ఈ కోడ్ వైపు చూపండి.</string>
@@ -883,7 +883,7 @@
     <string name="clear_recognition_history_confirm">మొత్తం గుర్తింపు చరిత్రను ఖచ్చితంగా క్లియర్ చేయాలనుకుంటున్నారా?</string>
     <string name="delete_from_history">చరిత్ర నుండి తొలగించు</string>
     <string name="re_listen">మళ్లీ విను</string>
-    <string name="play_on_app">Blazifyలో ప్లే చేయి</string>
+    <string name="play_on_app">rym-usixలో ప్లే చేయి</string>
     <string name="qs_tile_music_recognizer">సంగీతాన్ని గుర్తించు</string>
     <string name="recognition_notification_channel_name">సంగీత గుర్తింపు</string>
     <string name="recognition_notification_channel_desc">క్విక్ సెట్టింగ్‌ల నుండి పాటను గుర్తిస్తున్నప్పుడు నోటిఫికేషన్ చూపిస్తుంది</string>
@@ -891,7 +891,7 @@
     <string name="recognition_notification_processing">గుర్తిస్తోంది…</string>
     <string name="recognition_notification_no_match">సరిపోలిక దొరకలేదు</string>
     <string name="recognition_notification_failed">గుర్తింపు విఫలమైంది</string>
-    <string name="listen_on_rymusix">Blazifyలో వినండి</string>
+    <string name="listen_on_rymusix">rym-usixలో వినండి</string>
     <string name="map_csv_columns">CSV నిలువు వరుసలను మ్యాప్ చేయి</string>
     <string name="first_row_is_header">మొదటి వరుస హెడర్</string>
     <string name="artist_name_column">కళాకారుడి పేరు నిలువు వరుస</string>
@@ -1015,7 +1015,7 @@
     <string name="like_what_i_do">నా పని నచ్చిందా?</string>
     <string name="buy_mo_a_coffee">నాకు ఒక కాఫీ ఇప్పించండి!</string>
     <string name="community_and_info">కమ్యూనిటీ &amp; సమాచారం</string>
-    <string name="rymusix">BLAZIFY</string>
+    <string name="rymusix">RYMUSIX</string>
     <string name="wanna_play_favorite_song">వారికి ఇష్టమైన పాటను ప్లే చేయాలా?</string>
     <string name="yeah">అవును!</string>
     <string name="stands_with_palestine">ఈ ప్రాజెక్ట్ పాలస్తీనాకు అండగా ఉంది 🇵🇸</string>
@@ -1133,7 +1133,7 @@
     <string name="about_developer_role">డెవలపర్</string>
     <string name="about_me_body">Rymusix is maintained as an independent open-source music player, with a focus on simple, personal and reliable everyday listening. Thank you for supporting the project.</string>
     <string name="buy_me_a_coffee">నాకు ఒక కాఫీ ఇప్పించండి</string>
-    <string name="coffee_dialog_subtitle">Blazifyకి మద్దతు ఇవ్వడానికి కోడ్‌ను స్కాన్ చేయండి</string>
+    <string name="coffee_dialog_subtitle">rym-usixకి మద్దతు ఇవ్వడానికి కోడ్‌ను స్కాన్ చేయండి</string>
     <string name="made_with_love">Made with ❤️ by Riyank Azis</string>
     <string name="about_open_source">GPL-3.0 కింద ఉచితం మరియు ఓపెన్ సోర్స్</string>
     <string name="arrange">అమర్చు</string>
@@ -1189,16 +1189,16 @@
     <string name="local_music_kb">%1$d KB</string>
     <string name="local_music_mb">%1$d MB</string>
     <string name="edit_tags">వివరాలు సవరించు</string>
-    <string name="edit_tags_desc">Blazifyలో చూపే శీర్షిక, కళాకారుడు లేదా ఆల్బమ్‌ను మార్చండి</string>
+    <string name="edit_tags_desc">rym-usixలో చూపే శీర్షిక, కళాకారుడు లేదా ఆల్బమ్‌ను మార్చండి</string>
     <string name="edit_tags_title">శీర్షిక</string>
     <string name="edit_tags_artist">కళాకారుడు</string>
     <string name="edit_tags_album">ఆల్బమ్</string>
     <string name="edit_tags_save">సేవ్ చేయి</string>
     <string name="edit_tags_reset">ఫైల్ ట్యాగ్‌లు ఉపయోగించు</string>
-    <string name="edit_tags_note">Blazifyలో మాత్రమే చూపబడుతుంది. ఫైల్‌ను మార్చడం జరగదు, కాబట్టి ఇతర యాప్‌లు దాని అసలు ట్యాగ్‌లనే చూస్తాయి.</string>
-    <string name="local_music_permission">ఆడియో ఫైల్‌లను చదవడానికి Blazifyకి అనుమతి కావాలి</string>
+    <string name="edit_tags_note">rym-usixలో మాత్రమే చూపబడుతుంది. ఫైల్‌ను మార్చడం జరగదు, కాబట్టి ఇతర యాప్‌లు దాని అసలు ట్యాగ్‌లనే చూస్తాయి.</string>
+    <string name="local_music_permission">ఆడియో ఫైల్‌లను చదవడానికి rym-usixకి అనుమతి కావాలి</string>
     <string name="blaze_greeting_default_name">సంగీత ప్రియులు</string>
-    <string name="star_on_github">GitHubలో Blazifyకి స్టార్ ఇవ్వండి</string>
+    <string name="star_on_github">GitHubలో rym-usixకి స్టార్ ఇవ్వండి</string>
     <string name="star_prompt_title">rymusix బాగుందా?</string>
     <string name="star_prompt_body">దీన్ని ఒక్క వ్యక్తి రూపొందించి ఉచితంగా ఇస్తున్నారు, ప్రకటనలు లేవు, ఏదీ ట్రాక్ చేయబడదు. ఇతరులు దీన్ని కనుగొనేది ఎక్కువగా GitHubలోని స్టార్‌ల ద్వారానే.</string>
     <string name="star_prompt_yes">స్టార్ ఇవ్వండి</string>
@@ -1463,7 +1463,7 @@
     <string name="wrapped_msg_3_reveal">**%d నిమిషాలు** చిన్నగా, తీయగా, సూటిగా.</string>
     <string name="wrapped_msg_4_tease">మౌనం బంగారం అంటారు...</string>
     <string name="wrapped_msg_4_reveal">కానీ మీరు **%d నిమిషాల** సందడినే ఇష్టపడ్డారు.</string>
-    <string name="wrapped_msg_5_tease">మీరు Blazifyని ఇటీవలే కనుగొన్నట్లున్నారు...</string>
+    <string name="wrapped_msg_5_tease">మీరు rym-usixని ఇటీవలే కనుగొన్నట్లున్నారు...</string>
     <string name="wrapped_msg_5_reveal">మరియు **%d నిమిషాలు** పాటలకు అంకితం చేశారు.</string>
     <string name="wrapped_msg_6_tease">సంగీతం కాకుండా మీకు ఒక జీవితం ఉంది.</string>
     <string name="wrapped_msg_6_reveal">**%d నిమిషాలు** ఆరోగ్యకరమైన సమతుల్యం. మేము దాన్ని గౌరవిస్తాం.</string>
