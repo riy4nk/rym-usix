@@ -1,7 +1,7 @@
-package com.blazify.innertube
+package com.rymusix.innertube
 
-import com.blazify.innertube.models.YouTubeClient
-import com.blazify.innertube.models.response.PlayerResponse
+import com.rymusix.innertube.models.YouTubeClient
+import com.rymusix.innertube.models.response.PlayerResponse
 import io.ktor.http.URLBuilder
 import io.ktor.http.parseQueryString
 import okhttp3.OkHttpClient

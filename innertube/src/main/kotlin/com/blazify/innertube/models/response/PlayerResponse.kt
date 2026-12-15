@@ -1,12 +1,12 @@
-package com.blazify.innertube.models.response
+package com.rymusix.innertube.models.response
 
-import com.blazify.innertube.models.ResponseContext
-import com.blazify.innertube.models.Thumbnails
+import com.rymusix.innertube.models.ResponseContext
+import com.rymusix.innertube.models.Thumbnails
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
 /**
- * PlayerResponse with [com.blazify.innertube.models.YouTubeClient.WEB_REMIX] client
+ * PlayerResponse with [com.rymusix.innertube.models.YouTubeClient.WEB_REMIX] client
  */
 @Serializable
 data class PlayerResponse(

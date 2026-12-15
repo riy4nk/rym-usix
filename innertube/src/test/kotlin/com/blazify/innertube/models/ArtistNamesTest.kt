@@ -1,6 +1,6 @@
-package com.blazify.innertube.models
+package com.rymusix.innertube.models
 
-import com.blazify.innertube.pages.PageHelper
+import com.rymusix.innertube.pages.PageHelper
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

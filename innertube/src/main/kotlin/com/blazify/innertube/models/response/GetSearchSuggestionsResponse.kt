@@ -1,6 +1,6 @@
-package com.blazify.innertube.models.response
+package com.rymusix.innertube.models.response
 
-import com.blazify.innertube.models.SearchSuggestionsSectionRenderer
+import com.rymusix.innertube.models.SearchSuggestionsSectionRenderer
 import kotlinx.serialization.Serializable
 
 @Serializable

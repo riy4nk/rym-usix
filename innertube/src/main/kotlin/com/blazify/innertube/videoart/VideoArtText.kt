@@ -1,4 +1,4 @@
-package com.blazify.innertube.videoart
+package com.rymusix.innertube.videoart
 
 import java.text.Normalizer
 import java.util.Locale

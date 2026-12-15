@@ -1,4 +1,4 @@
-package com.blazify.kugou.models
+package com.rymusix.kugou.models
 
 import kotlinx.serialization.Serializable
 

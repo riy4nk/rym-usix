@@ -1,18 +1,18 @@
-package com.blazify.innertube.models.response
+package com.rymusix.innertube.models.response
 
-import com.blazify.innertube.models.Button
-import com.blazify.innertube.models.Continuation
-import com.blazify.innertube.models.GridRenderer
-import com.blazify.innertube.models.Menu
-import com.blazify.innertube.models.MusicDetailHeaderRenderer
-import com.blazify.innertube.models.MusicEditablePlaylistDetailHeaderRenderer
-import com.blazify.innertube.models.MusicShelfRenderer
-import com.blazify.innertube.models.ResponseContext
-import com.blazify.innertube.models.Runs
-import com.blazify.innertube.models.SectionListRenderer
-import com.blazify.innertube.models.SubscriptionButton
-import com.blazify.innertube.models.Tabs
-import com.blazify.innertube.models.ThumbnailRenderer
+import com.rymusix.innertube.models.Button
+import com.rymusix.innertube.models.Continuation
+import com.rymusix.innertube.models.GridRenderer
+import com.rymusix.innertube.models.Menu
+import com.rymusix.innertube.models.MusicDetailHeaderRenderer
+import com.rymusix.innertube.models.MusicEditablePlaylistDetailHeaderRenderer
+import com.rymusix.innertube.models.MusicShelfRenderer
+import com.rymusix.innertube.models.ResponseContext
+import com.rymusix.innertube.models.Runs
+import com.rymusix.innertube.models.SectionListRenderer
+import com.rymusix.innertube.models.SubscriptionButton
+import com.rymusix.innertube.models.Tabs
+import com.rymusix.innertube.models.ThumbnailRenderer
 import kotlinx.serialization.Serializable
 
 @Serializable

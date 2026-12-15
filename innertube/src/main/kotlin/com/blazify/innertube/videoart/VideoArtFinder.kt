@@ -1,12 +1,12 @@
-package com.blazify.innertube.videoart
+package com.rymusix.innertube.videoart
 
-import com.blazify.innertube.videoart.VideoArtText.LYRIC_WORDS
-import com.blazify.innertube.videoart.VideoArtText.badWord
-import com.blazify.innertube.videoart.VideoArtText.contains
-import com.blazify.innertube.videoart.VideoArtText.coreTitle
-import com.blazify.innertube.videoart.VideoArtText.fold
-import com.blazify.innertube.videoart.VideoArtText.hasGoodWord
-import com.blazify.innertube.videoart.VideoArtText.words
+import com.rymusix.innertube.videoart.VideoArtText.LYRIC_WORDS
+import com.rymusix.innertube.videoart.VideoArtText.badWord
+import com.rymusix.innertube.videoart.VideoArtText.contains
+import com.rymusix.innertube.videoart.VideoArtText.coreTitle
+import com.rymusix.innertube.videoart.VideoArtText.fold
+import com.rymusix.innertube.videoart.VideoArtText.hasGoodWord
+import com.rymusix.innertube.videoart.VideoArtText.words
 import kotlin.math.abs
 import kotlin.math.log10
 import kotlin.math.max

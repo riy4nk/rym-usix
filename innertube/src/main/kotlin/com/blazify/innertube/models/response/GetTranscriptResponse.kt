@@ -1,4 +1,4 @@
-package com.blazify.innertube.models.response
+package com.rymusix.innertube.models.response
 
 import kotlinx.serialization.Serializable
 

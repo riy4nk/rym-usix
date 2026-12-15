@@ -1,9 +1,9 @@
-package com.blazify.innertube.models.response
+package com.rymusix.innertube.models.response
 
-import com.blazify.innertube.models.NavigationEndpoint
-import com.blazify.innertube.models.PlaylistPanelRenderer
-import com.blazify.innertube.models.Tabs
-import com.blazify.innertube.models.YouTubeDataPage
+import com.rymusix.innertube.models.NavigationEndpoint
+import com.rymusix.innertube.models.PlaylistPanelRenderer
+import com.rymusix.innertube.models.Tabs
+import com.rymusix.innertube.models.YouTubeDataPage
 import kotlinx.serialization.Serializable
 
 @Serializable

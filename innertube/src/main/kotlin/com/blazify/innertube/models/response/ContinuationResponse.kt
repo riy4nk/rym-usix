@@ -1,6 +1,6 @@
-package com.blazify.innertube.models.response
+package com.rymusix.innertube.models.response
  
- import com.blazify.innertube.models.MusicShelfRenderer
+ import com.rymusix.innertube.models.MusicShelfRenderer
  import kotlinx.serialization.Serializable
  
  @Serializable

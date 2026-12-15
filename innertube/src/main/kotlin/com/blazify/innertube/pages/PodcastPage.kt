@@ -1,13 +1,13 @@
-package com.blazify.innertube.pages
+package com.rymusix.innertube.pages
 
-import com.blazify.innertube.models.Album
-import com.blazify.innertube.models.Artist
-import com.blazify.innertube.models.EpisodeItem
-import com.blazify.innertube.models.MusicMultiRowListItemRenderer
-import com.blazify.innertube.models.MusicResponsiveListItemRenderer
-import com.blazify.innertube.models.PodcastItem
-import com.blazify.innertube.models.splitBySeparator
-import com.blazify.innertube.utils.parseTime
+import com.rymusix.innertube.models.Album
+import com.rymusix.innertube.models.Artist
+import com.rymusix.innertube.models.EpisodeItem
+import com.rymusix.innertube.models.MusicMultiRowListItemRenderer
+import com.rymusix.innertube.models.MusicResponsiveListItemRenderer
+import com.rymusix.innertube.models.PodcastItem
+import com.rymusix.innertube.models.splitBySeparator
+import com.rymusix.innertube.utils.parseTime
 
 data class PodcastPage(
     val podcast: PodcastItem,

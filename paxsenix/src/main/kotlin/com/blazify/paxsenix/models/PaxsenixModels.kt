@@ -1,4 +1,4 @@
-package com.blazify.paxsenix.models
+package com.rymusix.paxsenix.models
 
 import kotlinx.serialization.Serializable
 

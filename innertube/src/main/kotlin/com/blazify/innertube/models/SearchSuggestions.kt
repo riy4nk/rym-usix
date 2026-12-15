@@ -1,4 +1,4 @@
-package com.blazify.innertube.models
+package com.rymusix.innertube.models
 
 data class SearchSuggestions(
     val queries: List<String>,

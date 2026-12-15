@@ -1,14 +1,14 @@
-package com.blazify.innertube
+package com.rymusix.innertube
 
-import com.blazify.innertube.models.Context
-import com.blazify.innertube.models.MediaInfo
-import com.blazify.innertube.models.ReturnYouTubeDislikeResponse
-import com.blazify.innertube.models.YouTubeClient
-import com.blazify.innertube.models.YouTubeLocale
-import com.blazify.innertube.models.body.*
-import com.blazify.innertube.models.response.NextResponse
-import com.blazify.innertube.utils.parseCookieString
-import com.blazify.innertube.utils.sha1
+import com.rymusix.innertube.models.Context
+import com.rymusix.innertube.models.MediaInfo
+import com.rymusix.innertube.models.ReturnYouTubeDislikeResponse
+import com.rymusix.innertube.models.YouTubeClient
+import com.rymusix.innertube.models.YouTubeLocale
+import com.rymusix.innertube.models.body.*
+import com.rymusix.innertube.models.response.NextResponse
+import com.rymusix.innertube.utils.parseCookieString
+import com.rymusix.innertube.utils.sha1
 import io.ktor.client.*
 import io.ktor.client.call.body
 import io.ktor.client.engine.okhttp.*
@@ -126,7 +126,7 @@ class InnerTube {
 
                 // A handshake that never finishes moves on to the next address in seconds, not a
                 // minute: half-working IPv6 used to hold Home on placeholders that long.
-                com.blazify.innertube.utils.HandshakeLimit.apply(this)
+                com.rymusix.innertube.utils.HandshakeLimit.apply(this)
                 
                 // Cache configuration for better performance
                 cache(
@@ -479,7 +479,7 @@ class InnerTube {
             ytClient(client, setLogin = true)
             // Asked as the Google account itself: asked as one of its channels, the answer
             // can be only that channel's.
-            setBody(com.blazify.innertube.models.body.AccountsListBody(client.toContext(locale, visitorData, null)))
+            setBody(com.rymusix.innertube.models.body.AccountsListBody(client.toContext(locale, visitorData, null)))
         }
     }
 

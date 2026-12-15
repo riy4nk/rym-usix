@@ -1,6 +1,6 @@
-package com.blazify.innertube.pages
+package com.rymusix.innertube.pages
 
-import com.blazify.innertube.models.YTItem
+import com.rymusix.innertube.models.YTItem
 
 data class LibraryContinuationPage(
     val items: List<YTItem>,

@@ -1,4 +1,4 @@
-package com.blazify.innertube.models
+package com.rymusix.innertube.models
 
 data class AccountInfo(
     val name: String,

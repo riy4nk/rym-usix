@@ -1,4 +1,4 @@
-package com.blazify.innertube.videoart
+package com.rymusix.innertube.videoart
 
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonElement

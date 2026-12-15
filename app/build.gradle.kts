@@ -20,9 +20,9 @@ if (localPropertiesFile.exists()) {
     localProperties.load(localPropertiesFile.inputStream())
 }
 
-val baseApplicationId = "com.blazify.music"
-val applicationIdOverride = System.getenv("BLAZIFY_APPLICATION_ID")?.takeIf { it.isNotBlank() }
-val appNameOverride = System.getenv("BLAZIFY_APP_NAME")?.takeIf { it.isNotBlank() }
+val baseApplicationId = "app.riynk.rymusix"
+val applicationIdOverride = System.getenv("RYMUSIX_APPLICATION_ID")?.takeIf { it.isNotBlank() }
+val appNameOverride = System.getenv("RYMUSIX_APP_NAME")?.takeIf { it.isNotBlank() }
 val debugKeystorePathOverride = System.getenv("BLAZIFY_DEBUG_KEYSTORE_PATH")?.takeIf { it.isNotBlank() }
 val debugKeystorePassword = System.getenv("BLAZIFY_DEBUG_KEYSTORE_PASSWORD")?.takeIf { it.isNotBlank() } ?: "android"
 
@@ -101,7 +101,7 @@ abstract class GenerateProtoTask : DefaultTask() {
 }
 
 android {
-    namespace = "com.blazify.music"
+    namespace = "app.riynk.rymusix"
     compileSdk = 37
 
     defaultConfig {
@@ -110,7 +110,7 @@ android {
         targetSdk = 36
         versionCode = 166
         versionName = "9.21.0"
-        resValue("string", "app_name", appNameOverride ?: "Blazify")
+        resValue("string", "app_name", appNameOverride ?: "rymusix")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables.useSupportLibrary = true
@@ -122,7 +122,7 @@ android {
             abiFilters += listOf("arm64-v8a", "armeabi-v7a", "x86_64", "x86")
         }
 
-        // Blazify's Last.fm API account, read from local.properties (never committed) or the
+        // rymusix's Last.fm API account, read from local.properties (never committed) or the
         // environment. Builds without it ask the user for their own key in Last.fm settings.
         val lastFmKey = localProperties.getProperty("LASTFM_API_KEY") ?: System.getenv("LASTFM_API_KEY") ?: ""
         val lastFmSecret = localProperties.getProperty("LASTFM_SECRET") ?: System.getenv("LASTFM_SECRET") ?: ""
@@ -137,7 +137,7 @@ android {
         buildConfigField("boolean", "FORCE_STAR_PROMPT", "${project.findProperty("forceStarPrompt") == "true"}")
         // Test copies only: offer a made-up update on every launch (-PforceUpdatePrompt=true).
         buildConfigField("boolean", "FORCE_UPDATE_PROMPT", "${project.findProperty("forceUpdatePrompt") == "true"}")
-        // Blazify's own Discord application, so friends see "Blazify" in your status
+        // rymusix's own Discord application, so friends see "rymusix" in your status
         buildConfigField("Long", "DISCORD_APP_ID", "1564500874733297664L")
     }
 
@@ -242,7 +242,7 @@ android {
             }
             isDebuggable = true
             if (appNameOverride == null) {
-                resValue("string", "app_name", "Blazify Debug")
+                resValue("string", "app_name", "rymusix Debug")
             }
             signingConfig =
                 if (workflowDebugKeystoreFile != null) {
@@ -418,7 +418,7 @@ dependencies {
     implementation(libs.compose.ui)
     implementation(libs.compose.ui.util)
     // Design-preview tooling only in debug builds: in a release it adds an exported
-    // PreviewActivity that any app could open, and Blazify uses none of it
+    // PreviewActivity that any app could open, and rymusix uses none of it
     debugImplementation(libs.compose.ui.tooling)
     implementation(libs.compose.animation)
     implementation(libs.compose.reorderable)

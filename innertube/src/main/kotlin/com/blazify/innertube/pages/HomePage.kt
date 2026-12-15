@@ -1,25 +1,25 @@
-package com.blazify.innertube.pages
+package com.rymusix.innertube.pages
 
-import com.blazify.innertube.models.Album
-import com.blazify.innertube.models.AlbumItem
-import com.blazify.innertube.models.Artist
-import com.blazify.innertube.models.ArtistItem
-import com.blazify.innertube.models.BrowseEndpoint
-import com.blazify.innertube.models.EpisodeItem
-import com.blazify.innertube.models.MusicCarouselShelfRenderer
-import com.blazify.innertube.models.MusicMultiRowListItemRenderer
-import com.blazify.innertube.models.MusicResponsiveListItemRenderer
-import com.blazify.innertube.models.MusicTwoRowItemRenderer
-import com.blazify.innertube.models.PlaylistItem
-import com.blazify.innertube.models.PodcastItem
-import com.blazify.innertube.models.SectionListRenderer
-import com.blazify.innertube.models.SongItem
-import com.blazify.innertube.models.YTItem
-import com.blazify.innertube.models.oddElements
-import com.blazify.innertube.models.splitBySeparator
-import com.blazify.innertube.models.filterExplicit
-import com.blazify.innertube.models.filterVideoSongs
-import com.blazify.innertube.utils.parseTime
+import com.rymusix.innertube.models.Album
+import com.rymusix.innertube.models.AlbumItem
+import com.rymusix.innertube.models.Artist
+import com.rymusix.innertube.models.ArtistItem
+import com.rymusix.innertube.models.BrowseEndpoint
+import com.rymusix.innertube.models.EpisodeItem
+import com.rymusix.innertube.models.MusicCarouselShelfRenderer
+import com.rymusix.innertube.models.MusicMultiRowListItemRenderer
+import com.rymusix.innertube.models.MusicResponsiveListItemRenderer
+import com.rymusix.innertube.models.MusicTwoRowItemRenderer
+import com.rymusix.innertube.models.PlaylistItem
+import com.rymusix.innertube.models.PodcastItem
+import com.rymusix.innertube.models.SectionListRenderer
+import com.rymusix.innertube.models.SongItem
+import com.rymusix.innertube.models.YTItem
+import com.rymusix.innertube.models.oddElements
+import com.rymusix.innertube.models.splitBySeparator
+import com.rymusix.innertube.models.filterExplicit
+import com.rymusix.innertube.models.filterVideoSongs
+import com.rymusix.innertube.utils.parseTime
 import timber.log.Timber
 
 data class HomePage(

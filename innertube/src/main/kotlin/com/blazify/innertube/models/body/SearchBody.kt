@@ -1,6 +1,6 @@
-package com.blazify.innertube.models.body
+package com.rymusix.innertube.models.body
 
-import com.blazify.innertube.models.Context
+import com.rymusix.innertube.models.Context
 import kotlinx.serialization.Serializable
 
 @Serializable

@@ -1,10 +1,10 @@
-package com.blazify.innertube.pages
+package com.rymusix.innertube.pages
 
-import com.blazify.innertube.models.Album
-import com.blazify.innertube.models.MusicResponsiveListItemRenderer
-import com.blazify.innertube.models.PlaylistItem
-import com.blazify.innertube.models.SongItem
-import com.blazify.innertube.utils.parseTime
+import com.rymusix.innertube.models.Album
+import com.rymusix.innertube.models.MusicResponsiveListItemRenderer
+import com.rymusix.innertube.models.PlaylistItem
+import com.rymusix.innertube.models.SongItem
+import com.rymusix.innertube.utils.parseTime
 import timber.log.Timber
 
 data class PlaylistPage(

@@ -1,8 +1,8 @@
-package com.blazify.innertube.models.response
+package com.rymusix.innertube.models.response
 
-import com.blazify.innertube.models.Continuation
-import com.blazify.innertube.models.MusicResponsiveListItemRenderer
-import com.blazify.innertube.models.Tabs
+import com.rymusix.innertube.models.Continuation
+import com.rymusix.innertube.models.MusicResponsiveListItemRenderer
+import com.rymusix.innertube.models.Tabs
 import kotlinx.serialization.Serializable
 
 @Serializable

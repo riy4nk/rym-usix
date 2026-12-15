@@ -1,4 +1,4 @@
-package com.blazify.innertube
+package com.rymusix.innertube
 
 object YouTubeConstants {
     const val DEFAULT_TOP_RESULT = "Top result"

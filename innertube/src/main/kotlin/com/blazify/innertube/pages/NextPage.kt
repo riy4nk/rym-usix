@@ -1,14 +1,14 @@
-package com.blazify.innertube.pages
+package com.rymusix.innertube.pages
 
-import com.blazify.innertube.models.Album
-import com.blazify.innertube.models.Artist
-import com.blazify.innertube.models.BrowseEndpoint
-import com.blazify.innertube.models.PlaylistPanelVideoRenderer
-import com.blazify.innertube.models.SongItem
-import com.blazify.innertube.models.WatchEndpoint
-import com.blazify.innertube.models.oddElements
-import com.blazify.innertube.models.splitBySeparator
-import com.blazify.innertube.utils.parseTime
+import com.rymusix.innertube.models.Album
+import com.rymusix.innertube.models.Artist
+import com.rymusix.innertube.models.BrowseEndpoint
+import com.rymusix.innertube.models.PlaylistPanelVideoRenderer
+import com.rymusix.innertube.models.SongItem
+import com.rymusix.innertube.models.WatchEndpoint
+import com.rymusix.innertube.models.oddElements
+import com.rymusix.innertube.models.splitBySeparator
+import com.rymusix.innertube.utils.parseTime
 
 data class NextResult(
     val title: String? = null,

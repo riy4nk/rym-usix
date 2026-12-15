@@ -1,10 +1,10 @@
-package com.blazify.innertube.pages
+package com.rymusix.innertube.pages
 
-import com.blazify.innertube.models.AlbumItem
-import com.blazify.innertube.models.Artist
-import com.blazify.innertube.models.MusicTwoRowItemRenderer
-import com.blazify.innertube.models.oddElements
-import com.blazify.innertube.models.splitBySeparator
+import com.rymusix.innertube.models.AlbumItem
+import com.rymusix.innertube.models.Artist
+import com.rymusix.innertube.models.MusicTwoRowItemRenderer
+import com.rymusix.innertube.models.oddElements
+import com.rymusix.innertube.models.splitBySeparator
 
 object NewReleaseAlbumPage {
     fun fromMusicTwoRowItemRenderer(renderer: MusicTwoRowItemRenderer): AlbumItem? {

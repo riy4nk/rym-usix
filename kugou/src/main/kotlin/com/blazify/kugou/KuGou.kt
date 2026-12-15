@@ -1,9 +1,9 @@
-package com.blazify.kugou
+package com.rymusix.kugou
 
-import com.blazify.kugou.models.DownloadLyricsResponse
-import com.blazify.kugou.models.Keyword
-import com.blazify.kugou.models.SearchLyricsResponse
-import com.blazify.kugou.models.SearchSongResponse
+import com.rymusix.kugou.models.DownloadLyricsResponse
+import com.rymusix.kugou.models.Keyword
+import com.rymusix.kugou.models.SearchLyricsResponse
+import com.rymusix.kugou.models.SearchSongResponse
 import io.ktor.client.HttpClient
 import io.ktor.client.call.body
 import io.ktor.client.plugins.compression.ContentEncoding

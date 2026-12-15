@@ -1,10 +1,10 @@
-package com.blazify.innertube.pages
+package com.rymusix.innertube.pages
 
-import com.blazify.innertube.models.Artist
-import com.blazify.innertube.models.Menu
-import com.blazify.innertube.models.MusicResponsiveListItemRenderer.FlexColumn
-import com.blazify.innertube.models.Run
-import com.blazify.innertube.models.isArtistName
+import com.rymusix.innertube.models.Artist
+import com.rymusix.innertube.models.Menu
+import com.rymusix.innertube.models.MusicResponsiveListItemRenderer.FlexColumn
+import com.rymusix.innertube.models.Run
+import com.rymusix.innertube.models.isArtistName
 import timber.log.Timber
 
 object PageHelper {

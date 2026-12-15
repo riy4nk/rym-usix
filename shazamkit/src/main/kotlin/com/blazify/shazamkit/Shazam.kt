@@ -1,9 +1,9 @@
-package com.blazify.shazamkit
+package com.rymusix.shazamkit
 
-import com.blazify.shazamkit.models.RecognitionResult
-import com.blazify.shazamkit.models.ShazamRequestJson
+import com.rymusix.shazamkit.models.RecognitionResult
+import com.rymusix.shazamkit.models.ShazamRequestJson
 import timber.log.Timber
-import com.blazify.shazamkit.models.ShazamResponseJson
+import com.rymusix.shazamkit.models.ShazamResponseJson
 import io.ktor.client.HttpClient
 import io.ktor.client.call.body
 import io.ktor.client.engine.cio.CIO

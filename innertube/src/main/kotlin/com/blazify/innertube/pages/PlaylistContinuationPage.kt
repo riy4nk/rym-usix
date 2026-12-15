@@ -1,6 +1,6 @@
-package com.blazify.innertube.pages
+package com.rymusix.innertube.pages
 
-import com.blazify.innertube.models.SongItem
+import com.rymusix.innertube.models.SongItem
 
 data class PlaylistContinuationPage(
     val songs: List<SongItem>,

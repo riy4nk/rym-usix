@@ -1,8 +1,8 @@
-package com.blazify.lrclib
+package com.rymusix.lrclib
 
-import com.blazify.lrclib.models.Track
-import com.blazify.lrclib.models.bestMatchingFor
-import com.blazify.lrclib.models.bestMatchingForRelaxed
+import com.rymusix.lrclib.models.Track
+import com.rymusix.lrclib.models.bestMatchingFor
+import com.rymusix.lrclib.models.bestMatchingForRelaxed
 import io.ktor.client.HttpClient
 import io.ktor.client.call.body
 import io.ktor.client.engine.cio.CIO

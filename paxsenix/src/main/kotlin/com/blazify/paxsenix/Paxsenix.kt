@@ -1,11 +1,11 @@
-package com.blazify.paxsenix
+package com.rymusix.paxsenix
 
 import android.content.Context
-import com.blazify.music.betterlyrics.TTMLParser
-import com.blazify.paxsenix.models.AppleMusicSearchResponse
-import com.blazify.paxsenix.models.LyricsResponse
+import app.riynk.rymusix.betterlyrics.TTMLParser
+import com.rymusix.paxsenix.models.AppleMusicSearchResponse
+import com.rymusix.paxsenix.models.LyricsResponse
 
-import com.blazify.paxsenix.models.SearchResult
+import com.rymusix.paxsenix.models.SearchResult
 import io.ktor.client.HttpClient
 import io.ktor.client.call.body
 import io.ktor.client.engine.cio.CIO
@@ -63,7 +63,7 @@ object Paxsenix {
 
                 defaultRequest {
                     url("https://lyrics.paxsenix.org")
-                    header("User-Agent", "Blazify/$appVersion")
+                    header("User-Agent", "rymusix/$appVersion")
                 }
 
                 expectSuccess = true

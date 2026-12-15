@@ -1,6 +1,6 @@
-package com.blazify.innertube.utils
+package com.rymusix.innertube.utils
 
-import com.blazify.innertube.models.WatchEndpoint
+import com.rymusix.innertube.models.WatchEndpoint
 
 /**
  * Utility class for parsing YouTube and YouTube Music URLs.

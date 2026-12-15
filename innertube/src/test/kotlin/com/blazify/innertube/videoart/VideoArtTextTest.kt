@@ -1,15 +1,15 @@
-package com.blazify.innertube.videoart
+package com.rymusix.innertube.videoart
 
-import com.blazify.innertube.videoart.VideoArtText.badWord
-import com.blazify.innertube.videoart.VideoArtText.contains
-import com.blazify.innertube.videoart.VideoArtText.containsWords
-import com.blazify.innertube.videoart.VideoArtText.coreTitle
-import com.blazify.innertube.videoart.VideoArtText.fold
-import com.blazify.innertube.videoart.VideoArtText.hasGoodWord
-import com.blazify.innertube.videoart.VideoArtText.parseSeconds
-import com.blazify.innertube.videoart.VideoArtText.parseViews
-import com.blazify.innertube.videoart.VideoArtText.splitArtists
-import com.blazify.innertube.videoart.VideoArtText.words
+import com.rymusix.innertube.videoart.VideoArtText.badWord
+import com.rymusix.innertube.videoart.VideoArtText.contains
+import com.rymusix.innertube.videoart.VideoArtText.containsWords
+import com.rymusix.innertube.videoart.VideoArtText.coreTitle
+import com.rymusix.innertube.videoart.VideoArtText.fold
+import com.rymusix.innertube.videoart.VideoArtText.hasGoodWord
+import com.rymusix.innertube.videoart.VideoArtText.parseSeconds
+import com.rymusix.innertube.videoart.VideoArtText.parseViews
+import com.rymusix.innertube.videoart.VideoArtText.splitArtists
+import com.rymusix.innertube.videoart.VideoArtText.words
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

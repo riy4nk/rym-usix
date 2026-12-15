@@ -1,6 +1,6 @@
-package com.blazify.innertube.videoart
+package com.rymusix.innertube.videoart
 
-import com.blazify.innertube.videoart.VideoArtSamples.Sample
+import com.rymusix.innertube.videoart.VideoArtSamples.Sample
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

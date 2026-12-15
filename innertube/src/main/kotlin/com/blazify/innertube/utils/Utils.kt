@@ -1,8 +1,8 @@
-package com.blazify.innertube.utils
+package com.rymusix.innertube.utils
 
-import com.blazify.innertube.YouTube
-import com.blazify.innertube.pages.LibraryPage
-import com.blazify.innertube.pages.PlaylistPage
+import com.rymusix.innertube.YouTube
+import com.rymusix.innertube.pages.LibraryPage
+import com.rymusix.innertube.pages.PlaylistPage
 import java.security.MessageDigest
 
 @JvmName("completedLibrary")

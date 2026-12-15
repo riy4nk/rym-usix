@@ -1,7 +1,7 @@
-# 🔥 Blazify Roadmap
+# 🔥 rymusix Roadmap
 
 What's coming next, what's being considered, how you can decide what gets
-built, and everything that has shipped so far, version by version. Blazify is
+built, and everything that has shipped so far, version by version. rymusix is
 shaped by the people who use it, so your votes and ideas really do change the order.
 
 **Jump to:** [Have your say](#️-have-your-say) ·
@@ -14,15 +14,15 @@ shaped by the people who use it, so your votes and ideas really do change the or
 ## 🗳️ Have your say
 
 - **Vote.** Every idea below has its own post in
-  [Discussions › Ideas](https://github.com/rajendra7169/blazify/discussions/categories/ideas).
+  [Discussions › Ideas](https://github.com/rajendra7169/rymusix/discussions/categories/ideas).
   Press the ⬆️ upvote arrow on the ones you want most. The most wanted get built first.
 - **Suggest.** Something missing? Open a
-  [feature request](https://github.com/rajendra7169/blazify/issues/new?template=feature_request.yml)
-  or a [UI/UX suggestion](https://github.com/rajendra7169/blazify/issues/new?template=ui_ux_suggestion.yml).
+  [feature request](https://github.com/rajendra7169/rymusix/issues/new?template=feature_request.yml)
+  or a [UI/UX suggestion](https://github.com/rajendra7169/rymusix/issues/new?template=ui_ux_suggestion.yml).
 - **Try betas.** Switch on **Get beta updates** in **Settings › Updater** to get
   new versions before everyone else, and tell us what breaks.
 - **Report.** Found something broken? A
-  [bug report](https://github.com/rajendra7169/blazify/issues/new?template=bug_report.yml)
+  [bug report](https://github.com/rajendra7169/rymusix/issues/new?template=bug_report.yml)
   takes a minute, and only one box is required. **Settings › About › Report a
   problem › Copy everything** gives us what we need to fix it.
 
@@ -41,8 +41,8 @@ Decided, and waiting their turn.
 
 | Idea | What it means | |
 | --- | --- | --- |
-| **New release alerts** | A notification when an artist you follow releases something new | [Vote](https://github.com/rajendra7169/blazify/discussions/9) |
-| **Search inside the lyrics** | Find a word or line in the lyrics and jump straight to it | [Vote](https://github.com/rajendra7169/blazify/discussions/14) |
+| **New release alerts** | A notification when an artist you follow releases something new | [Vote](https://github.com/rajendra7169/rymusix/discussions/9) |
+| **Search inside the lyrics** | Find a word or line in the lyrics and jump straight to it | [Vote](https://github.com/rajendra7169/rymusix/discussions/14) |
 
 ---
 
@@ -52,19 +52,19 @@ Not decided yet. Enough votes move an idea up to Planned.
 
 | Idea | What it means | |
 | --- | --- | --- |
-| **Animated album art** | Moving artwork in the player, like Apple Music's | [Vote](https://github.com/rajendra7169/blazify/discussions/8) · [#53](https://github.com/rajendra7169/blazify/issues/53) |
-| **Save downloads to phone storage** | Downloads as normal music files that other apps can play | [#25](https://github.com/rajendra7169/blazify/issues/25) |
-| **Import liked songs from YouTube Music** | Bring your YouTube Music likes in at once | [Discuss](https://github.com/rajendra7169/blazify/discussions/45) |
-| **A new player theme** | Another player design to choose from | [Vote](https://github.com/rajendra7169/blazify/discussions/55) |
-| **Your own music server** | Play from Jellyfin, Navidrome or any Subsonic server | [Vote](https://github.com/rajendra7169/blazify/discussions/6) |
-| **Android TV layout** | Big-screen, remote-friendly Blazify | [Vote](https://github.com/rajendra7169/blazify/discussions/7) |
+| **Animated album art** | Moving artwork in the player, like Apple Music's | [Vote](https://github.com/rajendra7169/rymusix/discussions/8) · [#53](https://github.com/rajendra7169/rymusix/issues/53) |
+| **Save downloads to phone storage** | Downloads as normal music files that other apps can play | [#25](https://github.com/rajendra7169/rymusix/issues/25) |
+| **Import liked songs from YouTube Music** | Bring your YouTube Music likes in at once | [Discuss](https://github.com/rajendra7169/rymusix/discussions/45) |
+| **A new player theme** | Another player design to choose from | [Vote](https://github.com/rajendra7169/rymusix/discussions/55) |
+| **Your own music server** | Play from Jellyfin, Navidrome or any Subsonic server | [Vote](https://github.com/rajendra7169/rymusix/discussions/6) |
+| **Android TV layout** | Big-screen, remote-friendly rymusix | [Vote](https://github.com/rajendra7169/rymusix/discussions/7) |
 
 ---
 
 ## 📜 Every version so far
 
 Newest first. Each version's page has the downloads and the full notes:
-[all releases](https://github.com/rajendra7169/blazify/releases).
+[all releases](https://github.com/rajendra7169/rymusix/releases).
 
 ---
 
@@ -76,18 +76,18 @@ Newest first. Each version's page has the downloads and the full notes:
   five looks: Cover, Poster, Paper, Your style, or Photos with your own pictures.
   Move and resize the words like in a video editor.
 - **Bring playlists from any app:** paste a link from Spotify, Apple Music,
-  YouTube Music, JioSaavn, Deezer or Gaana. Blazify knows the app from the link,
+  YouTube Music, JioSaavn, Deezer or Gaana. rymusix knows the app from the link,
   finds every song, and you watch them arrive one by one.
-- **Your year, Wrapped:** your year in music in Blaze colours, with your top songs
+- **Your year, Wrapped:** your year in music in rym-usix colours, with your top songs
   playing as one flowing mix and pages that move with the beat
-  (asked for in [#60](https://github.com/rajendra7169/blazify/issues/60)).
+  (asked for in [#60](https://github.com/rajendra7169/rymusix/issues/60)).
 - **Your year as a video:** 30 seconds of your top five songs with their real
   sound and lyrics, ready to share from the greeting card.
 - **Better in the car:** Android Auto opens on a For you home with Quick picks,
   Most played and Forgotten favorites as cover tiles, and it loads at once.
-- **A new Blaze Together page:** one switch for Host or Join, paste a code or a
+- **A new rym-usix Together page:** one switch for Host or Join, paste a code or a
   link, a QR code, and a short guide to how rooms work.
-- **18 more languages** with every Blazify screen translated.
+- **18 more languages** with every rymusix screen translated.
 
 **New features**
 - Report a problem in one tap: pick what's wrong, and the report carries what is
@@ -98,11 +98,11 @@ Newest first. Each version's page has the downloads and the full notes:
 
 **Fixes and improvements**
 - Songs no longer stop with "Unexpected runtime error" when Crossfade is on
-  ([#54](https://github.com/rajendra7169/blazify/issues/54)).
+  ([#54](https://github.com/rajendra7169/rymusix/issues/54)).
 - Music no longer stops between songs on Android 17.
 - Android Auto loads again on phones that would not let the player start as the car connects.
 - More backup sources for songs the main one can't play, and age-restricted songs
-  play again for signed-in users ([#59](https://github.com/rajendra7169/blazify/issues/59)).
+  play again for signed-in users ([#59](https://github.com/rajendra7169/rymusix/issues/59)).
 - Downloaded songs keep their cover on the lock screen and in the notification when offline.
 - A song whose saved copy is damaged is fetched fresh instead of failing.
 - Changing Audio quality no longer deletes the download of the song playing.
@@ -117,9 +117,9 @@ Newest first. Each version's page has the downloads and the full notes:
 **Highlights**
 - **Bluetooth speakers keep playing.** On some speakers and woofers the music went
   quiet after two or three seconds and came back only when a button was pressed.
-  Blazify no longer re-sends its playing state to the speaker every few seconds.
+  rymusix no longer re-sends its playing state to the speaker every few seconds.
 - **Songs that won't load no longer leave you waiting.** On a weak connection a
-  song used to sit "playing" for hours with no sound. Now Blazify looks again,
+  song used to sit "playing" for hours with no sound. Now rymusix looks again,
   picks the song up when the connection really comes back, and otherwise stops
   and tells you to check your connection.
 - **Up next matches your mood:** a song tapped on Home is followed by more in its
@@ -136,7 +136,7 @@ Newest first. Each version's page has the downloads and the full notes:
 - Trending follows your country, with a "Trending 20" shelf on Home.
 - Video Art finds the real music video for far more songs, Bollywood label
   uploads included, and skips fan, lyric and live uploads.
-- Play on Blazify after recognising a song plays that exact song.
+- Play on rymusix after recognising a song plays that exact song.
 - New update and star cards, asked at most once per launch and never over music.
 - Undo after swiping a song out of the queue stays about ten seconds.
 - Thirty-one languages have every newer screen translated.
@@ -161,8 +161,8 @@ Newest first. Each version's page has the downloads and the full notes:
 **Highlights**
 - **More than one account:** the accounts you sign in to are kept, and one tap
   switches between them. An account with several channels asks which one to use
-  ([#27](https://github.com/rajendra7169/blazify/issues/27), voted for in
-  [#11](https://github.com/rajendra7169/blazify/discussions/11)).
+  ([#27](https://github.com/rajendra7169/rymusix/issues/27), voted for in
+  [#11](https://github.com/rajendra7169/rymusix/discussions/11)).
 - **The queue has no lock:** drag any song, swipe right to play it next, swipe left to remove it.
 - **Festival logos:** the Home logo dresses up for Tihar and Diwali, Christmas,
   New Year, Halloween and World Music Day, from a week before until two days
@@ -184,11 +184,11 @@ Newest first. Each version's page has the downloads and the full notes:
 
 **Fixes and improvements**
 - Signing in works on more phones: a visit to the sign-in page without finishing
-  no longer counts as signed in ([#38](https://github.com/rajendra7169/blazify/issues/38)).
+  no longer counts as signed in ([#38](https://github.com/rajendra7169/rymusix/issues/38)).
 - Bluetooth headphones no longer skip the song they connect to; a quick double
-  press counts once ([#32](https://github.com/rajendra7169/blazify/issues/32)).
+  press counts once ([#32](https://github.com/rajendra7169/rymusix/issues/32)).
 - The search clear button shows recent searches, Browse and the keyboard instead
-  of an empty box over old results ([#35](https://github.com/rajendra7169/blazify/issues/35)).
+  of an empty box over old results ([#35](https://github.com/rajendra7169/rymusix/issues/35)).
 - A cleared notification no longer comes back after the app is swiped away while paused.
 - Opening an album no longer removes artists from your library.
 - Liked songs are no longer unliked when a sync with your account stops partway.
@@ -207,7 +207,7 @@ Newest first. Each version's page has the downloads and the full notes:
 **Highlights**
 - **Songs no longer stop about 30 seconds in.** On phones where YouTube's token
   can't be made, the song now comes from a source that needs none and plays to
-  the end ([#23](https://github.com/rajendra7169/blazify/issues/23)).
+  the end ([#23](https://github.com/rajendra7169/rymusix/issues/23)).
 - **Half the download:** about 14 MB instead of 29 MB.
 - **Music keeps going without a connection:** on Wi-Fi the next three songs are
   saved to the phone, and with no connection the queue goes on with songs that are there.
@@ -216,13 +216,13 @@ Newest first. Each version's page has the downloads and the full notes:
 
 **New features**
 - Remove from queue in a song's menu, not only by swiping it away.
-- Discord shows Blazify as what you are listening on.
+- Discord shows rymusix as what you are listening on.
 - The Ring player has shuffle on the left and repeat on the right, with the standard play button.
 - Spanish has every newer text, for Spain and Latin America.
 
 **Fixes and improvements**
 - The search screen no longer breaks after you delete a search
-  ([#24](https://github.com/rajendra7169/blazify/issues/24)).
+  ([#24](https://github.com/rajendra7169/rymusix/issues/24)).
 - A song YouTube turns away with a "confirm you're not a bot" check is asked for again with a fresh session.
 - Going back while editing a search returns to its results.
 - Last.fm scrobbling works again (in the F-Droid build, add your own Last.fm key).
@@ -239,33 +239,33 @@ Newest first. Each version's page has the downloads and the full notes:
 
 **Highlights**
 - **Opens about twice as fast:** Home appears in roughly half the time, straight from the launch screen.
-- **A new look for loading:** Blazify's own logo tells its little story wherever the app waits.
+- **A new look for loading:** rymusix's own logo tells its little story wherever the app waits.
 - **Browse, mood and genre pages, redone:** genres ordered by what you listen to,
   mood pages with big cards and songs as a list.
 - **Smoother on every phone:** Search scrolls smoothly again, and the screen rests when nothing is changing.
 - **Updates keep coming even if GitHub doesn't answer:** the app falls back to
-  Blazify's own website, then GitLab and Codeberg, and resumes a dropped download.
+  rymusix's own website, then GitLab and Codeberg, and resumes a dropped download.
 
 **New features**
 - One button row for playlists and albums: like and download, Play, shuffle and more.
 - Lists open on the song that is playing.
 - Download sits among the first tiles of a song's menu.
-- Every cover shows the Blazify mark while it loads.
+- Every cover shows the rymusix mark while it loads.
 - Home's greeting card takes the colour of the song that is playing.
-- Blaze Together runs on Blazify's own server, and says why if a room can't be made.
+- rym-usix Together runs on rymusix's own server, and says why if a room can't be made.
 
 **Fixes and improvements**
 - Quick picks, Daily discover and radio find related songs again.
 - Forgotten favourites holds the songs you have stopped playing.
 - Choosing another song after one failed to load now plays it.
-- A song link that opens Blazify always plays.
+- A song link that opens rymusix always plays.
 - Fixed a crash when a cover could not load.
 - Pressing Next shows the new cover at once.
 - Quick picks stay where they first appear.
 - Video Art plays to the end of the song and picks the official video closest in length.
 - Onboarding stays inside the screen edges.
 
-**Also in October:** Blazify is now **on F-Droid**, built and checked by F-Droid itself.
+**Also in October:** rymusix is now **on F-Droid**, built and checked by F-Droid itself.
 
 ---
 
@@ -274,19 +274,19 @@ Newest first. Each version's page has the downloads and the full notes:
 **The song, seen and heard**
 - **Video Art player:** the song's own official video plays behind the player,
   muted and kept in step with the audio. It stays off on mobile data unless you
-  ask (voted for in [#8](https://github.com/rajendra7169/blazify/discussions/8)).
+  ask (voted for in [#8](https://github.com/rajendra7169/rymusix/discussions/8)).
 - **Radio stations play:** the live broadcasts in Listen together work, marked LIVE while on air.
 - **Skip the parts that are not the song:** SponsorBlock's community marks, so
   talking intros, credits and sponsor breaks are jumped, and the lyrics shift with
-  them. Off until you turn it on (voted for in [#12](https://github.com/rajendra7169/blazify/discussions/12)).
+  them. Off until you turn it on (voted for in [#12](https://github.com/rajendra7169/rymusix/discussions/12)).
 
 **Bringing music in, and passing it on**
-- **Import playlists from Spotify:** paste a playlist or album link and Blazify
+- **Import playlists from Spotify:** paste a playlist or album link and rymusix
   builds it here, telling you what it could not find
-  (voted for in [#13](https://github.com/rajendra7169/blazify/discussions/13)).
+  (voted for in [#13](https://github.com/rajendra7169/rymusix/discussions/13)).
 - **Share a playlist** as a link or a QR code. The songs travel in the link itself.
 - **Scrobble to ListenBrainz**, alongside Last.fm
-  (voted for in [#10](https://github.com/rajendra7169/blazify/discussions/10)).
+  (voted for in [#10](https://github.com/rajendra7169/rymusix/discussions/10)).
 
 **The queue and the player**
 - **Swipe a song to the right** in the queue and it plays next.
@@ -307,7 +307,7 @@ Newest first. Each version's page has the downloads and the full notes:
 ### 9.14.0 · 15 September 2026
 
 **Playback you can count on**
-- Songs start faster and fail less often. Blazify keeps its own up-to-date copy of
+- Songs start faster and fail less often. rymusix keeps its own up-to-date copy of
   what YouTube's player needs and fetches a fresh link when a stream expires.
 - Where you were is saved every few seconds, and shuffle stays on after the app is closed.
 - Opening a song link plays that song straight away.
@@ -338,7 +338,7 @@ Newest first. Each version's page has the downloads and the full notes:
 
 **More devices**
 - Installs on Intel and AMD devices too: Waydroid, Android emulators, x86 tablets
-  and TV boxes (voted for in [#15](https://github.com/rajendra7169/blazify/discussions/15)).
+  and TV boxes (voted for in [#15](https://github.com/rajendra7169/rymusix/discussions/15)).
 
 ---
 
@@ -356,9 +356,9 @@ Newest first. Each version's page has the downloads and the full notes:
 
 - **The first song starts in about three seconds,** instead of ten or more.
 - **Music on your phone actually plays:** MP3, FLAC, Ogg, Opus and WAV, with
-  cover art (requested in [#1](https://github.com/rajendra7169/blazify/issues/1)).
+  cover art (requested in [#1](https://github.com/rajendra7169/rymusix/issues/1)).
 - **Fix a badly named file:** ⋮ › Edit sets its title, artist and album inside
-  Blazify, without touching the file.
+  rymusix, without touching the file.
 - **Browse your music by folder,** and leave out short recordings like voice notes (Settings › Storage).
 - Room invites open a page that exists, the profile icon opens the account sheet,
   and menus no longer offer a local file things it can't do.
@@ -379,8 +379,8 @@ Newest first. Each version's page has the downloads and the full notes:
 
 ### 9.12.6 · 2 September 2026
 
-- **Star Blazify on GitHub** from the About page.
-- A build library was replaced so F-Droid can build Blazify.
+- **Star rymusix on GitHub** from the About page.
+- A build library was replaced so F-Droid can build rymusix.
 
 ---
 
@@ -403,7 +403,7 @@ Newest first. Each version's page has the downloads and the full notes:
 
 ---
 
-### 9.12.3 · 19 July 2026 — the first Blazify
+### 9.12.3 · 19 July 2026 — the first rymusix
 
 - **Rebuilt equalizer:** ten bands with a live curve, 13 presets, preamp, bass boost, surround and reverb.
 - **Look & Feel hub:** a live phone preview across Theme, Player, Mini-player,
@@ -411,4 +411,4 @@ Newest first. Each version's page has the downloads and the full notes:
 - **Player:** the capsule seek bar, four seek-bar styles (Capsule, Wavy, Slim,
   Squiggly), five layouts (Classic, Ring, Full art, Record, Cassette), and audio output switching.
 - **First run:** an animated splash and a four-page welcome with real previews.
-- The Blaze look: amber and orange on pure black, the flame logo, and the Home greeting card.
+- The rym-usix look: amber and orange on pure black, the flame logo, and the Home greeting card.

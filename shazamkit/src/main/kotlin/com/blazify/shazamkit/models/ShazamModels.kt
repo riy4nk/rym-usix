@@ -1,4 +1,4 @@
-package com.blazify.shazamkit.models
+package com.rymusix.shazamkit.models
 
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable

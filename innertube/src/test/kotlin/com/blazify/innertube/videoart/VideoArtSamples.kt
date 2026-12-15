@@ -1,4 +1,4 @@
-package com.blazify.innertube.videoart
+package com.rymusix.innertube.videoart
 
 /**
  * Search answers recorded 2026-11-22 (hl=en, gl=NP) for the songs the finder was tuned on: the first

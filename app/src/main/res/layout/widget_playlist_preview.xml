@@ -10,7 +10,7 @@
     android:paddingEnd="14dp"
     android:paddingTop="12dp"
     android:paddingBottom="12dp"
-    android:theme="@style/Theme.Widget.Blazify">
+    android:theme="@style/Theme.Widget.rymusix">
 
     <LinearLayout
         android:layout_width="match_parent"

@@ -1,4 +1,4 @@
-package com.blazify.lrclib.models
+package com.rymusix.lrclib.models
 
 import kotlinx.serialization.Serializable
 import kotlin.math.abs

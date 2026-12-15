@@ -1,4 +1,4 @@
-package com.blazify.innertube.models
+package com.rymusix.innertube.models
 
 
 import kotlinx.serialization.SerialName
@@ -152,7 +152,7 @@ data class YouTubeDataPage(
                                     @Serializable
                                     data class Thumbnail(
                                         @SerialName("thumbnails")
-                                        val thumbnails: List<com.blazify.innertube.models.Thumbnail>? = null,
+                                        val thumbnails: List<com.rymusix.innertube.models.Thumbnail>? = null,
                                     )
 
                                     @Serializable

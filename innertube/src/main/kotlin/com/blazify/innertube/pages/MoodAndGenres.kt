@@ -1,9 +1,9 @@
-package com.blazify.innertube.pages
+package com.rymusix.innertube.pages
 
-import com.blazify.innertube.models.BrowseEndpoint
-import com.blazify.innertube.models.GridRenderer
-import com.blazify.innertube.models.MusicNavigationButtonRenderer
-import com.blazify.innertube.models.SectionListRenderer
+import com.rymusix.innertube.models.BrowseEndpoint
+import com.rymusix.innertube.models.GridRenderer
+import com.rymusix.innertube.models.MusicNavigationButtonRenderer
+import com.rymusix.innertube.models.SectionListRenderer
 
 data class MoodAndGenres(
     val title: String,

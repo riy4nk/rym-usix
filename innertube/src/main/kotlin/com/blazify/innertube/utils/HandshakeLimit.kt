@@ -1,4 +1,4 @@
-package com.blazify.innertube.utils
+package com.rymusix.innertube.utils
 
 import okhttp3.OkHttpClient
 import java.net.InetAddress

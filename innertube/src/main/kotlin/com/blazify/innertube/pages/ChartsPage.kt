@@ -1,6 +1,6 @@
-package com.blazify.innertube.pages
+package com.rymusix.innertube.pages
 
-import com.blazify.innertube.models.*
+import com.rymusix.innertube.models.*
 
 data class ChartsPage(
     val sections: List<ChartSection>,

@@ -1,4 +1,4 @@
-package com.blazify.lastfm.models
+package com.rymusix.lastfm.models
 
 import kotlinx.serialization.Serializable
 

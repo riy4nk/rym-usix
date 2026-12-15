@@ -1,27 +1,27 @@
-package com.blazify.innertube.pages
+package com.rymusix.innertube.pages
 
-import com.blazify.innertube.models.Album
-import com.blazify.innertube.models.AlbumItem
-import com.blazify.innertube.models.Artist
-import com.blazify.innertube.models.ArtistItem
-import com.blazify.innertube.models.BrowseEndpoint.BrowseEndpointContextSupportedConfigs.BrowseEndpointContextMusicConfig.Companion.MUSIC_PAGE_TYPE_ALBUM
-import com.blazify.innertube.models.BrowseEndpoint.BrowseEndpointContextSupportedConfigs.BrowseEndpointContextMusicConfig.Companion.MUSIC_PAGE_TYPE_ARTIST
-import com.blazify.innertube.models.BrowseEndpoint.BrowseEndpointContextSupportedConfigs.BrowseEndpointContextMusicConfig.Companion.MUSIC_PAGE_TYPE_USER_CHANNEL
-import com.blazify.innertube.models.EpisodeItem
-import com.blazify.innertube.models.MusicCardShelfRenderer
-import com.blazify.innertube.models.MusicResponsiveListItemRenderer
-import com.blazify.innertube.models.PlaylistItem
-import com.blazify.innertube.models.PodcastItem
-import com.blazify.innertube.models.SongItem
-import com.blazify.innertube.models.YTItem
-import com.blazify.innertube.models.clean
-import com.blazify.innertube.models.filterExplicit
-import com.blazify.innertube.models.filterVideoSongs
-import com.blazify.innertube.models.filterYoutubeShorts
-import com.blazify.innertube.models.oddElements
-import com.blazify.innertube.models.splitArtistsByConjunction
-import com.blazify.innertube.models.splitBySeparator
-import com.blazify.innertube.utils.parseTime
+import com.rymusix.innertube.models.Album
+import com.rymusix.innertube.models.AlbumItem
+import com.rymusix.innertube.models.Artist
+import com.rymusix.innertube.models.ArtistItem
+import com.rymusix.innertube.models.BrowseEndpoint.BrowseEndpointContextSupportedConfigs.BrowseEndpointContextMusicConfig.Companion.MUSIC_PAGE_TYPE_ALBUM
+import com.rymusix.innertube.models.BrowseEndpoint.BrowseEndpointContextSupportedConfigs.BrowseEndpointContextMusicConfig.Companion.MUSIC_PAGE_TYPE_ARTIST
+import com.rymusix.innertube.models.BrowseEndpoint.BrowseEndpointContextSupportedConfigs.BrowseEndpointContextMusicConfig.Companion.MUSIC_PAGE_TYPE_USER_CHANNEL
+import com.rymusix.innertube.models.EpisodeItem
+import com.rymusix.innertube.models.MusicCardShelfRenderer
+import com.rymusix.innertube.models.MusicResponsiveListItemRenderer
+import com.rymusix.innertube.models.PlaylistItem
+import com.rymusix.innertube.models.PodcastItem
+import com.rymusix.innertube.models.SongItem
+import com.rymusix.innertube.models.YTItem
+import com.rymusix.innertube.models.clean
+import com.rymusix.innertube.models.filterExplicit
+import com.rymusix.innertube.models.filterVideoSongs
+import com.rymusix.innertube.models.filterYoutubeShorts
+import com.rymusix.innertube.models.oddElements
+import com.rymusix.innertube.models.splitArtistsByConjunction
+import com.rymusix.innertube.models.splitBySeparator
+import com.rymusix.innertube.utils.parseTime
 
 data class SearchSummary(
     val title: String,

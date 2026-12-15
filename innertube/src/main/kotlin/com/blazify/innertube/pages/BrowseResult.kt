@@ -1,9 +1,9 @@
-package com.blazify.innertube.pages
+package com.rymusix.innertube.pages
 
-import com.blazify.innertube.models.YTItem
-import com.blazify.innertube.models.filterExplicit
-import com.blazify.innertube.models.filterVideoSongs
-import com.blazify.innertube.models.filterYoutubeShorts
+import com.rymusix.innertube.models.YTItem
+import com.rymusix.innertube.models.filterExplicit
+import com.rymusix.innertube.models.filterVideoSongs
+import com.rymusix.innertube.models.filterYoutubeShorts
 
 data class BrowseResult(
     val title: String?,

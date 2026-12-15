@@ -1,7 +1,7 @@
-package com.blazify.innertube.videoart
+package com.rymusix.innertube.videoart
 
-import com.blazify.innertube.YouTube
-import com.blazify.innertube.models.YouTubeLocale
+import com.rymusix.innertube.YouTube
+import com.rymusix.innertube.models.YouTubeLocale
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.runBlocking
 import org.junit.Assume.assumeTrue

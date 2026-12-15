@@ -1,9 +1,9 @@
-package com.blazify.innertube.models.response
+package com.rymusix.innertube.models.response
 
-import com.blazify.innertube.models.AccountInfo
-import com.blazify.innertube.models.Runs
-import com.blazify.innertube.models.Thumbnails
-import com.blazify.innertube.models.Thumbnail
+import com.rymusix.innertube.models.AccountInfo
+import com.rymusix.innertube.models.Runs
+import com.rymusix.innertube.models.Thumbnails
+import com.rymusix.innertube.models.Thumbnail
 import kotlinx.serialization.Serializable
 
 @Serializable

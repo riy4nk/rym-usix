@@ -1,6 +1,6 @@
-package com.blazify.innertube.models
+package com.rymusix.innertube.models
 
-import com.blazify.innertube.models.WatchEndpoint.WatchEndpointMusicSupportedConfigs.WatchEndpointMusicConfig.Companion.MUSIC_VIDEO_TYPE_ATV
+import com.rymusix.innertube.models.WatchEndpoint.WatchEndpointMusicSupportedConfigs.WatchEndpointMusicConfig.Companion.MUSIC_VIDEO_TYPE_ATV
 
 sealed class YTItem {
     abstract val id: String

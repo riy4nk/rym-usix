@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Adaptive-icon foreground: the Blaze glyph inset inside the 108dp canvas so it
+<!-- Adaptive-icon foreground: the rym-usix glyph inset inside the 108dp canvas so it
      sits within the safe zone instead of running to the tile edges. -->
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
     <item

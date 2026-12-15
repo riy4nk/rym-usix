@@ -1,8 +1,8 @@
-package com.blazify.lastfm
+package com.rymusix.lastfm
 
-import com.blazify.lastfm.models.Authentication
-import com.blazify.lastfm.models.LastFmError
-import com.blazify.lastfm.models.TokenResponse
+import com.rymusix.lastfm.models.Authentication
+import com.rymusix.lastfm.models.LastFmError
+import com.rymusix.lastfm.models.TokenResponse
 import io.ktor.client.HttpClient
 import io.ktor.client.call.body
 import io.ktor.client.engine.okhttp.OkHttp
@@ -50,7 +50,7 @@ object LastFM {
         format: String = "json"
     ) {
         contentType(ContentType.Application.FormUrlEncoded)
-        userAgent("Blazify (https://github.com/BlazifyGroup/Blazify)")
+        userAgent("rymusix (https://github.com/BlazifyGroup/rymusix)")
         val paramsForSig = mutableMapOf(
             "method" to method,
             "api_key" to apiKey
