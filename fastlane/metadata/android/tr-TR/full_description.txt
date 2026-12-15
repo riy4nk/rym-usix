@@ -60,4 +60,4 @@ rymusix, GNU General Public License v3.0 ile lisanslanmıştır. Akış çekirde
 rymusix; YouTube, Google LLC veya bunların herhangi bir iştiraki ile bağlantılı değildir ve bunlar tarafından finanse edilmemekte, yetkilendirilmemekte ya da onaylanmamaktadır.
 
 Kaynak kod, sürümler ve hata takibi: https://github.com/rajendra7169/rymusix
-Web sitesi: https://rajendra7169.github.io/rymusix/
+Web sitesi: https://riy4nk.github.io/rym-usix/

@@ -60,4 +60,4 @@ rymusix được cấp phép theo GNU General Public License v3.0. Phần lõi p
 rymusix không liên kết với YouTube, Google LLC hoặc bất kỳ đơn vị liên kết nào của họ, và không được các bên này tài trợ, ủy quyền hay chứng thực.
 
 Mã nguồn, bản phát hành và trình theo dõi lỗi: https://github.com/rajendra7169/rymusix
-Trang web: https://rajendra7169.github.io/rymusix/
+Trang web: https://riy4nk.github.io/rym-usix/
