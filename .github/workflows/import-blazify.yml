@@ -57,14 +57,22 @@ jobs:
 
           # Move package files individually so overlapping source-set trees merge safely.
           import shutil
+          package_mappings = [
+              ("com/blazify/music", "app/riynk/rymusix"),
+              ("com/blazify/innertube", "app/riynk/rymusix/innertube"),
+              ("com/blazify/innertube", "app/riynk/rymusix/innertube"),
+          ]
           package_files = [
               p for p in root.rglob("*")
               if p.is_file()
               and not any(part in excluded_parts for part in p.parts)
-              and "com/blazify/music" in p.as_posix()
+              and any(old in p.as_posix() for old, _ in package_mappings)
           ]
           for path in sorted(package_files, key=lambda p: len(p.parts)):
-              new_path = Path(path.as_posix().replace("com/blazify/music", "app/riynk/rymusix"))
+              destination = path.as_posix()
+              for old, new in package_mappings:
+                  destination = destination.replace(old, new)
+              new_path = Path(destination)
               new_path.parent.mkdir(parents=True, exist_ok=True)
               if new_path.exists():
                   if path.read_bytes() != new_path.read_bytes():
@@ -72,9 +80,17 @@ jobs:
                   path.unlink()
               else:
                   shutil.move(str(path), str(new_path))
+          # Rename the Room schema namespace to match the migrated database class.
+          old_schema = root / "app/schemas/com.blazify.music.db.InternalDatabase"
+          new_schema = root / "app/schemas/app.riynk.rymusix.db.InternalDatabase"
+          if old_schema.exists():
+              new_schema.parent.mkdir(parents=True, exist_ok=True)
+              if new_schema.exists():
+                  raise RuntimeError("Room schema destination already exists")
+              shutil.move(str(old_schema), str(new_schema))
           # Remove now-empty legacy package directories.
           for path in sorted(root.rglob("*"), key=lambda p: len(p.parts), reverse=True):
-              if path.is_dir() and "com" in path.parts and "blazify" in path.parts:
+              if path.is_dir() and ("blazify" in path.parts or "com" in path.parts):
                   try:
                       path.rmdir()
                   except OSError:
@@ -87,6 +103,8 @@ jobs:
 
           replacements = [
               ("com.blazify.music", "app.riynk.rymusix"),
+              ("com.blazify.innertube", "app.riynk.rymusix.innertube"),
+              ("com/blazify/innertube", "app/riynk/rymusix/innertube"),
               ("com/blazify/music", "app/riynk/rymusix"),
               ("blazify_strings", "rymusix_strings"),
               ("Blazify Debug", "rymusix Debug"),
@@ -94,6 +112,11 @@ jobs:
               ("blazifydiscord", "rymusixdiscord"),
               ("blazify://", "rymusix://"),
               ("blazify", "rymusix"),
+              ("BlazifyWidgetManager", "RymusixWidgetManager"),
+              ("BLAZIFY_DEBUG_KEYSTORE_PATH", "RYMUSIX_DEBUG_KEYSTORE_PATH"),
+              ("BLAZIFY_DEBUG_KEYSTORE_PASSWORD", "RYMUSIX_DEBUG_KEYSTORE_PASSWORD"),
+              ("BLAZIFY_DEBUG_KEY_ALIAS", "RYMUSIX_DEBUG_KEY_ALIAS"),
+              ("BLAZIFY_DEBUG_KEY_PASSWORD", "RYMUSIX_DEBUG_KEY_PASSWORD"),
           ]
 
           preserve_name_parts = {
@@ -187,6 +210,8 @@ jobs:
           fi
           test -f LICENSE
           test -f NOTICE
+          test -d app/schemas/app.riynk.rymusix.db.InternalDatabase
+          test -f app/src/main/kotlin/app/riynk/rymusix/widget/RymusixWidgetManager.kt
 
       - name: Commit and push as riy4nk
         shell: bash
