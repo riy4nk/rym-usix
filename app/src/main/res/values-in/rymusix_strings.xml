@@ -1542,4 +1542,9 @@
     <string name="whats_new_report_language_desc">Apa yang salah dan apa yang dikirim kini tersedia dalam 59 bahasa.</string>
     <string name="whats_new_long_words_title">Pustaka muat <annotation type="accent">kata-kata panjang</annotation></string>
     <string name="whats_new_long_words_desc">Dalam bahasa Rusia dan bahasa lain dengan kata-kata panjang, tombol Impor menyusut agar muat dan judul tidak lagi terpotong di tengah kata.</string>
+    <string name="developer_role">Memelihara rymusix secara independen</string>
+    <string name="developer_role_short">Pengembang</string>
+    <string name="developer_bio">Saya memelihara rymusix sebagai pemutar musik sumber terbuka independen. Proyek ini dibangun di atas karya sumber terbuka upstream dan terus dikembangkan untuk pengalaman mendengarkan sehari-hari.</string>
+    <string name="about_me_body">Saya Riyank Azis, pemelihara rymusix. Saya mengembangkan pemutar musik sumber terbuka ini agar mendengarkan musik sehari-hari terasa sederhana, personal, dan andal. Terima kasih telah menggunakan dan mendukung pengembangannya.</string>
+    <string name="made_with_love">Dibuat dengan ❤️ oleh Riyank Azis</string>
 </resources>
