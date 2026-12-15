@@ -369,3 +369,85 @@ same freedoms: keep the licence, keep the notices, and make the source available
 Made with ❤️ by **Rajendra Pandey**
 
 </div>
+
+
+---
+
+## Audit source snapshot — rymusix-v3
+
+Audit statis berdasarkan Git tree branch `rymusix-v3`, commit `c34c8a4f6be866cf3256f521c05f78ac1fd4b87a`. Snapshot ini mencatat struktur dan titik modifikasi; bukan klaim bahwa aplikasi sudah berhasil dibangun atau diuji di perangkat.
+
+### Inventaris repository
+
+- **1.566 file** dan **418 direktori** (1.984 entri tree).
+- Ukuran konten file menurut Git tree: **48.223.862 byte** (sekitar 46 MiB).
+- **733 file Kotlin**; 667 berada di source utama dan 55 di source test.
+- **57 file test** di seluruh modul, termasuk **47 file test pada modul app**.
+- **418 file XML** di seluruh repository; 405 di antaranya berada pada `app/src/main/res/`.
+- **63 file resource bernama `blazify_strings.xml`** untuk variasi bahasa.
+- Tidak ditemukan file workflow GitHub Actions pada `.github/workflows/` di branch ini. Empat file yang ada di `.github/` adalah template issue.
+
+### Jumlah file per lokasi tingkat atas
+
+| Lokasi | File |
+| --- | ---: |
+| `app/` | 1.116 |
+| `docs/` | 180 |
+| `innertube/` | 121 |
+| `fastlane/` | 77 |
+| `gradle/` | 4 |
+| `betterlyrics/` | 6 |
+| `kugou/` | 8 |
+| `lastfm/` | 5 |
+| `lrclib/` | 5 |
+| `paxsenix/` | 3 |
+| `proto/` | 1 |
+| `scripts/` | 4 |
+| `shazamkit/` | 4 |
+| `website-i18n/` | 16 |
+| `.github/` | 4 |
+| Root repository | 12 |
+
+### Peta lokasi penting untuk rebranding
+
+| Lokasi | Temuan saat audit |
+| --- | --- |
+| `app/build.gradle.kts:23` | `baseApplicationId` masih `com.blazify.music` |
+| `app/build.gradle.kts:104` | Android `namespace` masih `com.blazify.music` |
+| `app/build.gradle.kts:108` | `applicationId` memakai base ID atau environment override |
+| `app/build.gradle.kts:113` | Nama aplikasi default masih `Blazify` |
+| `app/build.gradle.kts:125,140` | Komentar konfigurasi integrasi Last.fm dan Discord masih menyebut Blazify |
+| `app/build.gradle.kts:245` | Nama varian debug default masih `Blazify Debug` |
+| `settings.gradle.kts:26` | Nama root project Gradle masih `Blazify` |
+| `app/src/main/AndroidManifest.xml:95,369–425` | Action/identifier komponen masih memakai prefix `com.blazify.music` |
+| `app/src/main/AndroidManifest.xml:110–145` | Deep link masih memakai domain/path dan scheme Blazify |
+| `app/src/main/res/values/` dan folder `values-*/` | Ada 63 resource file bernama `blazify_strings.xml` |
+| `app/src/main/kotlin/com/blazify/music/` | Lokasi utama 600 file dalam tree yang memakai jalur package lama (termasuk subfolder test dan source set lain) |
+| `app/schemas/com.blazify.music.db.InternalDatabase/` | Schema Room masih memakai nama database/package lama |
+| `gradle/libs.versions.toml:122` | Dependency extractor masih menunjuk `com.github.rajendra7169:BlazifyExtractor` |
+
+### Konfigurasi Android yang terdeteksi
+
+- `compileSdk = 37`
+- `minSdk = 26`
+- `targetSdk = 36`
+- `versionCode = 166`
+- `versionName = 9.21.0`
+- Java/Kotlin toolchain: 21 (didefinisikan di `app/build.gradle.kts`).
+
+### Kesimpulan audit
+
+<ins>Branch ini masih merupakan source Blazify upstream, belum menjadi hasil rebranding rymusix.</ins> Package ID, namespace, nama Gradle project, nama aplikasi, manifest identifiers, deep links, resource branding, schema Room, dan beberapa dependency/metadata masih perlu ditangani.
+
+Urutan pekerjaan yang disarankan:
+1. Migrasikan package/namespace dan seluruh referensi komponen secara konsisten.
+2. Perbarui application ID menjadi `app.riynk.rymusix`, termasuk konfigurasi build, varian, provider authority, dan integrasi yang bergantung pada ID.
+3. Ganti nama aplikasi, tema, ikon, drawable, resource strings, dan branding pada seluruh bahasa.
+4. Perbarui deep links, updater/release URLs, metadata Fastlane, website, badge, dan tautan komunitas agar tidak mengarah ke layanan upstream yang bukan milik proyek ini.
+5. Tinjau schema Room dan strategi migrasi data sebelum mengubah namespace database.
+6. Tinjau workflow build/release, secrets, signing, serta dependency extractor dan API milik upstream.
+7. Jalankan unit test, lint, dan build untuk semua flavor (`foss`, `gms`, `izzy`) sebelum menyatakan rebranding selesai.
+
+**Catatan atribusi:** nama pemilik proyek dan branding aplikasi dapat diubah menjadi Riyank Azis/riy4nk dan rymusix. Namun atribusi hak cipta, lisensi, dan pemberitahuan kontributor upstream harus tetap dipertahankan sesuai GPL-3.0 dan NOTICE; jangan mengganti atribusi karya asli seolah-olah ditulis oleh pemilik fork.
+
+Snapshot ini harus diperbarui setelah perubahan besar pada tree. Angka di atas merujuk pada commit audit yang dicantumkan, bukan hitungan dinamis.
