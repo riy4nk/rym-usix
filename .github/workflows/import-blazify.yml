@@ -218,20 +218,6 @@ jobs:
           test -d app/schemas/app.riynk.rymusix.db.InternalDatabase
           test -f app/src/main/kotlin/app/riynk/rymusix/widget/RymusixWidgetManager.kt
 
-      - name: Set up JDK 21
-        uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: "21"
-
-      - name: Build rymusix FOSS debug APK
-        continue-on-error: true
-        shell: bash
-        run: |
-          set -euo pipefail
-          chmod +x ./gradlew
-          ./gradlew --no-daemon :app:assembleFossDebug
-
       - name: Commit and push as riy4nk
         shell: bash
         run: |
