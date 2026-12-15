@@ -20,7 +20,7 @@ fun StarPromptDialog(
     onLater: () -> Unit,
     onAlreadyStarred: () -> Unit,
 ) {
-    BlazePromptCard(
+    RymusixPromptCard(
         title = stringResource(R.string.star_prompt_title_short),
         onDismissRequest = onLater,
         buttons =

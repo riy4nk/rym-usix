@@ -3,7 +3,7 @@
  * Licensed under GPL-3.0 | See NOTICE for contributors
  *
  * rym-usix-styled home rail components for the "Yours" tab, ported from the
- * Flutter BlazePlayer home screen (section headers, music cards, gradient
+ * Flutter RymusixPlayer home screen (section headers, music cards, gradient
  * thumbnail cards, category grid). Colors follow the app's dynamic theme.
  */
 
@@ -36,8 +36,8 @@ import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import app.riynk.rymusix.ui.theme.BlazeGradientEnd
-import app.riynk.rymusix.ui.theme.BlazeThemeColor
+import app.riynk.rymusix.ui.theme.RymusixGradientEnd
+import app.riynk.rymusix.ui.theme.RymusixThemeColor
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -64,7 +64,7 @@ import app.riynk.rymusix.R
  * Section header: 22sp bold title with an optional amber "See More" action.
  */
 @Composable
-fun BlazeSectionHeader(
+fun RymusixSectionHeader(
     title: String,
     modifier: Modifier = Modifier,
     onSeeMore: (() -> Unit)? = null,
@@ -105,7 +105,7 @@ fun BlazeSectionHeader(
  * Recently Played / Recommended / Favorite Artists rails.
  */
 @Composable
-fun BlazeMusicCard(
+fun RymusixMusicCard(
     title: String,
     subtitle: String,
     thumbnailUrl: String?,
@@ -164,13 +164,13 @@ fun BlazeMusicCard(
 }
 
 /**
- * 160dp gradient thumbnail card (ported from BlazePlayer's MoodMusicCard):
+ * 160dp gradient thumbnail card (ported from RymusixPlayer's MoodMusicCard):
  * artwork fades top→bottom into [seedColor]; title/subtitle sit bottom-left,
  * an optional glyph bottom-right. When [thumbnailUrl] is null it renders as a
  * solid gradient tile (used for mood cards, which have no artwork).
  */
 @Composable
-fun BlazeGradientCard(
+fun RymusixGradientCard(
     title: String,
     subtitle: String,
     thumbnailUrl: String?,
@@ -276,8 +276,8 @@ fun BlazeGradientCard(
     }
 }
 
-/** rym-usix palette cycled across playlist cards (BlazePlayer-style). */
-val BlazePlaylistPalette = listOf(
+/** rym-usix palette cycled across playlist cards (RymusixPlayer-style). */
+val RymusixPlaylistPalette = listOf(
     Color(0xFFB71C5A), // magenta
     Color(0xFF00838F), // teal
     Color(0xFF283593), // indigo
@@ -287,13 +287,13 @@ val BlazePlaylistPalette = listOf(
 )
 
 /**
- * Wide playlist card ported from BlazePlayer: a coloured tile with the artwork
+ * Wide playlist card ported from RymusixPlayer: a coloured tile with the artwork
  * (single or 2x2 collage) filling the right half, blended into the card colour
  * by a left→right gradient, title + subtitle on the coloured left, an optional
  * glyph top-right.
  */
 @Composable
-fun BlazePlaylistCard(
+fun RymusixPlaylistCard(
     title: String,
     subtitle: String,
     thumbnails: List<String>,
@@ -420,8 +420,8 @@ private fun ArtCell(url: String, modifier: Modifier) {
     )
 }
 
-/** A single browse-category entry for [BlazeCategoryGrid]. */
-data class BlazeCategory(
+/** A single browse-category entry for [RymusixCategoryGrid]. */
+data class RymusixCategory(
     val label: String,
     @DrawableRes val icon: Int,
     val color: Color,
@@ -434,8 +434,8 @@ data class BlazeCategory(
  * LazyColumn item without a nested scroll container.
  */
 @Composable
-fun BlazeCategoryGrid(
-    categories: List<BlazeCategory>,
+fun RymusixCategoryGrid(
+    categories: List<RymusixCategory>,
     modifier: Modifier = Modifier,
 ) {
     Column(
@@ -447,7 +447,7 @@ fun BlazeCategoryGrid(
         categories.chunked(3).forEach { row ->
             Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
                 row.forEach { category ->
-                    BlazeCategoryTile(
+                    RymusixCategoryTile(
                         category = category,
                         modifier = Modifier
                             .weight(1f)
@@ -464,8 +464,8 @@ fun BlazeCategoryGrid(
 }
 
 @Composable
-private fun BlazeCategoryTile(
-    category: BlazeCategory,
+private fun RymusixCategoryTile(
+    category: RymusixCategory,
     modifier: Modifier = Modifier,
 ) {
     Box(
@@ -507,7 +507,7 @@ private fun BlazeCategoryTile(
  * selected chip fills with the rym-usix amber→orange gradient.
  */
 @Composable
-fun <T> BlazeFilterChips(
+fun <T> RymusixFilterChips(
     chips: List<Pair<T, String>>,
     currentValue: T,
     onSelect: (T) -> Unit,
@@ -526,7 +526,7 @@ fun <T> BlazeFilterChips(
                     .then(
                         if (selected) {
                             Modifier.background(
-                                Brush.linearGradient(listOf(BlazeThemeColor, BlazeGradientEnd)),
+                                Brush.linearGradient(listOf(RymusixThemeColor, RymusixGradientEnd)),
                             )
                         } else {
                             Modifier.background(MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.4f))

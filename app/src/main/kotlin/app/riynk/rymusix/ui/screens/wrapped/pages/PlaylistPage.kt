@@ -30,7 +30,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import app.riynk.rymusix.R
-import app.riynk.rymusix.ui.component.BlazeLoader
+import app.riynk.rymusix.ui.component.RymusixLoader
 import app.riynk.rymusix.ui.screens.wrapped.LocalWrappedManager
 import app.riynk.rymusix.ui.screens.wrapped.PlaylistCreationState
 import app.riynk.rymusix.ui.screens.wrapped.WrappedConstants
@@ -93,7 +93,7 @@ fun PlaylistPage(isVisible: Boolean) {
                 onClick = { if (creation == PlaylistCreationState.Idle) manager.createPlaylist() },
                 content =
                     if (creation is PlaylistCreationState.Creating) {
-                        { BlazeLoader(modifier = Modifier.size(24.dp), color = WrappedColors.OnAccent, strokeWidth = 2.dp) }
+                        { RymusixLoader(modifier = Modifier.size(24.dp), color = WrappedColors.OnAccent, strokeWidth = 2.dp) }
                     } else {
                         null
                     },

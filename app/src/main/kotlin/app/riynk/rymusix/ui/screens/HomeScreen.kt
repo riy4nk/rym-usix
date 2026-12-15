@@ -10,7 +10,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.withFrameNanos
 import android.net.Uri
 import app.riynk.rymusix.utils.GenreTaste
-import app.riynk.rymusix.ui.component.BlazeLoader
+import app.riynk.rymusix.ui.component.RymusixLoader
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.ExperimentalFoundationApi
@@ -147,7 +147,7 @@ import app.riynk.rymusix.playback.queues.YouTubeAlbumRadio
 import app.riynk.rymusix.playback.queues.YouTubeQueue
 import app.riynk.rymusix.ui.component.AlbumGridItem
 import app.riynk.rymusix.ui.component.ArtistGridItem
-import app.riynk.rymusix.ui.component.BlazeHomeHeader
+import app.riynk.rymusix.ui.component.RymusixHomeHeader
 import app.riynk.rymusix.BuildConfig
 import app.riynk.rymusix.ui.component.AccountSettingsDialog
 import app.riynk.rymusix.ui.component.ChipsRow
@@ -1344,7 +1344,7 @@ fun HomeScreen(
                     val picks = forYouPicksOrder
                     val forYouFromMix = isLoggedIn || picks.isEmpty()
                     val forYouSong = forYouMixOrder.firstOrNull()
-                    BlazeHomeHeader(
+                    RymusixHomeHeader(
                         // Asked for by a user: greet the person, not "Music Lover",
                         // once we actually know who they are.
                         userName = accountName.trim().takeIf { it.isNotEmpty() && isLoggedIn }

@@ -1,6 +1,6 @@
 package app.riynk.rymusix.ui.screens.equalizer.wizard
 
-import app.riynk.rymusix.ui.component.BlazeLoader
+import app.riynk.rymusix.ui.component.RymusixLoader
 import androidx.compose.animation.*
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.clickable
@@ -166,7 +166,7 @@ private fun ModelSelectionStep(
         ) {
             if (isLoading) {
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                    BlazeLoader()
+                    RymusixLoader()
                     Spacer(modifier = Modifier.height(16.dp))
                     Text(
                         text = stringResource(R.string.eq_downloading),
@@ -219,7 +219,7 @@ private fun ModelSelectionStep(
                 modifier = Modifier.fillMaxSize(),
                 contentAlignment = Alignment.Center
             ) {
-                BlazeLoader()
+                RymusixLoader()
             }
         } else if (models.isEmpty() && searchQuery.isNotBlank()) {
             Box(
@@ -347,7 +347,7 @@ private fun VariantSelectionStep(
                     .height(56.dp)
             ) {
                 if (isLoading) {
-                    BlazeLoader(
+                    RymusixLoader(
                         modifier = Modifier.size(24.dp),
                         color = MaterialTheme.colorScheme.onPrimary
                     )

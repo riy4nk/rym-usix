@@ -306,7 +306,7 @@ fun LoginScreen(navController: NavController) {
                 horizontalAlignment = androidx.compose.ui.Alignment.CenterHorizontally,
                 verticalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(16.dp),
             ) {
-                app.riynk.rymusix.ui.component.BlazeLoader(modifier = Modifier.size(72.dp))
+                app.riynk.rymusix.ui.component.RymusixLoader(modifier = Modifier.size(72.dp))
                 Text(
                     text = stringResource(R.string.signing_in),
                     style = androidx.compose.material3.MaterialTheme.typography.titleMedium,

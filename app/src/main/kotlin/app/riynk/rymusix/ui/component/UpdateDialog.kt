@@ -158,7 +158,7 @@ fun UpdateDialog(
                 PromptButtons(stringResource(R.string.update_download), { stage = Stage.Offer; startDownload() }, later, onDismiss)
         }
 
-    BlazePromptCard(
+    RymusixPromptCard(
         title =
             if ((stage as? Stage.Ready)?.fetched?.needsUninstallFirst == true) {
                 stringResource(R.string.update_uninstall_first_title)

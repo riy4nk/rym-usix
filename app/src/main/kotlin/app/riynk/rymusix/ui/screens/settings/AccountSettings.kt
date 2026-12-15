@@ -80,8 +80,8 @@ import app.riynk.rymusix.ui.component.Material3SettingsItem
 import app.riynk.rymusix.ui.component.PreferenceEntry
 import app.riynk.rymusix.ui.component.TextFieldDialog
 import app.riynk.rymusix.ui.component.UpdateDialog
-import app.riynk.rymusix.ui.theme.BlazeGradientEnd
-import app.riynk.rymusix.ui.theme.BlazeThemeColor
+import app.riynk.rymusix.ui.theme.RymusixGradientEnd
+import app.riynk.rymusix.ui.theme.RymusixThemeColor
 import app.riynk.rymusix.utils.ReleaseInfo
 import app.riynk.rymusix.utils.Updater
 import app.riynk.rymusix.utils.rememberPreference
@@ -176,7 +176,7 @@ fun AccountSettings(
                 style = MaterialTheme.typography.titleMedium.copy(
                     fontWeight = FontWeight.Bold,
                     brush = Brush.horizontalGradient(
-                        listOf(BlazeThemeColor, BlazeGradientEnd),
+                        listOf(RymusixThemeColor, RymusixGradientEnd),
                     ),
                 ),
                 modifier = Modifier.padding(start = 4.dp)
@@ -485,7 +485,7 @@ fun AccountSettings(
                 .padding(horizontal = 12.dp, vertical = 10.dp),
         ) {
             Image(
-                painter = painterResource(R.drawable.developer_photo),
+                painter = painterResource(R.drawable.ic_maintainer),
                 contentDescription = null,
                 contentScale = ContentScale.Crop,
                 modifier = Modifier
@@ -546,7 +546,7 @@ fun AccountSettings(
             modifier = Modifier.verticalScroll(rememberScrollState()),
         ) {
             Image(
-                painter = painterResource(R.drawable.developer_photo),
+                painter = painterResource(R.drawable.ic_maintainer),
                 contentDescription = null,
                 contentScale = ContentScale.Crop,
                 modifier = Modifier
@@ -631,7 +631,7 @@ private fun UpdateCard(versionName: String, onDownload: () -> Unit) {
             Modifier
                 .fillMaxWidth()
                 .clip(RoundedCornerShape(20.dp))
-                .background(Brush.horizontalGradient(listOf(BlazeThemeColor, BlazeGradientEnd)))
+                .background(Brush.horizontalGradient(listOf(RymusixThemeColor, RymusixGradientEnd)))
                 .clickable(onClick = onDownload)
                 .padding(start = 16.dp, end = 12.dp, top = 12.dp, bottom = 12.dp),
     ) {
@@ -658,7 +658,7 @@ private fun UpdateCard(versionName: String, onDownload: () -> Unit) {
             colors =
                 ButtonDefaults.buttonColors(
                     containerColor = Color.White,
-                    contentColor = BlazeGradientEnd,
+                    contentColor = RymusixGradientEnd,
                 ),
         ) {
             Text(stringResource(R.string.update_download), fontWeight = FontWeight.Bold)

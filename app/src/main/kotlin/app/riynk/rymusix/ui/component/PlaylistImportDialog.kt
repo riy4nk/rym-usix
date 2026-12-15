@@ -42,8 +42,8 @@ import androidx.compose.ui.res.imageResource
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
 import coil3.compose.AsyncImage
-import app.riynk.rymusix.ui.theme.BlazeGradientEnd
-import app.riynk.rymusix.ui.theme.BlazeThemeColor
+import app.riynk.rymusix.ui.theme.RymusixGradientEnd
+import app.riynk.rymusix.ui.theme.RymusixThemeColor
 import kotlin.math.PI
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.animateFloat
@@ -714,7 +714,7 @@ private fun FillingFlame(
                 )
                 drawPath(
                     path = front,
-                    brush = Brush.verticalGradient(listOf(BlazeThemeColor.copy(alpha = 0.92f), BlazeGradientEnd.copy(alpha = 0.95f)), startY = surfaceY, endY = c.y + r),
+                    brush = Brush.verticalGradient(listOf(RymusixThemeColor.copy(alpha = 0.92f), RymusixGradientEnd.copy(alpha = 0.95f)), startY = surfaceY, endY = c.y + r),
                 )
             }
             drawCircle(color = rim, radius = r, center = c, style = Stroke(width = 1.5.dp.toPx()))
@@ -742,7 +742,7 @@ private fun FillingFlame(
                             draw(
                                 size = Size(s, s),
                                 alpha = sin(PI.toFloat() * u) * (1f - calm),
-                                colorFilter = ColorFilter.tint(lerp(brand, BlazeThemeColor, u)),
+                                colorFilter = ColorFilter.tint(lerp(brand, RymusixThemeColor, u)),
                             )
                         }
                     }
@@ -772,7 +772,7 @@ private fun FillingFlame(
                     .background(ring)
                     .padding(2.5.dp)
                     .clip(CircleShape)
-                    .background(BlazeThemeColor),
+                    .background(RymusixThemeColor),
         ) {
             Icon(
                 painter = painterResource(R.drawable.check),
@@ -896,7 +896,7 @@ private fun SongRow(
             when (state) {
                 SpotifyImport.SongState.SEARCHING ->
                     CircularProgressIndicator(
-                        color = BlazeThemeColor,
+                        color = RymusixThemeColor,
                         strokeWidth = 2.dp,
                         modifier = Modifier.size(20.dp),
                     )
@@ -904,7 +904,7 @@ private fun SongRow(
                 SpotifyImport.SongState.FOUND ->
                     Box(
                         contentAlignment = Alignment.Center,
-                        modifier = Modifier.size(22.dp).clip(CircleShape).background(BlazeThemeColor),
+                        modifier = Modifier.size(22.dp).clip(CircleShape).background(RymusixThemeColor),
                     ) {
                         Icon(
                             painter = painterResource(R.drawable.check),

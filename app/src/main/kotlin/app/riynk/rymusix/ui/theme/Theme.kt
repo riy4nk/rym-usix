@@ -30,8 +30,8 @@ import com.materialkolor.score.Score
 val DefaultThemeColor = Color(0xFFED5564)
 
 // rymusix brand colors (amber -> deep orange gradient)
-val BlazeThemeColor = Color(0xFFFFA726)
-val BlazeGradientEnd = Color(0xFFFF7043)
+val RymusixThemeColor = Color(0xFFFFA726)
+val RymusixGradientEnd = Color(0xFFFF7043)
 
 /**
  * Cards and sheets in pure-black dark.
@@ -44,10 +44,10 @@ val BlazeGradientEnd = Color(0xFFFF7043)
  * did not read as a card at all. These keep the true-black page and restore
  * the step up to it.
  */
-val BlazeBlackSurface = Color(0xFF141414)
+val RymusixBlackSurface = Color(0xFF141414)
 
 /** A step above a card: search fields, chips, anything resting on one. */
-val BlazeBlackSurfaceHigh = Color(0xFF1F1F1F)
+val RymusixBlackSurfaceHigh = Color(0xFF1F1F1F)
 
 @Composable
 fun BlazifyTheme(
@@ -136,12 +136,12 @@ fun ColorScheme.pureBlack(apply: Boolean) =
         surface = Color.Black,
         surfaceDim = Color.Black,
         surfaceContainerLowest = Color.Black,
-        surfaceContainerLow = BlazeBlackSurface,
-        surfaceContainer = BlazeBlackSurface,
-        surfaceContainerHigh = BlazeBlackSurfaceHigh,
-        surfaceContainerHighest = BlazeBlackSurfaceHigh,
-        surfaceBright = BlazeBlackSurfaceHigh,
-        surfaceVariant = BlazeBlackSurfaceHigh,
+        surfaceContainerLow = RymusixBlackSurface,
+        surfaceContainer = RymusixBlackSurface,
+        surfaceContainerHigh = RymusixBlackSurfaceHigh,
+        surfaceContainerHighest = RymusixBlackSurfaceHigh,
+        surfaceBright = RymusixBlackSurfaceHigh,
+        surfaceVariant = RymusixBlackSurfaceHigh,
     ) else this
 
 val ColorSaver = object : Saver<Color, Int> {

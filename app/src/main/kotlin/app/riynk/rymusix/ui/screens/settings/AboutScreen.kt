@@ -75,7 +75,7 @@ private const val GITHUB_URL = "https://github.com/rajendra7169"
 // The project, not the profile. The social row above is about who made it;
 // this is about the thing itself.
 private const val PROJECT_URL = "https://github.com/rajendra7169/rymusix"
-private const val LICENSE_URL = "https://github.com/rajendra7169/rym-usix/blob/main/LICENSE"
+private const val LICENSE_URL = "https://github.com/rajendra7169/rymusix/blob/main/LICENSE"
 private const val INSTAGRAM_URL = "https://www.instagram.com/raja.indra7169"
 private const val GITHUB_AVATAR = "https://github.com/rajendra7169.png"
 

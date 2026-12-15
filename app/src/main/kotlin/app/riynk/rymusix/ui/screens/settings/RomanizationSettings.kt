@@ -40,7 +40,7 @@ import app.riynk.rymusix.constants.LyricsRomanizeAsMainKey
 import app.riynk.rymusix.constants.LyricsRomanizeCyrillicByLineKey
 import app.riynk.rymusix.constants.LyricsRomanizeList
 import app.riynk.rymusix.lyrics.JapaneseDictionary
-import app.riynk.rymusix.ui.component.BlazeDownloadLoader
+import app.riynk.rymusix.ui.component.RymusixDownloadLoader
 import app.riynk.rymusix.ui.component.IconButton
 import app.riynk.rymusix.ui.component.Material3SettingsGroup
 import app.riynk.rymusix.ui.component.Material3SettingsItem
@@ -181,7 +181,7 @@ fun RomanizationSettings(
                                 OutlinedButton(onClick = JapaneseDictionary::delete) {
                                     Text(stringResource(R.string.delete))
                                 }
-                            is JapaneseDictionary.State.Downloading -> BlazeDownloadLoader(modifier = Modifier.size(20.dp))
+                            is JapaneseDictionary.State.Downloading -> RymusixDownloadLoader(modifier = Modifier.size(20.dp))
                             is JapaneseDictionary.State.Failed ->
                                 OutlinedButton(onClick = JapaneseDictionary::startDownload) {
                                     Text(stringResource(R.string.retry))

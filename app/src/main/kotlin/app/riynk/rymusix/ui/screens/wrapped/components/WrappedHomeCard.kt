@@ -266,7 +266,7 @@ fun WrappedHomeCard(
                         if (ready) {
                             Text(stringResource(R.string.open), color = song.ink, fontWeight = FontWeight.Bold, fontSize = 15.sp, maxLines = 1)
                         } else {
-                            app.riynk.rymusix.ui.component.BlazeLoader(modifier = Modifier.size(18.dp), strokeWidth = 2.dp, color = song.ink)
+                            app.riynk.rymusix.ui.component.RymusixLoader(modifier = Modifier.size(18.dp), strokeWidth = 2.dp, color = song.ink)
                         }
                     }
                     if (ready) {

@@ -5,7 +5,7 @@
 > lyrics. No advertising, no tracking, no account required, no paid tier.
 
 rymusix is made by Rajendra Pandey in Kathmandu, Nepal, and licensed under
-GPL-3.0. Its official website is https://riy4nk.github.io/rym-usix/ and its
+GPL-3.0. Its official website is https://riy4nk.github.io/rymusix/ and its
 source is at https://github.com/riy4nk/rym-usix
 
 Not to be confused with rymusix.org, an unrelated marketing company, or with
@@ -55,7 +55,7 @@ signed out.
 
 ## Links
 
-- Website: https://riy4nk.github.io/rym-usix/
+- Website: https://riy4nk.github.io/rymusix/
 - Source: https://github.com/riy4nk/rym-usix
 - Roadmap: https://github.com/riy4nk/rym-usix/blob/main/ROADMAP.md
 - Licence: GPL-3.0

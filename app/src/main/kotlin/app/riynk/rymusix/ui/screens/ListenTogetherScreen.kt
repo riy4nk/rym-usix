@@ -115,7 +115,7 @@ import app.riynk.rymusix.listentogether.ListenTogetherEvent
 import app.riynk.rymusix.listentogether.SuggestionReceivedPayload
 import app.riynk.rymusix.listentogether.TrackInfo
 import app.riynk.rymusix.listentogether.UserInfo
-import app.riynk.rymusix.ui.component.BlazeLoader
+import app.riynk.rymusix.ui.component.RymusixLoader
 import app.riynk.rymusix.ui.component.DefaultDialog
 import app.riynk.rymusix.ui.component.IconButton
 import app.riynk.rymusix.ui.menu.qrCode
@@ -129,7 +129,7 @@ import kotlin.math.sin
 import androidx.compose.material3.IconButton as MaterialIconButton
 
 /** The page a room invite opens; the app catches it and joins the room in the link. */
-private fun inviteLink(roomCode: String) = "https://riy4nk.github.io/rym-usix/listen?code=$roomCode"
+private fun inviteLink(roomCode: String) = "https://riy4nk.github.io/rymusix/listen?code=$roomCode"
 
 /** A room code out of pasted text: from an invite link, or a bare 8-letter code. */
 private fun roomCodeIn(text: String): String? {
@@ -625,7 +625,7 @@ private fun ConnectionPill(
             modifier = Modifier.padding(start = 14.dp, end = 4.dp).height(40.dp),
         ) {
             if (busy) {
-                BlazeLoader(modifier = Modifier.size(12.dp), strokeWidth = 2.dp, color = tint)
+                RymusixLoader(modifier = Modifier.size(12.dp), strokeWidth = 2.dp, color = tint)
             } else {
                 Box(Modifier.size(9.dp).clip(CircleShape).background(tint))
             }
@@ -873,7 +873,7 @@ private fun StartOrJoinCard(
                     },
             ) {
                 if (busy) {
-                    BlazeLoader(modifier = Modifier.size(20.dp), strokeWidth = 2.dp, color = buttonContent)
+                    RymusixLoader(modifier = Modifier.size(20.dp), strokeWidth = 2.dp, color = buttonContent)
                 } else {
                     Icon(
                         painter = painterResource(if (joinMode) R.drawable.login else R.drawable.add),
@@ -903,7 +903,7 @@ private fun Banner(
     Surface(modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(14.dp), color = container) {
         Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(14.dp)) {
             if (loading) {
-                BlazeLoader(modifier = Modifier.size(18.dp), strokeWidth = 2.dp, color = content)
+                RymusixLoader(modifier = Modifier.size(18.dp), strokeWidth = 2.dp, color = content)
             } else if (icon != null) {
                 Icon(painterResource(icon), contentDescription = null, modifier = Modifier.size(18.dp), tint = content)
             }

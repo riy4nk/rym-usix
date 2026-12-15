@@ -2,7 +2,7 @@
  * rymusix Project (C) 2026
  * Licensed under GPL-3.0 | See NOTICE for contributors
  *
- * BlazePlayer-style Library landing: system playlists as colour+glyph gradient
+ * RymusixPlayer-style Library landing: system playlists as colour+glyph gradient
  * cards (Liked long, Cached/Downloaded pair, Your Top 50 long, Uploaded long),
  * then user playlists under "Created by you", then "Artists you liked".
  */
@@ -52,10 +52,10 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
 import app.riynk.rymusix.LocalPlayerAwareWindowInsets
 import app.riynk.rymusix.R
-import app.riynk.rymusix.ui.component.BlazeMusicCard
-import app.riynk.rymusix.ui.component.BlazePlaylistCard
-import app.riynk.rymusix.ui.component.BlazePlaylistPalette
-import app.riynk.rymusix.ui.component.BlazeSectionHeader
+import app.riynk.rymusix.ui.component.RymusixMusicCard
+import app.riynk.rymusix.ui.component.RymusixPlaylistCard
+import app.riynk.rymusix.ui.component.RymusixPlaylistPalette
+import app.riynk.rymusix.ui.component.RymusixSectionHeader
 import app.riynk.rymusix.viewmodels.YoursViewModel
 
 private const val LONG_RATIO = 2.9f
@@ -63,7 +63,7 @@ private const val BOX_RATIO = 1.5f
 private const val USER_RATIO = 1.55f
 
 @Composable
-fun BlazeLibraryHome(
+fun RymusixLibraryHome(
     navController: NavController,
     viewModel: YoursViewModel = hiltViewModel(),
 ) {
@@ -117,7 +117,7 @@ fun BlazeLibraryHome(
         // ---- System playlists ----
         if (showLiked) item("liked") {
             LongPad {
-                BlazePlaylistCard(
+                RymusixPlaylistCard(
                     title = stringResource(R.string.liked),
                     subtitle = "$likedSongCount $songsWord",
                     thumbnails = likedThumbs,
@@ -137,7 +137,7 @@ fun BlazeLibraryHome(
                     horizontalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
                     if (weeklyMost != null) {
-                        BlazePlaylistCard(
+                        RymusixPlaylistCard(
                             title = weeklyMost.title,
                             subtitle = "${weeklyMost.songCount} $songsWord",
                             thumbnails = weeklyMost.thumbnails.take(4),
@@ -150,7 +150,7 @@ fun BlazeLibraryHome(
                         Spacer(Modifier.weight(1f))
                     }
                     if (monthlyMost != null) {
-                        BlazePlaylistCard(
+                        RymusixPlaylistCard(
                             title = monthlyMost.title,
                             subtitle = "${monthlyMost.songCount} $songsWord",
                             thumbnails = monthlyMost.thumbnails.take(4),
@@ -167,7 +167,7 @@ fun BlazeLibraryHome(
         }
         if (showTop) item("top") {
             LongPad {
-                BlazePlaylistCard(
+                RymusixPlaylistCard(
                     title = stringResource(R.string.your_top_50),
                     subtitle = "",
                     thumbnails = topThumbs,
@@ -188,7 +188,7 @@ fun BlazeLibraryHome(
                         .padding(horizontal = 16.dp, vertical = 6.dp),
                     horizontalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
-                    BlazePlaylistCard(
+                    RymusixPlaylistCard(
                         title = stringResource(R.string.cached_playlist),
                         subtitle = "",
                         thumbnails = cachedThumbs,
@@ -198,7 +198,7 @@ fun BlazeLibraryHome(
                         onClick = { navController.navigate("cache_playlist/cached") },
                         modifier = Modifier.weight(1f),
                     )
-                    BlazePlaylistCard(
+                    RymusixPlaylistCard(
                         title = stringResource(R.string.offline),
                         subtitle = "",
                         thumbnails = downloadedThumbs,
@@ -213,7 +213,7 @@ fun BlazeLibraryHome(
         } else if (showCached) {
             item("cached") {
                 LongPad {
-                    BlazePlaylistCard(
+                    RymusixPlaylistCard(
                         title = stringResource(R.string.cached_playlist),
                         subtitle = "",
                         thumbnails = cachedThumbs,
@@ -227,7 +227,7 @@ fun BlazeLibraryHome(
         } else if (showDownloaded) {
             item("downloaded") {
                 LongPad {
-                    BlazePlaylistCard(
+                    RymusixPlaylistCard(
                         title = stringResource(R.string.offline),
                         subtitle = "",
                         thumbnails = downloadedThumbs,
@@ -252,7 +252,7 @@ fun BlazeLibraryHome(
         if (localCount == 0) {
             item("local-invite") {
                 LongPad {
-                    BlazePlaylistCard(
+                    RymusixPlaylistCard(
                         title = stringResource(R.string.local_music),
                         subtitle = stringResource(R.string.local_music_scan),
                         thumbnails = emptyList(),
@@ -276,7 +276,7 @@ fun BlazeLibraryHome(
         if (localCount > 0) {
             item("local") {
                 LongPad {
-                    BlazePlaylistCard(
+                    RymusixPlaylistCard(
                         title = stringResource(R.string.local_music),
                         subtitle = "$localCount $songsWord",
                         thumbnails = localThumbs,
@@ -290,7 +290,7 @@ fun BlazeLibraryHome(
         }
         if (showUploaded) item("uploaded") {
             LongPad {
-                BlazePlaylistCard(
+                RymusixPlaylistCard(
                     title = stringResource(R.string.uploaded_playlist),
                     subtitle = "",
                     thumbnails = uploadedThumbs,
@@ -308,7 +308,7 @@ fun BlazeLibraryHome(
                 Spacer(Modifier.height(8.dp))
                 // With a handful of playlists the grid is enough; past that,
                 // See More opens the full list with sort and search.
-                BlazeSectionHeader(
+                RymusixSectionHeader(
                     title = stringResource(R.string.created_by_you),
                     onSeeMore = if (userPlaylists.size >= 4) {
                         { navController.navigate("library/playlists") }
@@ -325,11 +325,11 @@ fun BlazeLibraryHome(
                     horizontalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
                     rowItems.forEachIndexed { j, pl ->
-                        BlazePlaylistCard(
+                        RymusixPlaylistCard(
                             title = pl.title,
                             subtitle = "${pl.songCount} $songsWord",
                             thumbnails = pl.thumbnails.take(4),
-                            seedColor = BlazePlaylistPalette[(rowIndex * 2 + j) % BlazePlaylistPalette.size],
+                            seedColor = RymusixPlaylistPalette[(rowIndex * 2 + j) % RymusixPlaylistPalette.size],
                             aspectRatio = USER_RATIO,
                             onClick = { navController.navigate("local_playlist/${pl.id}") },
                             modifier = Modifier.weight(1f),
@@ -344,7 +344,7 @@ fun BlazeLibraryHome(
         if (artists.isNotEmpty()) {
             item("art_head") {
                 Spacer(Modifier.height(8.dp))
-                BlazeSectionHeader(stringResource(R.string.artists_you_liked))
+                RymusixSectionHeader(stringResource(R.string.artists_you_liked))
             }
             item("art_rail") {
                 LazyRow(
@@ -352,7 +352,7 @@ fun BlazeLibraryHome(
                     horizontalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
                     items(artists, key = { it.id }) { artist ->
-                        BlazeMusicCard(
+                        RymusixMusicCard(
                             title = artist.title,
                             subtitle = if (artist.songCount > 0) "${artist.songCount} $songsWord" else "",
                             thumbnailUrl = artist.thumbnailUrl,

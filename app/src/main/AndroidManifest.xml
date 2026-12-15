@@ -108,7 +108,7 @@
 
                 <data android:scheme="https" />
                 <data android:host="riy4nk.github.io" />
-                <data android:pathPrefix="/rym-usix/listen" />
+                <data android:pathPrefix="/rymusix/listen" />
             </intent-filter>
 
             <!-- A playlist somebody shared. The page it lands on hands over to the scheme
@@ -122,7 +122,7 @@
 
                 <data android:scheme="https" />
                 <data android:host="riy4nk.github.io" />
-                <data android:pathPrefix="/rym-usix/playlist" />
+                <data android:pathPrefix="/rymusix/playlist" />
             </intent-filter>
 
             <intent-filter>

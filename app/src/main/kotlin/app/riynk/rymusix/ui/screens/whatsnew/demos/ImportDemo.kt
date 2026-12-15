@@ -24,8 +24,8 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.rememberTextMeasurer
 import app.riynk.rymusix.R
-import app.riynk.rymusix.ui.theme.BlazeGradientEnd
-import app.riynk.rymusix.ui.theme.BlazeThemeColor
+import app.riynk.rymusix.ui.theme.RymusixGradientEnd
+import app.riynk.rymusix.ui.theme.RymusixThemeColor
 import kotlin.math.PI
 import kotlin.math.sin
 
@@ -133,7 +133,7 @@ internal fun ImportDemo(
                 val pop = overshoot(seg(t, 0.86f, 0.92f))
                 if (pop > 0f) {
                     drawCircle(c.raised.fade(second), (8.5f * pop) * u, Offset((cx + r * 0.72f) * u, (cy + r * 0.72f) * u))
-                    drawCircle(BlazeThemeColor.fade(second), (7f * pop) * u, Offset((cx + r * 0.72f) * u, (cy + r * 0.72f) * u))
+                    drawCircle(RymusixThemeColor.fade(second), (7f * pop) * u, Offset((cx + r * 0.72f) * u, (cy + r * 0.72f) * u))
                     icon(check, cx + r * 0.72f, cy + r * 0.72f, 10f * pop, Color(0xFF2A1700).fade(second), u)
                 }
 
@@ -157,7 +157,7 @@ internal fun ImportDemo(
                     if (settled <= 0f) {
                         // Still being looked for.
                         drawArc(
-                            BlazeThemeColor.fade(a),
+                            RymusixThemeColor.fade(a),
                             startAngle = t * 2400f,
                             sweepAngle = 260f,
                             useCenter = false,
@@ -169,7 +169,7 @@ internal fun ImportDemo(
                         val s = overshoot(settled)
                         val missing = i == 2
                         drawCircle(
-                            (if (missing) c.line else BlazeThemeColor).fade(a),
+                            (if (missing) c.line else RymusixThemeColor).fade(a),
                             6.5f * s * u,
                             Offset(markX * u, markY * u),
                         )
@@ -278,7 +278,7 @@ private fun DrawScope.fillingFlame(
     clipPath(window) {
         drawRect(c.panel.fade(alpha), Offset((cx - r) * u, (cy - r) * u), Size(2f * r * u, 2f * r * u))
         drawPath(wave(2f), Brush.verticalGradient(listOf(brand.fade(0.5f * alpha), brand.fade(0.3f * alpha)), startY = surfaceY, endY = (cy + r) * u))
-        drawPath(front, Brush.verticalGradient(listOf(BlazeThemeColor.fade(0.92f * alpha), BlazeGradientEnd.fade(0.95f * alpha)), startY = surfaceY, endY = (cy + r) * u))
+        drawPath(front, Brush.verticalGradient(listOf(RymusixThemeColor.fade(0.92f * alpha), RymusixGradientEnd.fade(0.95f * alpha)), startY = surfaceY, endY = (cy + r) * u))
     }
     drawCircle(c.line.fade(alpha), r * u, centre, style = Stroke(1.2f * u))
     val z = r * 1.43f

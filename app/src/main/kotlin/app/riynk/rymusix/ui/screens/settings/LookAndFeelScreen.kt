@@ -97,7 +97,7 @@ import app.riynk.rymusix.ui.component.Material3SettingsGroup
 import app.riynk.rymusix.ui.component.Material3SettingsItem
 import app.riynk.rymusix.ui.player.MiniPlayerDesign
 import app.riynk.rymusix.ui.player.PlayerDesign
-import app.riynk.rymusix.ui.theme.BlazeThemeColor
+import app.riynk.rymusix.ui.theme.RymusixThemeColor
 import app.riynk.rymusix.ui.theme.BlazifyTheme
 import app.riynk.rymusix.ui.theme.DefaultThemeColor
 import app.riynk.rymusix.utils.rememberEnumPreference
@@ -128,7 +128,7 @@ fun LookAndFeelScreen(
     val (pureBlack, onPureBlackChangeRaw) = rememberPreference(PureBlackKey, defaultValue = true)
     val (_, onPureBlackMiniPlayerChange) = rememberPreference(PureBlackMiniPlayerKey, defaultValue = true)
     val (selectedThemeColorInt, onSelectedThemeColorChange) =
-        rememberPreference(SelectedThemeColorKey, BlazeThemeColor.toArgb())
+        rememberPreference(SelectedThemeColorKey, RymusixThemeColor.toArgb())
     val (_, onDynamicThemeChange) = rememberPreference(DynamicThemeKey, defaultValue = true)
     val selectedThemeColor = Color(selectedThemeColorInt)
 
@@ -675,7 +675,7 @@ internal fun LyricsSampleInterior(
                     R.drawable.bedtime to R.string.sleep_timer,
                     R.drawable.lyrics to R.string.lyrics,
                 ).forEach { (icon, label) ->
-                    val tint = if (label == R.string.lyrics) BlazeThemeColor else Color.White.copy(alpha = 0.85f)
+                    val tint = if (label == R.string.lyrics) RymusixThemeColor else Color.White.copy(alpha = 0.85f)
                     Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(2.dp)) {
                         Icon(painterResource(icon), null, tint = tint, modifier = Modifier.size(8.dp))
                         Text(stringResource(label), color = tint, fontSize = 4.5.sp, lineHeight = 5.sp, maxLines = 1)

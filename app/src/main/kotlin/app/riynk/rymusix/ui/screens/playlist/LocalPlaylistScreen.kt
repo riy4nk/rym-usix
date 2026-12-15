@@ -134,7 +134,7 @@ import app.riynk.rymusix.models.toMediaMetadata
 import app.riynk.rymusix.playback.ExoDownloadService
 import app.riynk.rymusix.playback.queues.ListQueue
 import app.riynk.rymusix.ui.component.ActionPromptDialog
-import app.riynk.rymusix.ui.component.BlazeSnackbarHost
+import app.riynk.rymusix.ui.component.RymusixSnackbarHost
 import app.riynk.rymusix.ui.component.OpenOnPlaying
 import app.riynk.rymusix.ui.component.DefaultDialog
 import app.riynk.rymusix.ui.component.DraggableScrollbar
@@ -933,7 +933,7 @@ fun LocalPlaylistScreen(
             },
         )
 
-        BlazeSnackbarHost(
+        RymusixSnackbarHost(
             hostState = snackbarHostState,
             modifier =
                 Modifier

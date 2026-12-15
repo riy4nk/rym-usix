@@ -68,7 +68,7 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.ui.zIndex
 import coil3.compose.AsyncImage
 import app.riynk.rymusix.R
-import app.riynk.rymusix.ui.theme.BlazeThemeColor
+import app.riynk.rymusix.ui.theme.RymusixThemeColor
 import kotlin.math.roundToInt
 
 /**
@@ -128,7 +128,7 @@ internal fun photoText(
     place: TextPlace = PHOTO_PLACE,
 ) = TextLook(
     style = style,
-    highlight = base.highlight.takeIf { it != AUTO_COLOR } ?: BlazeThemeColor.toArgb(),
+    highlight = base.highlight.takeIf { it != AUTO_COLOR } ?: RymusixThemeColor.toArgb(),
     effect = TextEffect.SHADOW,
     place = place,
     filter = base.filter,

@@ -106,7 +106,7 @@ import app.riynk.rymusix.constants.ShowHomeSearchBarKey
 import app.riynk.rymusix.constants.SlimNavBarKey
 import app.riynk.rymusix.constants.UseNewMiniPlayerDesignKey
 import app.riynk.rymusix.ui.player.MiniPlayerDesign
-import app.riynk.rymusix.ui.theme.BlazeThemeColor
+import app.riynk.rymusix.ui.theme.RymusixThemeColor
 import app.riynk.rymusix.ui.theme.DefaultThemeColor
 import app.riynk.rymusix.ui.theme.BlazifyTheme
 import app.riynk.rymusix.utils.rememberEnumPreference
@@ -119,7 +119,7 @@ data class ThemePalette(
 
 val PaletteColors = listOf(
     ThemePalette(R.string.palette_dynamic, Color.Transparent), // Sentinel for System/Dynamic colors
-    ThemePalette(R.string.palette_blaze, BlazeThemeColor), // rymusix brand color (default)
+    ThemePalette(R.string.palette_blaze, RymusixThemeColor), // rymusix brand color (default)
     ThemePalette(R.string.palette_crimson, Color(0xFFEC5464)), // Slightly shifted from DefaultThemeColor (0xFFED5564) to avoid conflict
     ThemePalette(R.string.palette_rose, Color(0xFFD81B60)),
     ThemePalette(R.string.palette_purple, Color(0xFF8E24AA)),
@@ -280,7 +280,7 @@ fun ThemeControls(
 
                 if (showColorPicker) {
                     ColorPickerDialog(
-                        initialColor = if (isCustomColor) selectedThemeColor else BlazeThemeColor,
+                        initialColor = if (isCustomColor) selectedThemeColor else RymusixThemeColor,
                         onDismiss = { showColorPicker = false },
                         onConfirm = { picked ->
                             // DefaultThemeColor is the sentinel that switches theming

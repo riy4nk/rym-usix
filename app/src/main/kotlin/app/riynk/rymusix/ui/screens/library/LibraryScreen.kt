@@ -12,5 +12,5 @@ import app.riynk.rymusix.LocalNavController
 @Composable
 fun LibraryScreen() {
     val navController = LocalNavController.current
-    BlazeLibraryHome(navController)
+    RymusixLibraryHome(navController)
 }

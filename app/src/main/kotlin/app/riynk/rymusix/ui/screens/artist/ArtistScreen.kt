@@ -105,7 +105,7 @@ import app.riynk.rymusix.models.toMediaMetadata
 import app.riynk.rymusix.playback.queues.ListQueue
 import app.riynk.rymusix.playback.queues.YouTubeQueue
 import app.riynk.rymusix.ui.component.AlbumGridItem
-import app.riynk.rymusix.ui.component.BlazeSnackbarHost
+import app.riynk.rymusix.ui.component.RymusixSnackbarHost
 import app.riynk.rymusix.ui.component.ExpandableText
 import app.riynk.rymusix.ui.component.HideOnScrollFAB
 import app.riynk.rymusix.ui.component.IconButton
@@ -1150,7 +1150,7 @@ fun ArtistScreen(
             }
         }
 
-        BlazeSnackbarHost(
+        RymusixSnackbarHost(
             hostState = snackbarHostState,
             modifier =
                 Modifier

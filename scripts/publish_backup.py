@@ -3,7 +3,7 @@
 website's update file.
 
 The app asks GitHub first. When GitHub cannot answer, it reads
-rajendrapandey.info.np/rym-usix/home.json, which this script writes: the
+rajendrapandey.info.np/rymusix/home.json, which this script writes: the
 version, the notes, and for each APK its address on GitLab (fast) and then on
 Codeberg (slow, last resort). The app tries them in that order and carries a
 broken download on from one to the next. Run after each GitHub release:
@@ -51,7 +51,7 @@ def call(url, data=None, method=None, headers=None, raw=False):
 
 def to_gitlab(version, apk, blob):
     """GitLab's package registry: a plain file at a fixed address, no release needed."""
-    url = f"{GITLAB}/packages/generic/rym-usix/{version}/{apk['name']}"
+    url = f"{GITLAB}/packages/generic/rymusix/{version}/{apk['name']}"
     try:
         with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=60) as r:
             if int(r.headers.get("Content-Length", -1)) == apk["size"]:
@@ -125,11 +125,11 @@ def main(tag):
             "apks": listed,
         },
     }
-    out = SITE / "public/rym-usix/home.json"
+    out = SITE / "public/rymusix/home.json"
     out.write_text(json.dumps(home, indent=2, ensure_ascii=False) + "\n")
     git = ["git", "-C", str(SITE), "-c", "user.name=Rajendra Pandey",
            "-c", "user.email=rajendrapandey199971@gmail.com"]
-    subprocess.run(git + ["add", "public/rym-usix/home.json"], check=True)
+    subprocess.run(git + ["add", "public/rymusix/home.json"], check=True)
     if subprocess.run(git + ["diff", "--cached", "--quiet"]).returncode:
         subprocess.run(git + ["commit", "-q", "-m", f"rymusix {version} on the backup hosts"], check=True)
         print("Website file committed. Publish it with:\n"

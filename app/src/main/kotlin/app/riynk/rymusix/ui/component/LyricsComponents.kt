@@ -119,7 +119,7 @@ internal fun LyricsTranslationHeader(
                     containerColor = MaterialTheme.colorScheme.primaryContainer,
                     contentColor = MaterialTheme.colorScheme.onPrimaryContainer
                 ) {
-                    BlazeLoader(
+                    RymusixLoader(
                         modifier = Modifier.size(16.dp),
                         strokeWidth = 2.dp,
                         color = MaterialTheme.colorScheme.onPrimaryContainer
@@ -419,7 +419,7 @@ internal fun LyricsSourceLanguageDialog(
                     if (isLoading) {
                         item {
                             Box(modifier = Modifier.fillMaxWidth().padding(16.dp), contentAlignment = Alignment.Center) {
-                                BlazeLoader()
+                                RymusixLoader()
                             }
                         }
                     }

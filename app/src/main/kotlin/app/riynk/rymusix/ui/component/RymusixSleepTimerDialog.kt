@@ -62,7 +62,7 @@ import kotlin.math.roundToInt
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun BlazeSleepTimerDialog(
+fun RymusixSleepTimerDialog(
     sleepTimerEnabled: Boolean,
     sleepTimerTimeLeft: Long,
     pauseWhenSongEnd: Boolean,

@@ -60,4 +60,4 @@ rymusix распространяется по лицензии GNU General Publi
 rymusix не связан с YouTube, Google LLC или какими-либо их аффилированными лицами, а также не финансируется, не уполномочен и не одобрен ими.
 
 Исходный код, релизы и трекер ошибок: https://github.com/rajendra7169/rymusix
-Сайт: https://riy4nk.github.io/rym-usix/
+Сайт: https://riy4nk.github.io/rymusix/

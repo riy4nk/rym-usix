@@ -87,7 +87,7 @@ import app.riynk.rymusix.playback.ExoDownloadService
 import app.riynk.rymusix.playback.downloadAll
 import app.riynk.rymusix.playback.queues.ListQueue
 import app.riynk.rymusix.playback.queues.LocalAlbumRadio
-import app.riynk.rymusix.ui.component.BlazeLoader
+import app.riynk.rymusix.ui.component.RymusixLoader
 import app.riynk.rymusix.ui.component.ClickableArtistText
 import app.riynk.rymusix.ui.component.CollectionActionRow
 import app.riynk.rymusix.ui.component.IconButton
@@ -480,7 +480,7 @@ fun AlbumScreen(
                             .padding(32.dp),
                     contentAlignment = Alignment.Center,
                 ) {
-                    BlazeLoader()
+                    RymusixLoader()
                 }
             }
         }

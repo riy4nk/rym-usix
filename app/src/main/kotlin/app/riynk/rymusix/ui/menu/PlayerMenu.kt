@@ -53,8 +53,8 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
-import app.riynk.rymusix.ui.component.BlazeDownloadLoader
-import app.riynk.rymusix.ui.component.BlazeLoader
+import app.riynk.rymusix.ui.component.RymusixDownloadLoader
+import app.riynk.rymusix.ui.component.RymusixLoader
 import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
@@ -134,7 +134,7 @@ import kotlin.math.round
 import app.riynk.rymusix.utils.LocalMusic
 import app.riynk.rymusix.extensions.toMediaItem
 import app.riynk.rymusix.ui.component.NewActionRow
-import app.riynk.rymusix.ui.theme.BlazeThemeColor
+import app.riynk.rymusix.ui.theme.RymusixThemeColor
 
 @Composable
 fun PlayerMenu(
@@ -465,7 +465,7 @@ fun PlayerMenu(
                                                 painter = painterResource(R.drawable.offline),
                                                 contentDescription = null,
                                                 modifier = Modifier.size(32.dp),
-                                                tint = BlazeThemeColor,
+                                                tint = RymusixThemeColor,
                                             )
                                         },
                                         text = stringResource(R.string.remove_download),
@@ -482,7 +482,7 @@ fun PlayerMenu(
                                 Download.STATE_QUEUED, Download.STATE_DOWNLOADING ->
                                     NewAction(
                                         icon = {
-                                            BlazeDownloadLoader(
+                                            RymusixDownloadLoader(
                                                 modifier = Modifier.size(28.dp),
                                                 strokeWidth = 2.dp,
                                             )
@@ -1888,7 +1888,7 @@ fun ListenTogetherDialog(
                                 Spacer(modifier = Modifier.height(12.dp))
                                 val inviteLink =
                                     remember(room.roomCode) {
-                                        "https://riy4nk.github.io/rym-usix/listen?code=${room.roomCode}"
+                                        "https://riy4nk.github.io/rymusix/listen?code=${room.roomCode}"
                                     }
                                 Row(
                                     verticalAlignment = Alignment.CenterVertically,
@@ -2398,7 +2398,7 @@ fun ListenTogetherDialog(
                                 horizontalArrangement = Arrangement.Center,
                                 modifier = Modifier.fillMaxWidth(),
                             ) {
-                                BlazeLoader(
+                                RymusixLoader(
                                     modifier = Modifier.size(18.dp),
                                     strokeWidth = 2.dp,
                                     color = MaterialTheme.colorScheme.primary,

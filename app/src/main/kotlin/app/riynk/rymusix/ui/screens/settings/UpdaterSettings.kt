@@ -17,7 +17,7 @@ import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
-import app.riynk.rymusix.ui.component.BlazeLoader
+import app.riynk.rymusix.ui.component.RymusixLoader
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -226,7 +226,7 @@ fun UpdaterScreen(
                         },
                         trailingContent = {
                             if (isChecking) {
-                                BlazeLoader(
+                                RymusixLoader(
                                     modifier = Modifier.padding(end = 16.dp),
                                     strokeWidth = 2.dp,
                                 )

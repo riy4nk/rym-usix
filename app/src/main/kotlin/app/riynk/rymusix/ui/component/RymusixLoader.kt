@@ -52,14 +52,14 @@ import kotlin.math.sin
 private object LogoPaths {
     private fun parse(d: String) = PathParser().parsePathString(d).toPath()
 
-    val band by lazy { parse(BlazeLogoShapes.BAND) }
-    val cupLeft by lazy { parse(BlazeLogoShapes.CUP_LEFT) }
-    val cupRight by lazy { parse(BlazeLogoShapes.CUP_RIGHT) }
-    val flame by lazy { parse(BlazeLogoShapes.FLAME + BlazeLogoShapes.PLAY).apply { fillType = PathFillType.EvenOdd } }
-    val play by lazy { parse(BlazeLogoShapes.PLAY) }
-    val sweep by lazy { parse(BlazeLogoShapes.BAND_SWEEP) }
-    val noteSingle by lazy { parse(BlazeLogoShapes.NOTE_SINGLE) }
-    val notePair by lazy { parse(BlazeLogoShapes.NOTE_PAIR) }
+    val band by lazy { parse(RymusixLogoShapes.BAND) }
+    val cupLeft by lazy { parse(RymusixLogoShapes.CUP_LEFT) }
+    val cupRight by lazy { parse(RymusixLogoShapes.CUP_RIGHT) }
+    val flame by lazy { parse(RymusixLogoShapes.FLAME + RymusixLogoShapes.PLAY).apply { fillType = PathFillType.EvenOdd } }
+    val play by lazy { parse(RymusixLogoShapes.PLAY) }
+    val sweep by lazy { parse(RymusixLogoShapes.BAND_SWEEP) }
+    val noteSingle by lazy { parse(RymusixLogoShapes.NOTE_SINGLE) }
+    val notePair by lazy { parse(RymusixLogoShapes.NOTE_PAIR) }
     val rippleLeft by lazy { parse("M150 545 a110 110 0 0 0 0 150") }
     val rippleRight by lazy { parse("M874 545 a110 110 0 0 1 0 150") }
 }
@@ -68,7 +68,7 @@ private object LogoPaths {
 private const val STORY_SECONDS = 4f
 
 @Composable
-fun BlazeLoader(
+fun RymusixLoader(
     modifier: Modifier = Modifier,
     color: Color = Color.Unspecified,
     // Compatibility with CircularProgressIndicator call sites — ignored.
@@ -89,11 +89,11 @@ fun BlazeLoader(
 
     Canvas(modifier = modifier.size(44.dp)) {
         val side = size.minDimension
-        val k = side / BlazeLogoShapes.VIEW_SIZE
+        val k = side / RymusixLogoShapes.VIEW_SIZE
         withTransform({
             translate((size.width - side) / 2f, (size.height - side) / 2f)
             scale(k, k, pivot = Offset.Zero)
-            translate(-BlazeLogoShapes.VIEW_LEFT, -BlazeLogoShapes.VIEW_TOP)
+            translate(-RymusixLogoShapes.VIEW_LEFT, -RymusixLogoShapes.VIEW_TOP)
         }) {
             drawStory(seconds, palette, bandLine)
         }
@@ -257,10 +257,10 @@ private fun envelope(u: Float, inStart: Float, inEnd: Float, outStart: Float, ou
  * the flame's colours drops through them into a tray, again and again. The
  * headphones say it is rymusix, the arrow says what it is doing, so a spinner
  * beside a song reads as "saving to the phone" rather than as any other wait.
- * Same signature as [BlazeLoader], so a call site can swap one for the other.
+ * Same signature as [RymusixLoader], so a call site can swap one for the other.
  */
 @Composable
-fun BlazeDownloadLoader(
+fun RymusixDownloadLoader(
     modifier: Modifier = Modifier,
     color: Color = Color.Unspecified,
     // Compatibility with CircularProgressIndicator call sites — ignored.
@@ -276,11 +276,11 @@ fun BlazeDownloadLoader(
 
     Canvas(modifier = modifier.size(44.dp)) {
         val side = size.minDimension
-        val k = side / BlazeLogoShapes.VIEW_SIZE
+        val k = side / RymusixLogoShapes.VIEW_SIZE
         withTransform({
             translate((size.width - side) / 2f, (size.height - side) / 2f)
             scale(k, k, pivot = Offset.Zero)
-            translate(-BlazeLogoShapes.VIEW_LEFT, -BlazeLogoShapes.VIEW_TOP)
+            translate(-RymusixLogoShapes.VIEW_LEFT, -RymusixLogoShapes.VIEW_TOP)
         }) {
             drawDownload(seconds, palette)
         }

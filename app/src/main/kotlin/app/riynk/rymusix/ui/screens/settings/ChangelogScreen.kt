@@ -6,7 +6,7 @@
 
 package app.riynk.rymusix.ui.screens.settings
 
-import app.riynk.rymusix.ui.component.BlazeLoader
+import app.riynk.rymusix.ui.component.RymusixLoader
 import androidx.compose.animation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
@@ -41,8 +41,8 @@ import app.riynk.rymusix.utils.Updater
 import app.riynk.rymusix.utils.rememberPreference
 import app.riynk.rymusix.constants.BetaUpdatesKey
 import androidx.compose.ui.unit.sp
-import app.riynk.rymusix.ui.theme.BlazeGradientEnd
-import app.riynk.rymusix.ui.theme.BlazeThemeColor
+import app.riynk.rymusix.ui.theme.RymusixGradientEnd
+import app.riynk.rymusix.ui.theme.RymusixThemeColor
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.draw.clip
 import androidx.compose.foundation.background
@@ -146,7 +146,7 @@ fun ChangelogScreen(
                                 .clip(RoundedCornerShape(1.dp))
                                 .background(
                                     Brush.horizontalGradient(
-                                        listOf(Color.Transparent, BlazeThemeColor),
+                                        listOf(Color.Transparent, RymusixThemeColor),
                                     ),
                                 ),
                         )
@@ -166,7 +166,7 @@ fun ChangelogScreen(
                                 .clip(RoundedCornerShape(1.dp))
                                 .background(
                                     Brush.horizontalGradient(
-                                        listOf(BlazeGradientEnd, Color.Transparent),
+                                        listOf(RymusixGradientEnd, Color.Transparent),
                                     ),
                                 ),
                         )
@@ -176,7 +176,7 @@ fun ChangelogScreen(
                 if (isLoading) {
                     item {
                         Box(modifier = Modifier.fillMaxWidth().height(200.dp), contentAlignment = Alignment.Center) {
-                            BlazeLoader()
+                            RymusixLoader()
                         }
                     }
                 } else if (releases.isEmpty()) {

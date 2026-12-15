@@ -1,6 +1,6 @@
 package app.riynk.rymusix.ui.screens.podcast
 
-import app.riynk.rymusix.ui.component.BlazeLoader
+import app.riynk.rymusix.ui.component.RymusixLoader
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.combinedClickable
@@ -143,7 +143,7 @@ fun OnlinePodcastScreen(
                             .padding(32.dp),
                         contentAlignment = Alignment.Center
                     ) {
-                        BlazeLoader()
+                        RymusixLoader()
                     }
                 }
             } else if (error != null) {

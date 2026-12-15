@@ -88,8 +88,8 @@ import app.riynk.rymusix.constants.DarkModeKey
 import app.riynk.rymusix.constants.ShowHomeGreetingKey
 import app.riynk.rymusix.constants.ShowHomeSearchBarKey
 import app.riynk.rymusix.ui.screens.settings.DarkMode
-import app.riynk.rymusix.ui.theme.BlazeGradientEnd
-import app.riynk.rymusix.ui.theme.BlazeThemeColor
+import app.riynk.rymusix.ui.theme.RymusixGradientEnd
+import app.riynk.rymusix.ui.theme.RymusixThemeColor
 import app.riynk.rymusix.utils.rememberEnumPreference
 import app.riynk.rymusix.utils.rememberPreference
 import java.util.Calendar
@@ -102,7 +102,7 @@ private val SearchRowHeight = 52.dp
  * hero image overflowing above the card, and a rounded search bar.
  */
 @Composable
-fun BlazeHomeHeader(
+fun RymusixHomeHeader(
     userName: String = stringResource(R.string.blaze_greeting_default_name),
     onAccountClick: () -> Unit = {},
     onSettingsClick: () -> Unit = {},
@@ -189,7 +189,7 @@ fun BlazeHomeHeader(
                         brush = if (isDark) {
                             Brush.linearGradient(listOf(Color.White, Color.White))
                         } else {
-                            Brush.linearGradient(listOf(BlazeThemeColor, BlazeGradientEnd))
+                            Brush.linearGradient(listOf(RymusixThemeColor, RymusixGradientEnd))
                         },
                     ),
                 )
@@ -312,7 +312,7 @@ fun BlazeHomeHeader(
                         .padding(10.dp)
                         .height(30.dp)
                         .clip(CircleShape)
-                        .background(Brush.horizontalGradient(listOf(BlazeThemeColor, BlazeGradientEnd)))
+                        .background(Brush.horizontalGradient(listOf(RymusixThemeColor, RymusixGradientEnd)))
                         .clickable(onClick = onClick)
                         .semantics { role = Role.Button }
                         .padding(horizontal = 12.dp),

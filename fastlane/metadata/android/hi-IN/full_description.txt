@@ -60,4 +60,4 @@ rymusix, GNU General Public License v3.0 के तहत लाइसेंस 
 rymusix का YouTube, Google LLC या उनके किसी भी सहयोगी से कोई संबंध नहीं है, और न ही इसे उनके द्वारा वित्तपोषित, अधिकृत या समर्थित किया गया है।
 
 सोर्स कोड, रिलीज़ और इश्यू ट्रैकर: https://github.com/rajendra7169/rymusix
-वेबसाइट: https://riy4nk.github.io/rym-usix/
+वेबसाइट: https://riy4nk.github.io/rymusix/

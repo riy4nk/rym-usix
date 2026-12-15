@@ -60,4 +60,4 @@ rymusix est distribué sous licence GNU General Public License v3.0. Son cœur d
 rymusix n'est ni affilié à YouTube, à Google LLC ou à l'une de leurs sociétés affiliées, ni financé, autorisé ou approuvé par eux.
 
 Code source, versions et suivi des problèmes : https://github.com/rajendra7169/rymusix
-Site web : https://riy4nk.github.io/rym-usix/
+Site web : https://riy4nk.github.io/rymusix/

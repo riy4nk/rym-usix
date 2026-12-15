@@ -60,4 +60,4 @@ rymusix dilisensikan di bawah GNU General Public License v3.0. Inti streaming-ny
 rymusix tidak berafiliasi dengan, didanai, diberi wewenang, atau didukung oleh YouTube, Google LLC, atau afiliasi mereka mana pun.
 
 Kode sumber, rilis, dan pelacak masalah: https://github.com/rajendra7169/rymusix
-Situs web: https://riy4nk.github.io/rym-usix/
+Situs web: https://riy4nk.github.io/rymusix/

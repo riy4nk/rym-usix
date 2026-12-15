@@ -13,7 +13,7 @@ import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.unit.LayoutDirection
 import app.riynk.rymusix.ui.component.PlayerBottomButton
 import app.riynk.rymusix.ui.component.CastButton
-import app.riynk.rymusix.ui.component.BlazeLoader
+import app.riynk.rymusix.ui.component.RymusixLoader
 import androidx.activity.compose.BackHandler
 import android.content.ClipData
 import android.content.ClipboardManager
@@ -214,7 +214,7 @@ import app.riynk.rymusix.extensions.toggleRepeatMode
 import app.riynk.rymusix.listentogether.RoomRole
 import app.riynk.rymusix.models.MediaMetadata
 import app.riynk.rymusix.ui.component.BottomSheet
-import app.riynk.rymusix.ui.component.BlazeSleepTimerDialog
+import app.riynk.rymusix.ui.component.RymusixSleepTimerDialog
 import app.riynk.rymusix.ui.component.BottomSheetState
 import app.riynk.rymusix.ui.component.CapsuleSeekBar
 import app.riynk.rymusix.ui.component.LocalBottomSheetPageState
@@ -228,7 +228,7 @@ import app.riynk.rymusix.ui.component.WavySlider
 import app.riynk.rymusix.ui.component.rememberBottomSheetState
 import app.riynk.rymusix.ui.menu.PlayerMenu
 import app.riynk.rymusix.ui.screens.settings.DarkMode
-import app.riynk.rymusix.ui.theme.BlazeThemeColor
+import app.riynk.rymusix.ui.theme.RymusixThemeColor
 import app.riynk.rymusix.ui.theme.PlayerColorExtractor
 import app.riynk.rymusix.ui.theme.PlayerSliderColors
 import app.riynk.rymusix.ui.utils.ShowMediaInfo
@@ -768,7 +768,7 @@ fun BottomSheetPlayer(
 
 
     if (showSleepTimerDialog) {
-        BlazeSleepTimerDialog(
+        RymusixSleepTimerDialog(
             sleepTimerEnabled = sleepTimerEnabled,
             sleepTimerTimeLeft = sleepTimerTimeLeft,
             pauseWhenSongEnd = playerConnection.service.sleepTimer?.pauseWhenSongEnd == true,
@@ -1874,7 +1874,7 @@ fun BottomSheetPlayer(
                                 val shuffleModeEnabled by playerConnection.shuffleModeEnabled.collectAsStateWithLifecycle()
                                 ResizableIconButton(
                                     icon = R.drawable.shuffle,
-                                    color = if (shuffleModeEnabled) BlazeThemeColor else TextBackgroundColor,
+                                    color = if (shuffleModeEnabled) RymusixThemeColor else TextBackgroundColor,
                                     modifier =
                                         Modifier
                                             .size(32.dp)
@@ -1979,7 +1979,7 @@ fun BottomSheetPlayer(
                                             Player.REPEAT_MODE_ONE -> R.drawable.repeat_one
                                             else -> throw IllegalStateException()
                                         },
-                                    color = if (repeatMode != Player.REPEAT_MODE_OFF) BlazeThemeColor else TextBackgroundColor,
+                                    color = if (repeatMode != Player.REPEAT_MODE_OFF) RymusixThemeColor else TextBackgroundColor,
                                     modifier =
                                         Modifier
                                             .size(32.dp)
@@ -2578,7 +2578,7 @@ fun BottomSheetPlayer(
                         label = stringResource(R.string.queue),
                         active = false,
                         tint = TextBackgroundColor,
-                        activeTint = BlazeThemeColor,
+                        activeTint = RymusixThemeColor,
                         modifier = Modifier.weight(1f),
                         onClick = { queueSheetState.expandSoft() },
                     )
@@ -2586,7 +2586,7 @@ fun BottomSheetPlayer(
                         modifier = Modifier.weight(1f),
                         tintColor = TextBackgroundColor,
                         label = stringResource(R.string.cast),
-                        activeTint = BlazeThemeColor,
+                        activeTint = RymusixThemeColor,
                     )
                     PlayerBottomButton(
                         icon = R.drawable.bedtime,
@@ -2598,7 +2598,7 @@ fun BottomSheetPlayer(
                             },
                         active = sleepTimerEnabled,
                         tint = TextBackgroundColor,
-                        activeTint = BlazeThemeColor,
+                        activeTint = RymusixThemeColor,
                         enabled = !isListenTogetherGuest,
                         modifier = Modifier.weight(1f),
                         onClick = { showSleepTimerDialog = true },
@@ -2608,7 +2608,7 @@ fun BottomSheetPlayer(
                         label = stringResource(R.string.lyrics),
                         active = false,
                         tint = TextBackgroundColor,
-                        activeTint = BlazeThemeColor,
+                        activeTint = RymusixThemeColor,
                         modifier = Modifier.weight(1f),
                         onClick = { showInlineLyrics = true },
                     )
@@ -2798,7 +2798,7 @@ fun InlineLyricsView(
     ) {
         when {
             lyrics == null -> {
-                BlazeLoader()
+                RymusixLoader()
             }
 
             lyrics == LyricsEntity.LYRICS_NOT_FOUND -> {
@@ -3174,7 +3174,7 @@ private fun BoxScope.LandscapePlayer(
                                     label = stringResource(R.string.queue),
                                     active = false,
                                     tint = textBackgroundColor,
-                                    activeTint = BlazeThemeColor,
+                                    activeTint = RymusixThemeColor,
                                     modifier = Modifier.weight(1f),
                                     onClick = { queueSheetState.expandSoft() },
                                 )
@@ -3182,7 +3182,7 @@ private fun BoxScope.LandscapePlayer(
                                     modifier = Modifier.weight(1f),
                                     tintColor = textBackgroundColor,
                                     label = stringResource(R.string.cast),
-                                    activeTint = BlazeThemeColor,
+                                    activeTint = RymusixThemeColor,
                                 )
                                 PlayerBottomButton(
                                     icon = R.drawable.bedtime,
@@ -3194,7 +3194,7 @@ private fun BoxScope.LandscapePlayer(
                                         },
                                     active = sleepTimerEnabled,
                                     tint = textBackgroundColor,
-                                    activeTint = BlazeThemeColor,
+                                    activeTint = RymusixThemeColor,
                                     enabled = !isListenTogetherGuest,
                                     modifier = Modifier.weight(1f),
                                     onClick = { onSleepTimer() },
@@ -3204,7 +3204,7 @@ private fun BoxScope.LandscapePlayer(
                                     label = stringResource(R.string.lyrics),
                                     active = showInlineLyrics,
                                     tint = textBackgroundColor,
-                                    activeTint = BlazeThemeColor,
+                                    activeTint = RymusixThemeColor,
                                     modifier = Modifier.weight(1f),
                                     onClick = { onToggleLyrics() },
                                 )
@@ -3396,7 +3396,7 @@ private fun RingPlayerLayout(
             // on this design's own lyrics page, so nothing moves when the lyrics open (issue #19).
             RingIconButton(
                 res = R.drawable.shuffle,
-                tint = if (shuffleOn) BlazeThemeColor else textColor,
+                tint = if (shuffleOn) RymusixThemeColor else textColor,
                 size = 24,
                 onClick = onToggleShuffle,
             )
@@ -3425,7 +3425,7 @@ private fun RingPlayerLayout(
             RingIconButton(R.drawable.skip_next, textColor, size = 34, onClick = onNext)
             RingIconButton(
                 res = if (repeatMode == Player.REPEAT_MODE_ONE) R.drawable.repeat_one else R.drawable.repeat,
-                tint = if (repeatMode != Player.REPEAT_MODE_OFF) BlazeThemeColor else textColor,
+                tint = if (repeatMode != Player.REPEAT_MODE_OFF) RymusixThemeColor else textColor,
                 size = 24,
                 onClick = onToggleRepeat,
             )

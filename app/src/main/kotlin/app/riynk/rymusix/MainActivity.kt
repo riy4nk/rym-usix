@@ -196,7 +196,7 @@ import app.riynk.rymusix.playback.queues.YouTubeQueue
 import androidx.compose.ui.platform.LocalUriHandler
 import app.riynk.rymusix.utils.StarPrompt
 import app.riynk.rymusix.constants.OnboardingCompletedKey
-import app.riynk.rymusix.ui.component.BlazeSnackbarHost
+import app.riynk.rymusix.ui.component.RymusixSnackbarHost
 import app.riynk.rymusix.ui.screens.OnboardingScreen
 import app.riynk.rymusix.ui.component.AccountSettingsDialog
 import app.riynk.rymusix.ui.component.AppNavigationBar
@@ -227,8 +227,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.sp
-import app.riynk.rymusix.ui.theme.BlazeGradientEnd
-import app.riynk.rymusix.ui.theme.BlazeThemeColor
+import app.riynk.rymusix.ui.theme.RymusixGradientEnd
+import app.riynk.rymusix.ui.theme.RymusixThemeColor
 import app.riynk.rymusix.ui.theme.ColorSaver
 import app.riynk.rymusix.ui.theme.DefaultThemeColor
 import app.riynk.rymusix.ui.theme.BlazifyTheme
@@ -626,8 +626,8 @@ class MainActivity : ComponentActivity() {
                         description = "",
                         releaseDate = "",
                         assets = listOf(
-                            app.riynk.rymusix.utils.ReleaseAsset("rymusix-gms.apk", "https://github.com/rajendra7169/rym-usix/releases/latest/download/rymusix-gms.apk", 0, "universal", "gms"),
-                            app.riynk.rymusix.utils.ReleaseAsset("rymusix.apk", "https://github.com/rajendra7169/rym-usix/releases/latest/download/rymusix.apk", 0, "universal", "foss"),
+                            app.riynk.rymusix.utils.ReleaseAsset("rymusix-gms.apk", "https://github.com/rajendra7169/rymusix/releases/latest/download/rymusix-gms.apk", 0, "universal", "gms"),
+                            app.riynk.rymusix.utils.ReleaseAsset("rymusix.apk", "https://github.com/rajendra7169/rymusix/releases/latest/download/rymusix.apk", 0, "universal", "foss"),
                         ),
                     )
             }
@@ -761,7 +761,7 @@ class MainActivity : ComponentActivity() {
                 pureBlackEnabled && useDarkTheme
             }
 
-        val (selectedThemeColorInt) = rememberPreference(SelectedThemeColorKey, defaultValue = BlazeThemeColor.toArgb())
+        val (selectedThemeColorInt) = rememberPreference(SelectedThemeColorKey, defaultValue = RymusixThemeColor.toArgb())
         val selectedThemeColor = Color(selectedThemeColorInt)
 
         val showChangelog = rememberSaveable { mutableStateOf(false) }
@@ -1368,7 +1368,7 @@ class MainActivity : ComponentActivity() {
                     }
 
                     Scaffold(
-                        snackbarHost = { BlazeSnackbarHost(snackbarHostState) },
+                        snackbarHost = { RymusixSnackbarHost(snackbarHostState) },
                         topBar = {
                             AnimatedVisibility(
                                 visible = shouldShowTopBar,
@@ -1396,7 +1396,7 @@ class MainActivity : ComponentActivity() {
                                                         fontWeight = FontWeight.Bold,
                                                         letterSpacing = 0.5.sp,
                                                         brush = Brush.linearGradient(
-                                                            colors = listOf(BlazeThemeColor, BlazeGradientEnd),
+                                                            colors = listOf(RymusixThemeColor, RymusixGradientEnd),
                                                         ),
                                                     ),
                                                 )
@@ -1938,7 +1938,7 @@ class MainActivity : ComponentActivity() {
                 ?: uri.getQueryParameter("room")
                 ?: uri.pathSegments.getOrNull(1)
         // "listen" anywhere in the path, not only at the front: the invite page
-        // is served from a project site, so the link reads /rym-usix/listen and
+        // is served from a project site, so the link reads /rymusix/listen and
         // the segment it used to look for is second.
         val isListenLink =
             uri.pathSegments.any { it.equals("listen", ignoreCase = true) } ||

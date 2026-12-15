@@ -14,7 +14,7 @@ package app.riynk.rymusix.ui.component
  * coordinate is in a 1024 × 1024 box. The loader draws the part of it that
  * holds the logo: [VIEW_LEFT], [VIEW_TOP], [VIEW_SIZE].
  */
-internal object BlazeLogoShapes {
+internal object RymusixLogoShapes {
     const val VIEW_LEFT = 90f
     const val VIEW_TOP = 110f
     const val VIEW_SIZE = 844f

@@ -26,8 +26,8 @@ import androidx.compose.foundation.layout.systemBars
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
-import app.riynk.rymusix.ui.component.BlazeDownloadLoader
-import app.riynk.rymusix.ui.component.BlazeLoader
+import app.riynk.rymusix.ui.component.RymusixDownloadLoader
+import app.riynk.rymusix.ui.component.RymusixLoader
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -411,7 +411,7 @@ fun SongMenu(
                     enabled = !isDeleting,
                 ) {
                     if (isDeleting) {
-                        BlazeLoader(
+                        RymusixLoader(
                             modifier = Modifier.size(16.dp),
                             strokeWidth = 2.dp,
                         )
@@ -619,7 +619,7 @@ fun SongMenu(
                                 },
                             )
                             Download.STATE_QUEUED, Download.STATE_DOWNLOADING -> NewAction(
-                                icon = { BlazeDownloadLoader(modifier = Modifier.size(28.dp)) },
+                                icon = { RymusixDownloadLoader(modifier = Modifier.size(28.dp)) },
                                 text = stringResource(R.string.downloading),
                                 onClick = {
                                     DownloadService.sendRemoveDownload(context, ExoDownloadService::class.java, song.id, false)

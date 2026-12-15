@@ -103,8 +103,8 @@ import app.riynk.rymusix.playback.downloadStateOf
 import app.riynk.rymusix.playback.queues.ListQueue
 import app.riynk.rymusix.playback.queues.YouTubePlaylistQueue
 import app.riynk.rymusix.playback.queues.YouTubeQueue
-import app.riynk.rymusix.ui.component.BlazeLoader
-import app.riynk.rymusix.ui.component.BlazeSnackbarHost
+import app.riynk.rymusix.ui.component.RymusixLoader
+import app.riynk.rymusix.ui.component.RymusixSnackbarHost
 import app.riynk.rymusix.ui.component.CollectionActionRow
 import app.riynk.rymusix.ui.component.ExpandableText
 import app.riynk.rymusix.ui.component.IconButton
@@ -231,7 +231,7 @@ fun OnlinePlaylistScreen(
                                     .padding(32.dp),
                             contentAlignment = Alignment.Center,
                         ) {
-                            BlazeLoader()
+                            RymusixLoader()
                         }
                     }
                 } else if (error != null) {
@@ -386,7 +386,7 @@ fun OnlinePlaylistScreen(
                                         .padding(16.dp),
                                 contentAlignment = Alignment.Center,
                             ) {
-                                BlazeLoader()
+                                RymusixLoader()
                             }
                         }
                     }
@@ -524,7 +524,7 @@ fun OnlinePlaylistScreen(
             },
         )
 
-        BlazeSnackbarHost(
+        RymusixSnackbarHost(
             hostState = snackbarHostState,
             modifier =
                 Modifier

@@ -3,7 +3,7 @@
  * Licensed under GPL-3.0 | See NOTICE for contributors
  *
  * The "Yours" tab — a personal home of rym-usix-styled rails ported from the
- * Flutter BlazePlayer home: recently played, recommended, browse categories,
+ * Flutter RymusixPlayer home: recently played, recommended, browse categories,
  * your playlists (gradient thumbnail cards, dynamic theme), mood playlists and
  * favorite artists. Local library data plus online account playlists & moods.
  */
@@ -50,13 +50,13 @@ import app.riynk.rymusix.LocalPlayerConnection
 import app.riynk.rymusix.R
 import app.riynk.rymusix.extensions.toMediaItem
 import app.riynk.rymusix.playback.queues.ListQueue
-import app.riynk.rymusix.ui.component.BlazeCategory
-import app.riynk.rymusix.ui.component.BlazeCategoryGrid
-import app.riynk.rymusix.ui.component.BlazeGradientCard
-import app.riynk.rymusix.ui.component.BlazeMusicCard
-import app.riynk.rymusix.ui.component.BlazePlaylistCard
-import app.riynk.rymusix.ui.component.BlazePlaylistPalette
-import app.riynk.rymusix.ui.component.BlazeSectionHeader
+import app.riynk.rymusix.ui.component.RymusixCategory
+import app.riynk.rymusix.ui.component.RymusixCategoryGrid
+import app.riynk.rymusix.ui.component.RymusixGradientCard
+import app.riynk.rymusix.ui.component.RymusixMusicCard
+import app.riynk.rymusix.ui.component.RymusixPlaylistCard
+import app.riynk.rymusix.ui.component.RymusixPlaylistPalette
+import app.riynk.rymusix.ui.component.RymusixSectionHeader
 import app.riynk.rymusix.viewmodels.YoursViewModel
 
 /** Distinct glyphs cycled across mood cards. */
@@ -108,7 +108,7 @@ fun YoursScreen(
         // ---- Recently Played ----
         if (recentlyPlayed.isNotEmpty()) {
             item("recent_header") {
-                BlazeSectionHeader(
+                RymusixSectionHeader(
                     title = stringResource(R.string.recently_played),
                     onSeeMore = { navController.navigate("history") },
                 )
@@ -120,7 +120,7 @@ fun YoursScreen(
                     horizontalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
                     itemsIndexed(recentlyPlayed, key = { _, s -> "recent_${s.id}" }) { index, song ->
-                        BlazeMusicCard(
+                        RymusixMusicCard(
                             title = song.title,
                             subtitle = song.artists.joinToString { it.name },
                             thumbnailUrl = song.thumbnailUrl,
@@ -134,7 +134,7 @@ fun YoursScreen(
         // ---- Recommended for You ----
         if (recommended.isNotEmpty()) {
             item("reco_header") {
-                BlazeSectionHeader(title = stringResource(R.string.recommended_for_you))
+                RymusixSectionHeader(title = stringResource(R.string.recommended_for_you))
             }
             item("reco_rail") {
                 val railTitle = stringResource(R.string.recommended_for_you)
@@ -143,7 +143,7 @@ fun YoursScreen(
                     horizontalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
                     itemsIndexed(recommended, key = { _, s -> "reco_${s.id}" }) { index, song ->
-                        BlazeMusicCard(
+                        RymusixMusicCard(
                             title = song.title,
                             subtitle = song.artists.joinToString { it.name },
                             thumbnailUrl = song.thumbnailUrl,
@@ -156,27 +156,27 @@ fun YoursScreen(
 
         // ---- Browse Categories ----
         item("cat_header") {
-            BlazeSectionHeader(title = stringResource(R.string.browse_categories))
+            RymusixSectionHeader(title = stringResource(R.string.browse_categories))
         }
         item("cat_grid") {
-            BlazeCategoryGrid(
+            RymusixCategoryGrid(
                 categories = listOf(
-                    BlazeCategory(stringResource(R.string.songs), R.drawable.music_note, Color(0xFFFF6B6B)) {
+                    RymusixCategory(stringResource(R.string.songs), R.drawable.music_note, Color(0xFFFF6B6B)) {
                         navController.navigate("yours/songs")
                     },
-                    BlazeCategory(stringResource(R.string.albums), R.drawable.album, Color(0xFF4ECDC4)) {
+                    RymusixCategory(stringResource(R.string.albums), R.drawable.album, Color(0xFF4ECDC4)) {
                         navController.navigate("yours/albums")
                     },
-                    BlazeCategory(stringResource(R.string.artists), R.drawable.artist, Color(0xFFFFBE0B)) {
+                    RymusixCategory(stringResource(R.string.artists), R.drawable.artist, Color(0xFFFFBE0B)) {
                         navController.navigate("yours/artists")
                     },
-                    BlazeCategory(stringResource(R.string.playlists), R.drawable.playlist_play, Color(0xFF8B5CF6)) {
+                    RymusixCategory(stringResource(R.string.playlists), R.drawable.playlist_play, Color(0xFF8B5CF6)) {
                         navController.navigate("yours/playlists")
                     },
-                    BlazeCategory(stringResource(R.string.downloads), R.drawable.download, Color(0xFFEC4899)) {
+                    RymusixCategory(stringResource(R.string.downloads), R.drawable.download, Color(0xFFEC4899)) {
                         navController.navigate("auto_playlist/downloaded")
                     },
-                    BlazeCategory(stringResource(R.string.favorites), R.drawable.favorite, Color(0xFFEF4444)) {
+                    RymusixCategory(stringResource(R.string.favorites), R.drawable.favorite, Color(0xFFEF4444)) {
                         navController.navigate("auto_playlist/liked")
                     },
                 ),
@@ -187,7 +187,7 @@ fun YoursScreen(
         val hasPlaylists = playlists.isNotEmpty() || !accountPlaylists.isNullOrEmpty() || likedSongCount > 0
         if (hasPlaylists) {
             item("pl_header") {
-                BlazeSectionHeader(
+                RymusixSectionHeader(
                     title = stringResource(R.string.your_playlists),
                     onSeeMore = { navController.navigate("yours/playlists") },
                 )
@@ -201,7 +201,7 @@ fun YoursScreen(
                 ) {
                     // Favorites always leads the rail.
                     item(key = "pl_favorites") {
-                        BlazeGradientCard(
+                        RymusixGradientCard(
                             title = favLabel,
                             subtitle = "$likedSongCount ${songsWord.lowercase()}",
                             thumbnailUrl = likedThumbnails.firstOrNull(),
@@ -211,7 +211,7 @@ fun YoursScreen(
                         )
                     }
                     items(playlists, key = { "pl_local_${it.id}" }) { playlist ->
-                        BlazeGradientCard(
+                        RymusixGradientCard(
                             title = playlist.title,
                             subtitle = "${playlist.songCount} ${songsWord.lowercase()}",
                             thumbnailUrl = playlist.thumbnails.firstOrNull(),
@@ -220,7 +220,7 @@ fun YoursScreen(
                         )
                     }
                     items(accountPlaylists.orEmpty(), key = { "pl_online_${it.id}" }) { playlist ->
-                        BlazeGradientCard(
+                        RymusixGradientCard(
                             title = playlist.title,
                             subtitle = playlist.songCountText ?: "",
                             thumbnailUrl = playlist.thumbnail,
@@ -237,7 +237,7 @@ fun YoursScreen(
         // ---- Trending (most-played songs + artists, interleaved) ----
         if (trendingSongs.isNotEmpty() || trendingArtists.isNotEmpty()) {
             item("trending_header") {
-                BlazeSectionHeader(
+                RymusixSectionHeader(
                     title = stringResource(R.string.trending),
                     onSeeMore = { navController.navigate("stats") },
                 )
@@ -268,7 +268,7 @@ fun YoursScreen(
                         },
                     ) { item ->
                         when (item) {
-                            is app.riynk.rymusix.db.entities.Song -> BlazeMusicCard(
+                            is app.riynk.rymusix.db.entities.Song -> RymusixMusicCard(
                                 title = item.title,
                                 subtitle = item.artists.joinToString { it.name },
                                 thumbnailUrl = item.thumbnailUrl,
@@ -276,7 +276,7 @@ fun YoursScreen(
                                     playSongsAt(railTitle, trendingSongs, trendingSongs.indexOf(item).coerceAtLeast(0))
                                 },
                             )
-                            is app.riynk.rymusix.db.entities.Artist -> BlazeMusicCard(
+                            is app.riynk.rymusix.db.entities.Artist -> RymusixMusicCard(
                                 title = item.title,
                                 subtitle = if (item.songCount > 0) "${item.songCount} $songsWord" else "",
                                 thumbnailUrl = item.thumbnailUrl,
@@ -295,7 +295,7 @@ fun YoursScreen(
         val moodItems = moodAndGenres.orEmpty().flatMap { it.items }
         if (moodItems.isNotEmpty()) {
             item("mood_header") {
-                BlazeSectionHeader(
+                RymusixSectionHeader(
                     title = stringResource(R.string.mood_playlists),
                     onSeeMore = { navController.navigate("mood_and_genres") },
                 )
@@ -309,7 +309,7 @@ fun YoursScreen(
                         moodItems.take(15),
                         key = { _, it -> "mood_${it.endpoint.browseId}_${it.title}" },
                     ) { index, mood ->
-                        BlazeGradientCard(
+                        RymusixGradientCard(
                             title = mood.title,
                             subtitle = "",
                             thumbnailUrl = null,
@@ -331,7 +331,7 @@ fun YoursScreen(
         // ---- Favorite Artists ----
         if (favoriteArtists.isNotEmpty()) {
             item("artist_header") {
-                BlazeSectionHeader(
+                RymusixSectionHeader(
                     title = stringResource(R.string.favorite_artists),
                     onSeeMore = { navController.navigate("yours/artists") },
                 )
@@ -342,7 +342,7 @@ fun YoursScreen(
                     horizontalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
                     items(favoriteArtists, key = { "artist_${it.id}" }) { artist ->
-                        BlazeMusicCard(
+                        RymusixMusicCard(
                             title = artist.title,
                             // Nothing played or liked yet: show just the name, not "0 songs".
                             subtitle = if (artist.songCount > 0) {
@@ -367,7 +367,7 @@ fun YoursScreen(
 }
 
 /**
- * BlazePlayer-style playlists grid: wide colour+artwork gradient cards for
+ * RymusixPlayer-style playlists grid: wide colour+artwork gradient cards for
  * Favorites, Downloads, your local playlists and (if signed in) your account
  * playlists. Tapping opens the playlist's own detail page.
  */
@@ -429,11 +429,11 @@ fun YoursPlaylistsGrid(
         modifier = Modifier.fillMaxSize(),
     ) {
         gridItemsIndexed(cards, key = { _, c -> c.route }) { index, card ->
-            BlazePlaylistCard(
+            RymusixPlaylistCard(
                 title = card.title,
                 subtitle = card.subtitle,
                 thumbnails = card.thumbnails,
-                seedColor = BlazePlaylistPalette[index % BlazePlaylistPalette.size],
+                seedColor = RymusixPlaylistPalette[index % RymusixPlaylistPalette.size],
                 iconRes = card.iconRes,
                 onClick = { navController.navigate(card.route) },
             )

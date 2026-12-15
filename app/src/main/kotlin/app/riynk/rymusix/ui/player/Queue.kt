@@ -115,8 +115,8 @@ import app.riynk.rymusix.extensions.toggleRepeatMode
 import app.riynk.rymusix.listentogether.RoomRole
 import app.riynk.rymusix.models.MediaMetadata
 import app.riynk.rymusix.ui.component.ActionPromptDialog
-import app.riynk.rymusix.ui.component.BlazeSleepTimerDialog
-import app.riynk.rymusix.ui.component.BlazeSnackbarHost
+import app.riynk.rymusix.ui.component.RymusixSleepTimerDialog
+import app.riynk.rymusix.ui.component.RymusixSnackbarHost
 import app.riynk.rymusix.ui.component.CastButton
 import app.riynk.rymusix.ui.component.BottomSheet
 import app.riynk.rymusix.ui.component.BottomSheetState
@@ -127,7 +127,7 @@ import app.riynk.rymusix.ui.component.MediaMetadataListItem
 import app.riynk.rymusix.ui.menu.PlayerMenu
 import app.riynk.rymusix.ui.menu.QueueMenu
 import app.riynk.rymusix.ui.menu.SelectionMediaMetadataMenu
-import app.riynk.rymusix.ui.theme.BlazeThemeColor
+import app.riynk.rymusix.ui.theme.RymusixThemeColor
 import app.riynk.rymusix.ui.utils.ShowMediaInfo
 import app.riynk.rymusix.utils.dataStore
 import app.riynk.rymusix.utils.makeTimeString
@@ -446,7 +446,7 @@ fun Queue(
                         label = stringResource(R.string.queue),
                         active = false,
                         tint = TextBackgroundColor,
-                        activeTint = BlazeThemeColor,
+                        activeTint = RymusixThemeColor,
                         modifier = Modifier.weight(1f),
                         onClick = { state.expandSoft() },
                     )
@@ -458,7 +458,7 @@ fun Queue(
                         modifier = Modifier.weight(1f),
                         tintColor = TextBackgroundColor,
                         label = stringResource(R.string.cast),
-                        activeTint = BlazeThemeColor,
+                        activeTint = RymusixThemeColor,
                     )
 
                     PlayerBottomButton(
@@ -471,7 +471,7 @@ fun Queue(
                             },
                         active = sleepTimerEnabled,
                         tint = TextBackgroundColor,
-                        activeTint = BlazeThemeColor,
+                        activeTint = RymusixThemeColor,
                         enabled = !isListenTogetherGuest,
                         modifier = Modifier.weight(1f),
                         // Always open the dialog; a running timer shows countdown + END/RESET
@@ -483,7 +483,7 @@ fun Queue(
                         label = stringResource(R.string.lyrics),
                         active = showInlineLyrics,
                         tint = TextBackgroundColor,
-                        activeTint = BlazeThemeColor,
+                        activeTint = RymusixThemeColor,
                         modifier = Modifier.weight(1f),
                         onClick = { onToggleLyrics() },
                     )
@@ -491,7 +491,7 @@ fun Queue(
             }
 
             if (showSleepTimerDialog) {
-                BlazeSleepTimerDialog(
+                RymusixSleepTimerDialog(
                     sleepTimerEnabled = sleepTimerEnabled,
                     sleepTimerTimeLeft = sleepTimerTimeLeft,
                     pauseWhenSongEnd = playerConnection.service.sleepTimer?.pauseWhenSongEnd == true,
@@ -1151,7 +1151,7 @@ fun Queue(
                     label = stringResource(R.string.shuffle),
                     active = shuffleModeEnabled,
                     tint = MaterialTheme.colorScheme.onSurface,
-                    activeTint = BlazeThemeColor,
+                    activeTint = RymusixThemeColor,
                     enabled = !isListenTogetherGuest,
                     modifier = Modifier.weight(1f),
                     onClick = {
@@ -1172,7 +1172,7 @@ fun Queue(
                     label = stringResource(R.string.close),
                     active = false,
                     tint = MaterialTheme.colorScheme.onSurface,
-                    activeTint = BlazeThemeColor,
+                    activeTint = RymusixThemeColor,
                     modifier = Modifier.weight(1f),
                     onClick = { state.collapseSoft() },
                 )
@@ -1194,7 +1194,7 @@ fun Queue(
                         ),
                     active = repeatMode != Player.REPEAT_MODE_OFF,
                     tint = MaterialTheme.colorScheme.onSurface,
-                    activeTint = BlazeThemeColor,
+                    activeTint = RymusixThemeColor,
                     enabled = !isListenTogetherGuest,
                     modifier = Modifier.weight(1f),
                     onClick = playerConnection.player::toggleRepeatMode,
@@ -1202,7 +1202,7 @@ fun Queue(
             }
         }
 
-        BlazeSnackbarHost(
+        RymusixSnackbarHost(
             hostState = snackbarHostState,
             modifier =
                 Modifier
@@ -1236,13 +1236,13 @@ private fun QueueSwipeBackground(direction: SwipeToDismissBoxValue) {
         Icon(
             painter = painterResource(if (playNext) R.drawable.playlist_play else R.drawable.delete),
             contentDescription = null,
-            tint = if (playNext) BlazeThemeColor else MaterialTheme.colorScheme.error,
+            tint = if (playNext) RymusixThemeColor else MaterialTheme.colorScheme.error,
         )
         Spacer(Modifier.width(12.dp))
         Text(
             text = stringResource(if (playNext) R.string.play_next else R.string.delete),
             style = MaterialTheme.typography.labelLarge,
-            color = if (playNext) BlazeThemeColor else MaterialTheme.colorScheme.error,
+            color = if (playNext) RymusixThemeColor else MaterialTheme.colorScheme.error,
         )
     }
 }

@@ -93,7 +93,7 @@ private class PromptSizes(val overflow: Dp, val art: Dp, val sky: Dp, val gap: D
 private val RoomySizes = PromptSizes(overflow = 46.dp, art = 132.dp, sky = 84.dp, gap = 18.dp)
 private val CompactSizes = PromptSizes(overflow = 32.dp, art = 88.dp, sky = 58.dp, gap = 12.dp)
 
-/** The two buttons of a [BlazePromptCard]; a null label leaves that button out. */
+/** The two buttons of a [RymusixPromptCard]; a null label leaves that button out. */
 data class PromptButtons(
     val primary: String?,
     val onPrimary: () -> Unit,
@@ -102,7 +102,7 @@ data class PromptButtons(
 )
 
 @Composable
-fun BlazePromptCard(
+fun RymusixPromptCard(
     title: String,
     onDismissRequest: () -> Unit,
     buttons: PromptButtons,

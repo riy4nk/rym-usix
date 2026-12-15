@@ -582,7 +582,7 @@ fun SongListItem(
                      isSelected = isSelected,
                      isActive = isActive,
                      isPlaying = isPlaying,
-                     // rym-usix/BlazePlayer song rows: larger, clearly-rounded art.
+                     // rym-usix/RymusixPlayer song rows: larger, clearly-rounded art.
                      shape = RoundedCornerShape(14.dp),
                      modifier = Modifier.size(56.dp)
                  )
@@ -1949,7 +1949,7 @@ object Icon {
                     .size(18.dp)
                     .padding(end = 2.dp)
             )
-            STATE_QUEUED, STATE_DOWNLOADING -> BlazeDownloadLoader(
+            STATE_QUEUED, STATE_DOWNLOADING -> RymusixDownloadLoader(
                 strokeWidth = 2.dp,
                 modifier = Modifier
                     .size(16.dp)

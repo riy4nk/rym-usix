@@ -55,7 +55,7 @@ object PlayerSliderColors {
         // rymusix: amber accent progress over blur/gradient backgrounds,
         // unless an override (e.g. the dynamic album colour) is provided.
         val effectiveActiveColor = activeOverride ?: when (playerBackground) {
-            PlayerBackgroundStyle.BLUR, PlayerBackgroundStyle.GRADIENT -> BlazeThemeColor
+            PlayerBackgroundStyle.BLUR, PlayerBackgroundStyle.GRADIENT -> RymusixThemeColor
             else -> activeColor
         }
 

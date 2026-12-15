@@ -30,7 +30,7 @@ import org.robolectric.RobolectricTestRunner
 @Config(sdk = [34])
 class UpdaterSourcesTest {
     private val github = "https://github.test/repos/rymusix"
-    private val home = "https://site.test/rym-usix/home.json"
+    private val home = "https://site.test/rymusix/home.json"
     private val json = headersOf("Content-Type", "application/json")
 
     private fun release(tag: String, apk: String, url: String) = """
@@ -57,7 +57,7 @@ class UpdaterSourcesTest {
     fun tearDown() {
         Updater.client = HttpClient()
         Updater.primaryApi = "https://api.github.com/repos/rajendra7169/rymusix"
-        Updater.backupHome = "https://rajendrapandey.info.np/rym-usix/home.json"
+        Updater.backupHome = "https://rajendrapandey.info.np/rymusix/home.json"
     }
 
     @Test
@@ -76,7 +76,7 @@ class UpdaterSourcesTest {
         network(mapOf(
             "$github/releases/latest" to (HttpStatusCode.Forbidden to """{"message":"Repository access blocked"}"""),
             home to (HttpStatusCode.OK to """{"releases":"https://codeberg.test/api/v1/repos/rymusix"}"""),
-            "https://codeberg.test/api/v1/repos/rym-usix/releases/latest" to
+            "https://codeberg.test/api/v1/repos/rymusix/releases/latest" to
                 (HttpStatusCode.OK to release("v9.17.0", "rymusix.apk", "https://codeberg.test/9.17.0/rymusix.apk")),
         ))
         val r = Updater.latestFromAnySource(includeBetas = false)

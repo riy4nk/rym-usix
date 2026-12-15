@@ -53,8 +53,8 @@ import app.riynk.rymusix.constants.SleepTimerStopAfterCurrentSongKey
 import app.riynk.rymusix.extensions.toggleRepeatMode
 import app.riynk.rymusix.models.MediaMetadata
 import app.riynk.rymusix.playback.ExoDownloadService
-import app.riynk.rymusix.ui.component.BlazeDownloadLoader
-import app.riynk.rymusix.ui.component.BlazeSleepTimerDialog
+import app.riynk.rymusix.ui.component.RymusixDownloadLoader
+import app.riynk.rymusix.ui.component.RymusixSleepTimerDialog
 import app.riynk.rymusix.ui.component.LocalMenuState
 import app.riynk.rymusix.ui.menu.AddToPlaylistDialog
 import app.riynk.rymusix.utils.rememberPreference
@@ -303,7 +303,7 @@ private fun MiniPlayerActionButton(
     if (flat) {
         IconButton(onClick = onClick, enabled = enabled) {
             if (loading) {
-                BlazeDownloadLoader(modifier = Modifier.size(22.dp))
+                RymusixDownloadLoader(modifier = Modifier.size(22.dp))
             } else {
                 Icon(painterResource(icon), contentDescription = label, tint = tint)
             }
@@ -330,7 +330,7 @@ private fun MiniPlayerActionButton(
                 .clickable(enabled = enabled, onClick = onClick),
     ) {
         if (loading) {
-            BlazeDownloadLoader(modifier = Modifier.size(20.dp))
+            RymusixDownloadLoader(modifier = Modifier.size(20.dp))
         } else {
             Icon(painterResource(icon), contentDescription = label, tint = tint, modifier = Modifier.size(20.dp))
         }
@@ -358,7 +358,7 @@ private fun MiniSleepTimerDialog(onDismiss: () -> Unit) {
             delay(1000L)
         }
     }
-    BlazeSleepTimerDialog(
+    RymusixSleepTimerDialog(
         sleepTimerEnabled = enabled,
         sleepTimerTimeLeft = timeLeft,
         pauseWhenSongEnd = sleepTimer?.pauseWhenSongEnd == true,

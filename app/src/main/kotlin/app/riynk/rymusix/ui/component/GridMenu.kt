@@ -136,7 +136,7 @@ fun LazyGridScope.DownloadGridMenu(
         Download.STATE_QUEUED, Download.STATE_DOWNLOADING -> {
             GridMenuItem(
                 icon = {
-                    BlazeDownloadLoader(
+                    RymusixDownloadLoader(
                         modifier = Modifier.size(24.dp),
                         strokeWidth = 2.dp
                     )

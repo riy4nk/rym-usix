@@ -282,7 +282,7 @@ fun SettingsScreen(
                                     .background(MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.4f)),
                             )
                         }
-                        BlazeSettingRow(row = row, colorIndex = chipIndex)
+                        RymusixSettingRow(row = row, colorIndex = chipIndex)
                         chipIndex++
                     }
                 }
@@ -326,7 +326,7 @@ private fun chipColorsAt(index: Int): Pair<Color, Color> {
 }
 
 @Composable
-private fun BlazeSettingRow(row: SettingRow, colorIndex: Int) {
+private fun RymusixSettingRow(row: SettingRow, colorIndex: Int) {
     val (chipBg, chipInk) = chipColorsAt(colorIndex)
     Row(
         verticalAlignment = Alignment.CenterVertically,

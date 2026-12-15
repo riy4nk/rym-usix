@@ -54,7 +54,7 @@ import app.riynk.rymusix.constants.CONTENT_TYPE_HEADER
 import app.riynk.rymusix.constants.GridItemSize
 import app.riynk.rymusix.constants.GridItemsSizeKey
 import app.riynk.rymusix.constants.GridThumbnailHeight
-import app.riynk.rymusix.ui.component.BlazeSnackbarHost
+import app.riynk.rymusix.ui.component.RymusixSnackbarHost
 import app.riynk.rymusix.ui.component.IconButton
 import app.riynk.rymusix.ui.component.LibraryAlbumGridItem
 import app.riynk.rymusix.ui.component.LocalMenuState
@@ -159,7 +159,7 @@ fun ArtistAlbumsScreen(
             scrollBehavior = scrollBehavior,
         )
 
-        BlazeSnackbarHost(
+        RymusixSnackbarHost(
             hostState = snackbarHostState,
             modifier =
                 Modifier

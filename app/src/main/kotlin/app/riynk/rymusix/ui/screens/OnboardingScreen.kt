@@ -86,8 +86,8 @@ import app.riynk.rymusix.ui.screens.settings.MockPhoneWidth
 import app.riynk.rymusix.ui.screens.settings.MockPhoneHeight
 import app.riynk.rymusix.ui.screens.settings.ThemePhonePreview
 import app.riynk.rymusix.ui.theme.BlazifyTheme
-import app.riynk.rymusix.ui.theme.BlazeGradientEnd
-import app.riynk.rymusix.ui.theme.BlazeThemeColor
+import app.riynk.rymusix.ui.theme.RymusixGradientEnd
+import app.riynk.rymusix.ui.theme.RymusixThemeColor
 import com.materialkolor.PaletteStyle
 import com.materialkolor.rememberDynamicColorScheme
 import kotlinx.coroutines.launch
@@ -140,7 +140,7 @@ fun OnboardingScreen(onFinish: () -> Unit) {
                         .clip(CircleShape)
                         .background(
                             if (active) {
-                                Brush.horizontalGradient(listOf(BlazeThemeColor, BlazeGradientEnd))
+                                Brush.horizontalGradient(listOf(RymusixThemeColor, RymusixGradientEnd))
                             } else {
                                 Brush.horizontalGradient(
                                     listOf(Color.White.copy(alpha = 0.22f), Color.White.copy(alpha = 0.22f)),
@@ -162,7 +162,7 @@ fun OnboardingScreen(onFinish: () -> Unit) {
             },
             shape = CircleShape,
             colors = ButtonDefaults.buttonColors(
-                containerColor = BlazeThemeColor,
+                containerColor = RymusixThemeColor,
                 contentColor = Color.Black,
             ),
             modifier = modifier.height(54.dp),
@@ -183,7 +183,7 @@ fun OnboardingScreen(onFinish: () -> Unit) {
                 Brush.verticalGradient(
                     listOf(
                         Color.Black,
-                        lerp(Color.Black, BlazeThemeColor, 0.14f),
+                        lerp(Color.Black, RymusixThemeColor, 0.14f),
                         Color.Black,
                     ),
                 ),
@@ -372,7 +372,7 @@ private fun OnboardWords(page: OnboardPage) {
 private fun OnboardInterior(screen: OnboardScreen) {
     // A fresh install opens in rym-usix amber on pure black, so that's what the
     // phones show; a different tint per page made them look like another app.
-    val accent = BlazeThemeColor
+    val accent = RymusixThemeColor
     val pureBlack = true
     when (screen) {
         OnboardScreen.HOME ->
@@ -715,9 +715,9 @@ private fun LookAndFeelSampleInterior(accent: Color, pureBlack: Boolean) {
                             Icon(painterResource(R.drawable.palette), null, tint = cs.onSurfaceVariant, modifier = Modifier.size(10.dp))
                         }
                         listOf(
-                            BlazeThemeColor, Color(0xFFEC5464), Color(0xFFD81B60), Color(0xFF8E24AA), Color(0xFF5E35B1),
+                            RymusixThemeColor, Color(0xFFEC5464), Color(0xFFD81B60), Color(0xFF8E24AA), Color(0xFF5E35B1),
                         ).forEach { seed ->
-                            SamplePaletteSwatch(seed, selected = seed == BlazeThemeColor)
+                            SamplePaletteSwatch(seed, selected = seed == RymusixThemeColor)
                         }
                     }
                 }

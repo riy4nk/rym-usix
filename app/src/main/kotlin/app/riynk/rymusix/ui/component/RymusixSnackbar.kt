@@ -13,7 +13,7 @@ import androidx.compose.material3.SnackbarHostState
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import app.riynk.rymusix.ui.theme.BlazeThemeColor
+import app.riynk.rymusix.ui.theme.RymusixThemeColor
 
 /**
  * The app's snackbar.
@@ -23,7 +23,7 @@ import app.riynk.rymusix.ui.theme.BlazeThemeColor
  * themes and puts the action in rym-usix amber.
  */
 @Composable
-fun BlazeSnackbarHost(
+fun RymusixSnackbarHost(
     hostState: SnackbarHostState,
     modifier: Modifier = Modifier,
 ) {
@@ -36,7 +36,7 @@ fun BlazeSnackbarHost(
             shape = RoundedCornerShape(16.dp),
             containerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
             contentColor = MaterialTheme.colorScheme.onSurface,
-            actionContentColor = BlazeThemeColor,
+            actionContentColor = RymusixThemeColor,
             dismissActionContentColor = MaterialTheme.colorScheme.onSurfaceVariant,
         )
     }
