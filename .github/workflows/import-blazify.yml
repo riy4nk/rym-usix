@@ -265,6 +265,7 @@ jobs:
               updated = updated.replace("REPOS = ['rymusix', 'rymusix-desktop', 'rymusix-ios']", "REPOS = ['rym-usix', 'rym-usix-desktop', 'rym-usix-ios']")
               updated = updated.replace("rajendrapandey.info.np/projects/rymusix", "github.com/riy4nk/rym-usix/releases")
               updated = updated.replace("Rajendra Pandey", "Riyank Azis")
+              updated = updated.replace("rymusix is made by Riyank Azis in Kathmandu, Nepal", "rymusix is maintained independently by Riyank Azis")
               if docs in path.parents or "website-i18n" in path.parts:
                   updated = updated.replace("Rajendra Pandey", "Riyank Azis")
                   updated = updated.replace("https://www.rajendrapandey.info.np/", "https://riy4nk.github.io/rym-usix/")
@@ -313,6 +314,15 @@ jobs:
                       "hi": "      <p>दूसरा फ़र्क है पहुँच। <b>इनमें से लगभग सभी सिर्फ़ एक प्लेटफ़ॉर्म पर चलते हैं।</b> rymusix Android, Windows, Linux और iPhone को एक ही प्रोजेक्ट में जोड़ता है, जहाँ ऑफ़लाइन सुनना प्राथमिकता है।</p>",
                       "pt": "      <p>A outra diferença é o alcance. <b>Quase todos rodam em uma única plataforma.</b> O rymusix reúne Android, Windows, Linux e iPhone, com a reprodução offline como prioridade.</p>",
                       "tr": "      <p>Diğer fark erişim. <b>Neredeyse hepsi tek bir platformda çalışır.</b> rymusix, çevrimdışı dinlemeyi merkeze alan Android, Windows, Linux ve iPhone için tek bir projedir.</p>",
+
+                      "it": "      <p>L'altra differenza è la portata. <b>Quasi tutti funzionano su una sola piattaforma.</b> rymusix riunisce Android, Windows, Linux e iPhone, con l'ascolto offline al centro.</p>",
+                      "ja": "      <p>もうひとつの違いは対応範囲です。<b>ほとんどのプレーヤーはひとつのプラットフォームでしか動きません。</b>rymusixはAndroid、Windows、Linux、iPhoneをひとつのプロジェクトにまとめ、オフライン再生を重視しています。</p>",
+                      "ko": "      <p>또 다른 차이는 지원 범위입니다. <b>대부분은 하나의 플랫폼에서만 작동합니다.</b> rymusix는 오프라인 청취를 중심으로 Android, Windows, Linux, iPhone을 하나의 프로젝트로 제공합니다.</p>",
+                      "ru": "      <p>Ещё одно отличие — охват. <b>Большинство таких приложений работают только на одной платформе.</b> rymusix объединяет Android, Windows, Linux и iPhone в одном проекте, уделяя особое внимание прослушиванию офлайн.</p>",
+                      "vi": "      <p>Điểm khác biệt còn lại là phạm vi hỗ trợ. <b>Hầu hết chỉ chạy trên một nền tảng.</b> rymusix kết hợp Android, Windows, Linux và iPhone trong một dự án, với nghe nhạc ngoại tuyến là trọng tâm.</p>",
+                      "ar": "      <p>الفرق الآخر هو النطاق. <b>معظمها يعمل على منصة واحدة فقط.</b> يجمع rymusix بين Android وWindows وLinux وiPhone، مع التركيز على الاستماع دون اتصال.</p>",
+                      "zh-CN": "      <p>另一个区别在于覆盖范围。<b>几乎所有其他应用都只能运行在一个平台上。</b>rymusix 将 Android、Windows、Linux 和 iPhone 整合到一个项目中，并将离线聆听作为核心功能。</p>",
+                      "zh-TW": "      <p>另一個差異在於支援範圍。<b>幾乎所有其他應用程式都只能在單一平台上執行。</b>rymusix 將 Android、Windows、Linux 和 iPhone 整合為同一個專案，並以離線聆聽為核心。</p>",
                   }
                   place_pattern = re.compile(r"Kathmandu|Katmand[uú]|Katmandou|Katmandu|काठमांडू|काठमाण्डू|カトマンズ|ネパール|नेपाल|카트만두|네팔|Катманду|Непал|加德满都|尼泊尔|加德滿都|尼泊爾|كاتماندو|نيبال|Nepal([^A-Za-z]|$)", re.I)
                   cleaned_lines = []
@@ -362,6 +372,15 @@ jobs:
               "hi": "दूसरा फ़र्क है पहुँच। <b>इनमें से लगभग सभी सिर्फ़ एक प्लेटफ़ॉर्म पर चलते हैं।</b> rymusix Android, Windows, Linux और iPhone को एक ही प्रोजेक्ट में जोड़ता है, जहाँ ऑफ़लाइन सुनना प्राथमिकता है।",
               "pt": "A outra diferença é o alcance. <b>Quase todos rodam em uma única plataforma.</b> O rymusix reúne Android, Windows, Linux e iPhone, com a reprodução offline como prioridade.",
               "tr": "Diğer fark erişim. <b>Neredeyse hepsi tek bir platformda çalışır.</b> rymusix, çevrimdışı dinlemeyi merkeze alan Android, Windows, Linux ve iPhone için tek bir projedir.",
+
+              "it": "L'altra differenza è la portata. <b>Quasi tutti funzionano su una sola piattaforma.</b> rymusix riunisce Android, Windows, Linux e iPhone, con l'ascolto offline al centro.",
+              "ja": "もうひとつの違いは対応範囲です。<b>ほとんどのプレーヤーはひとつのプラットフォームでしか動きません。</b>rymusixはAndroid、Windows、Linux、iPhoneをひとつのプロジェクトにまとめ、オフライン再生を重視しています。",
+              "ko": "또 다른 차이는 지원 범위입니다. <b>대부분은 하나의 플랫폼에서만 작동합니다.</b> rymusix는 오프라인 청취를 중심으로 Android, Windows, Linux, iPhone을 하나의 프로젝트로 제공합니다.",
+              "ru": "Ещё одно отличие — охват. <b>Большинство таких приложений работают только на одной платформе.</b> rymusix объединяет Android, Windows, Linux и iPhone в одном проекте, уделяя особое внимание прослушиванию офлайн.",
+              "vi": "Điểm khác biệt còn lại là phạm vi hỗ trợ. <b>Hầu hết chỉ chạy trên một nền tảng.</b> rymusix kết hợp Android, Windows, Linux và iPhone trong một dự án, với nghe nhạc ngoại tuyến là trọng tâm.",
+              "ar": "الفرق الآخر هو النطاق. <b>معظمها يعمل على منصة واحدة فقط.</b> يجمع rymusix بين Android وWindows وLinux وiPhone، مع التركيز على الاستماع دون اتصال.",
+              "zh-CN": "另一个区别在于覆盖范围。<b>几乎所有其他应用都只能运行在一个平台上。</b>rymusix 将 Android、Windows、Linux 和 iPhone 整合到一个项目中，并将离线聆听作为核心功能。",
+              "zh-TW": "另一個差異在於支援範圍。<b>幾乎所有其他應用程式都只能在單一平台上執行。</b>rymusix 將 Android、Windows、Linux 和 iPhone 整合為同一個專案，並以離線聆聽為核心。",
           }
           locale_faqs = {
               "en": "Yes. There are no paid plans, trials or ads. rymusix is an open-source project maintained independently.",
