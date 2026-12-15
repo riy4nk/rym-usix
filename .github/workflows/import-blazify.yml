@@ -195,6 +195,10 @@ jobs:
 
           Rebranding otomatis menerapkan nama proyek, nama aplikasi, package path, namespace, application ID, serta identifier tekstual yang dapat dimigrasikan secara aman. Integrasi eksternal, signing, layanan updater, domain, dan distribusi masih harus diverifikasi sebelum rilis.
 
+          ## Website
+
+          Website proyek: https://riy4nk.github.io/rym-usix/. Folder `docs/` diterbitkan melalui GitHub Pages. Deep link aplikasi memakai host `riy4nk.github.io` dengan path `/rym-usix/`.
+
           ## Lisensi
 
           GNU GPL-3.0. Lihat [LICENSE](LICENSE) dan [NOTICE](NOTICE). Atribusi upstream wajib tetap disertakan.
@@ -234,4 +238,4 @@ jobs:
             exit 0
           fi
           git commit -m "feat: rebrand source as rymusix"
-          git push origin HEAD:refs/heads/rymusix-v3
+          git push --force origin HEAD:refs/heads/rymusix-v3
