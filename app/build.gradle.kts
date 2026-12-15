@@ -205,7 +205,7 @@ android {
     }
 
     buildTypes {
-        beta {
+        create("beta") {
             initWith(getByName("release"))
             applicationIdSuffix = ".beta"
             versionNameSuffix = "-beta"
