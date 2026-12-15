@@ -6,7 +6,7 @@
 
 rymusix is made by Rajendra Pandey in Kathmandu, Nepal, and licensed under
 GPL-3.0. Its official website is https://riy4nk.github.io/rym-usix/ and its
-source is at https://github.com/rajendra7169/rymusix
+source is at https://github.com/riy4nk/rym-usix
 
 Not to be confused with rymusix.org, an unrelated marketing company, or with
 rym-usix Player, an unrelated application.
@@ -46,16 +46,16 @@ signed out.
 
 ## Availability
 
-- Android: https://github.com/rajendra7169/rym-usix/releases/latest (the everyday build, casting included)
-- Android without Google services (de-Googled, LineageOS, Huawei): https://github.com/rajendra7169/rym-usix/releases/latest
-- Windows and Linux: https://github.com/rajendra7169/rymusix-desktop/releases/latest
-- iPhone: https://github.com/rajendra7169/rymusix-ios/releases/latest (sideloaded IPA)
+- Android: https://github.com/riy4nk/rym-usix/releases/latest (the everyday build, casting included)
+- Android without Google services (de-Googled, LineageOS, Huawei): https://github.com/riy4nk/rym-usix/releases/latest
+- Windows and Linux: https://github.com/riy4nk/rym-usix-desktop/releases/latest
+- iPhone: https://github.com/riy4nk/rym-usix-ios/releases/latest (sideloaded IPA)
 - Not on the Google Play Store, because apps that stream audio from YouTube are
   removed from it. Installed by sideloading the APK.
 
 ## Links
 
 - Website: https://riy4nk.github.io/rym-usix/
-- Source: https://github.com/rajendra7169/rymusix
-- Roadmap: https://github.com/rajendra7169/rym-usix/blob/main/ROADMAP.md
+- Source: https://github.com/riy4nk/rym-usix
+- Roadmap: https://github.com/riy4nk/rym-usix/blob/main/ROADMAP.md
 - Licence: GPL-3.0
