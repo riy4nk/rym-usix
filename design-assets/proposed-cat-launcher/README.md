@@ -1,32 +1,37 @@
-# RYMUSIX — Cat launcher redesign comparison
+# RYMUSIX — Perbandingan Visual Sebelum / Sesudah
 
-This branch stages the proposed cat-sketch launcher redesign for review. It does **not** replace runtime resources yet.
+Setiap baris memperlihatkan **aset asli di kiri** dan **konsep penggantinya di kanan**. Gambar dapat dilihat langsung di README ini.
 
-## Before / after
+> Catatan: gambar kanan saat ini adalah mockup arah visual dari sketsa kucing yang diberikan. Untuk logo horizontal, ilustrasi lebar, dan ikon monokrom, desain final perlu disesuaikan lagi dengan fungsi dan rasio masing-masing. Belum ada resource runtime yang diganti.
 
-| Area | Current `main` | Proposed direction |
-|---|---|---|
-| Launcher artwork | RYMUSIX play/flame/headphone glyph | User-provided graphite cat mascot |
-| Adaptive icon | Existing vector foreground/inset | Transparent cat artwork centered inside Android safe zone |
-| Legacy launcher | Existing density-specific WebP/PNG artwork | Density-specific PNG/WebP generated from the same master |
-| Monochrome icon | Existing monochrome vector | Monochrome cat silhouette (requires a separately prepared mask) |
-| Splash animation | Existing animated-vector sequence | Keep current animation until a cat-specific animation is designed |
+<table>
+<thead><tr><th>SEBELUM — RYMUSIX saat ini</th><th>SESUDAH — konsep kucing</th></tr></thead>
+<tbody>
+<tr><td><b>1. Launcher icon</b><br><img src="https://raw.githubusercontent.com/riy4nk/rym-usix/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" width="180"></td><td><b>Pengganti launcher</b><br><img src="./preview/ic_launcher.webp" width="180"></td></tr>
+<tr><td><b>2. Logo utama</b><br><img src="https://raw.githubusercontent.com/riy4nk/rym-usix/main/app/src/main/res/drawable-nodpi/rymusix_logo.png" width="180"></td><td><b>Konsep logo maskot</b><br><img src="./preview/ic_launcher.webp" width="180"></td></tr>
+<tr><td><b>3. Logo headphone</b><br><img src="https://raw.githubusercontent.com/riy4nk/rym-usix/main/app/src/main/res/drawable-nodpi/rymusix_logo_headphones.png" width="180"></td><td><b>Konsep maskot</b><br><img src="./preview/ic_launcher.webp" width="180"></td></tr>
+<tr><td><b>4. Logo putih</b><br><img src="https://raw.githubusercontent.com/riy4nk/rym-usix/main/app/src/main/res/drawable-nodpi/rymusix_logo_white.png" width="180"></td><td><b>Konsep logo maskot</b><br><img src="./preview/ic_launcher.webp" width="180"></td></tr>
+<tr><td><b>5. Logo headphone putih</b><br><img src="https://raw.githubusercontent.com/riy4nk/rym-usix/main/app/src/main/res/drawable-nodpi/rymusix_logo_headphones_white.png" width="180"></td><td><b>Konsep maskot</b><br><img src="./preview/ic_launcher.webp" width="180"></td></tr>
+<tr><td><b>6. Small icon</b><br><img src="https://raw.githubusercontent.com/riy4nk/rym-usix/main/app/src/main/res/drawable/small_icon.png" width="180"></td><td><b>Konsep ikon maskot</b><br><img src="./preview/ic_launcher.webp" width="180"></td></tr>
+<tr><td><b>7. Home artwork dark</b><br><img src="https://raw.githubusercontent.com/riy4nk/rym-usix/main/app/src/main/res/drawable-nodpi/rymusix_home_dark.webp" width="220"></td><td><b>Konsep ilustrasi maskot</b><br><img src="./preview/ic_launcher.webp" width="180"></td></tr>
+<tr><td><b>8. Home artwork light</b><br><img src="https://raw.githubusercontent.com/riy4nk/rym-usix/main/app/src/main/res/drawable-nodpi/rymusix_home_light.webp" width="220"></td><td><b>Konsep ilustrasi maskot</b><br><img src="./preview/ic_launcher.webp" width="180"></td></tr>
+</tbody></table>
 
-## Proposed asset layout
+## Aset lain yang juga masuk daftar review
 
-The prepared asset pack contains:
-- `rymusix_cat_master_1024.png`
-- `mipmap-mdpi/ic_launcher_fg_rymusix.png`, `ic_launcher.webp`, `ic_launcher_round.webp`, `ic_launcher_static.png`
-- Equivalent files for `hdpi`, `xhdpi`, `xxhdpi`, and `xxxhdpi`
+| Aset | Penanganan |
+|---|---|
+| Tile downloaded / liked | Buat pasangan desain khusus tile |
+| What's New — home / playlists | Buat ilustrasi baru dengan ukuran dan komposisi sepadan |
+| Apple Music, Deezer, Gaana, JioSaavn, Spotify, YouTube Music | Logo layanan pihak ketiga dipertahankan |
+| Coffee QR | QR dipertahankan agar tetap berfungsi |
+| Adaptive monochrome icon | Buat siluet maskot monokrom |
+| Splash animated vector | Rancang animasi maskot tersendiri; jangan diganti gambar statis |
 
-## Review notes
+## Status
 
-- The sketch's pencil texture and transparent background are preserved.
-- The image is scaled to fit the launcher safe area; no crop should cut off the ears or shoulders.
-- Existing background color and adaptive-icon XML are retained for the first comparison pass.
-- The original artwork remains available in `design-assets/original/`.
-- The animated splash resource is intentionally unchanged in this pass.
-
-## Integration status
-
-**Review staging only.** Runtime launcher resources have not been replaced on this branch yet. The generated binary package is available in the ChatGPT conversation as `rymusix_cat_launcher_assets.zip`; attach/copy its contents into this branch for a complete visual PR before merging.
+- [x] Menampilkan pasangan gambar lama dan konsep pengganti langsung di README.
+- [x] Menggunakan aset asli dari branch `main` sebagai sisi sebelum.
+- [x] Menggunakan preview sketsa kucing sebagai arah desain baru.
+- [ ] Finalisasi setiap pengganti sesuai rasio dan fungsi aset.
+- [ ] Terapkan resource terpilih ke aplikasi setelah review.
