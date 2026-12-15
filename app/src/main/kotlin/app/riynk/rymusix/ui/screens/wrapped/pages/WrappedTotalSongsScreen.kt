@@ -1,0 +1,24 @@
+/**
+ * rymusix Project (C) 2026
+ * Metrolist Project (C) 2026
+ * Licensed under GPL-3.0 | See NOTICE for contributors
+ */
+
+package app.riynk.rymusix.ui.screens.wrapped.pages
+
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.res.stringResource
+import app.riynk.rymusix.R
+
+@Composable
+fun WrappedTotalSongsScreen(
+    uniqueSongCount: Int,
+    isVisible: Boolean,
+) {
+    CountPage(
+        title = stringResource(R.string.wrapped_total_songs_title),
+        count = uniqueSongCount.toLong(),
+        subtitle = stringResource(R.string.wrapped_total_songs_subtitle),
+        isVisible = isVisible,
+    )
+}
