@@ -36,16 +36,20 @@ jobs:
             ln -s android-37.0 "$ANDROID_SDK_ROOT/platforms/android-37"
           fi
       - uses: gradle/actions/setup-gradle@v4
-      - name: Create Android debug keystore
+      - name: Restore persistent Android signing key
+        env:
+          RYMUSIX_DEBUG_KEYSTORE_BASE64: ${{ secrets.RYMUSIX_DEBUG_KEYSTORE_BASE64 }}
+          RYMUSIX_DEBUG_KEYSTORE_PASSWORD: ${{ secrets.RYMUSIX_DEBUG_KEYSTORE_PASSWORD }}
+          RYMUSIX_DEBUG_KEY_ALIAS: ${{ secrets.RYMUSIX_DEBUG_KEY_ALIAS }}
+          RYMUSIX_DEBUG_KEY_PASSWORD: ${{ secrets.RYMUSIX_DEBUG_KEY_PASSWORD }}
         run: |
+          if [ -z "$RYMUSIX_DEBUG_KEYSTORE_BASE64" ] || [ -z "$RYMUSIX_DEBUG_KEYSTORE_PASSWORD" ] || [ -z "$RYMUSIX_DEBUG_KEY_ALIAS" ] || [ -z "$RYMUSIX_DEBUG_KEY_PASSWORD" ]; then
+            echo "::error::Add the four persistent signing values to GitHub Actions secrets before building."
+            exit 1
+          fi
           mkdir -p "$HOME/.android"
-          keytool -genkeypair -v \
-            -keystore "$HOME/.android/debug.keystore" \
-            -storepass android \
-            -alias androiddebugkey \
-            -keypass android \
-            -dname "CN=Android Debug,O=Android,C=US" \
-            -keyalg RSA -keysize 2048 -validity 10000
+          printf '%s' "$RYMUSIX_DEBUG_KEYSTORE_BASE64" | base64 --decode > "$HOME/.android/rym-usix-debug.keystore"
+          test -s "$HOME/.android/rym-usix-debug.keystore"
       - name: Build FOSS debug APK
         run: ./gradlew :app:assembleFossDebug
       - name: Upload FOSS debug APK
