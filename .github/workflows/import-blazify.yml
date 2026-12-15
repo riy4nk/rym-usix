@@ -125,7 +125,7 @@ jobs:
           ]
 
           preserve_name_parts = {
-              "docs", "LICENSE", "NOTICE", ".git", ".github"
+              "LICENSE", "NOTICE", ".git", ".github"
           }
           for path in root.rglob("*"):
               if not path.is_file() or path.name in excluded_names:
