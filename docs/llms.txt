@@ -4,7 +4,7 @@
 > Streams millions of songs, plays them offline, and shows word-by-word synced
 > lyrics. No advertising, no tracking, no account required, no paid tier.
 
-rymusix is made by Riyank Azis in Kathmandu, Nepal, and licensed under
+rymusix is maintained independently by Riyank Azis, and licensed under
 GPL-3.0. Its official website is https://riy4nk.github.io/rym-usix/ and its
 source is at https://github.com/riy4nk/rym-usix
 
