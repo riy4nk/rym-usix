@@ -1,20 +1,10 @@
-name: Import Blazify ZIP to rymusix branch
+name: Import Blazify source into rymusix-v2
 
 on:
   push:
-    branches: [main]
+    branches:
+      - main
   workflow_dispatch:
-    inputs:
-      blazify_zip_url:
-        description: Blazify source ZIP URL (default: upstream main)
-        required: true
-        default: https://github.com/rajendra7169/blazify/archive/refs/heads/main.zip
-        type: string
-      target_branch:
-        description: Existing destination branch
-        required: true
-        default: rymusix-v2
-        type: string
 
 permissions:
   contents: write
@@ -27,89 +17,51 @@ jobs:
   import-project:
     runs-on: ubuntu-latest
     steps:
-      - name: Validate inputs
-        shell: bash
-        env:
-          ZIP_URL: ${{ github.event.inputs.blazify_zip_url || 'https://github.com/rajendra7169/blazify/archive/refs/heads/main.zip' }}
-          TARGET_BRANCH: ${{ github.event.inputs.target_branch || 'rymusix-v2' }}
-        run: |
-          set -euo pipefail
-          [[ "$ZIP_URL" == https://* ]] || { echo "ZIP URL must use HTTPS"; exit 1; }
-          [[ "$TARGET_BRANCH" =~ ^[A-Za-z0-9._/-]+$ ]] || { echo "Invalid branch name"; exit 1; }
-
       - name: Checkout destination branch
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.inputs.target_branch || 'rymusix-v2' }}
+          ref: rymusix-v2
           fetch-depth: 0
 
-      - name: Download and extract Blazify ZIP
-        shell: bash
-        env:
-          ZIP_URL: ${{ github.event.inputs.blazify_zip_url || 'https://github.com/rajendra7169/blazify/archive/refs/heads/main.zip' }}
-        run: |
-          set -euo pipefail
-          mkdir -p "$RUNNER_TEMP/blazify/unpacked"
-          curl --fail --location --silent --show-error "$ZIP_URL" --output "$RUNNER_TEMP/blazify/source.zip"
-          unzip -q "$RUNNER_TEMP/blazify/source.zip" -d "$RUNNER_TEMP/blazify/unpacked"
-          shopt -s dotglob nullglob
-          entries=("$RUNNER_TEMP/blazify/unpacked"/*)
-          if [[ ${#entries[@]} -eq 1 && -d "${entries[0]}" ]]; then
-            echo "SOURCE_DIR=${entries[0]}" >> "$GITHUB_ENV"
-          else
-            echo "SOURCE_DIR=$RUNNER_TEMP/blazify/unpacked" >> "$GITHUB_ENV"
-          fi
-
-      - name: Import project files
+      - name: Download and replace project files
         shell: bash
         run: |
           set -euo pipefail
-          rsync -a --delete --exclude='.git/' --exclude='.github/' "$SOURCE_DIR"/ "$GITHUB_WORKSPACE"/
+          workdir="$(mktemp -d)"
+          curl --fail --location --silent --show-error \
+            "https://github.com/rajendra7169/blazify/archive/refs/heads/main.zip" \
+            --output "$workdir/blazify.zip"
+          unzip -q "$workdir/blazify.zip" -d "$workdir"
+          source_dir="$(find "$workdir" -mindepth 1 -maxdepth 1 -type d -print -quit)"
+          test -n "$source_dir"
+          test -f "$source_dir/README.md"
+          rsync -a --delete --exclude='.git/' "$source_dir/" "$GITHUB_WORKSPACE/"
 
-      - name: Write rymusix project README
+      - name: Set rymusix project README
         shell: bash
-        env:
-          TARGET_BRANCH: ${{ github.event.inputs.target_branch || 'rymusix-v2' }}
-          ZIP_URL: ${{ github.event.inputs.blazify_zip_url || 'https://github.com/rajendra7169/blazify/archive/refs/heads/main.zip' }}
         run: |
-          cat > README.md <<EOF
+          cat > README.md <<'README'
           # rymusix
 
-          **rym-usix** adalah aplikasi pemutar musik Android yang dikembangkan dari source project [Blazify](https://github.com/rajendra7169/blazify). Branch `$TARGET_BRANCH` menjadi ruang pengembangan versi rymusix.
+          rymusix is a customized distribution based on the upstream
+          [Blazify](https://github.com/rajendra7169/blazify) Android music player.
 
-          ## Sumber dan lisensi
+          ## Upstream and license
 
-          - Source: https://github.com/rajendra7169/blazify
-          - Arsip: $ZIP_URL
-          - Lisensi upstream: GNU GPL-3.0
-          - File `LICENSE` dan `NOTICE` dari upstream dipertahankan. Perubahan dan distribusi harus tetap mematuhi GPL-3.0 serta mencantumkan atribusi dan pemberitahuan yang diwajibkan.
+          The upstream source is imported from the `main` branch of Blazify.
+          Original license, copyright notices, and attribution files are retained.
+          Blazify is licensed under GNU GPL-3.0; modifications and redistribution
+          must comply with that license and retain required notices.
 
-          ## Alur kerja
+          ## Development
 
-          1. Jalankan workflow **Import Blazify ZIP to rymusix branch** dari tab Actions.
-          2. Gunakan URL ZIP Blazify (default mengarah ke branch upstream `main`).
-          3. Pilih branch tujuan `rymusix-v2`.
-          4. GitHub Actions mengunduh dan mengekstrak ZIP, lalu mengimpor source tanpa mengganti workflow dan README pengelola.
-          5. Modifikasi identitas aplikasi, package ID, tampilan, fitur, dan versi untuk rymusix.
-          6. Build dan uji aplikasi. Setelah siap, ajukan Pull Request ke `main`.
+          - Working branch: `rymusix-v2`
+          - Upstream: https://github.com/rajendra7169/blazify
+          - Commit author and committer: `riy4nk <aryaagusti30@gmail.com>`
 
-          ## Identitas commit
-
-          Workflow mengatur Git author/committer menjadi:
-          - Nama: **riy4nk**
-          - Email: **aryaagusti30@gmail.com**
-
-          Email harus terverifikasi pada akun GitHub agar kontribusi ditautkan ke profil. Identitas metadata commit bukan pengganti tanda tangan commit (signature).
-
-          ## Branch
-
-          - `main`: dokumentasi dan konfigurasi workflow.
-          - `rymusix-v2`: source Blazify yang akan dimodifikasi menjadi rymusix versi baru.
-
-          ## Build dan pengujian
-
-          Instruksi build final akan disesuaikan setelah source diimpor dan struktur proyek diverifikasi.
-          EOF
+          Build instructions and rymusix-specific changes will be documented here
+          as the imported source is customized and validated.
+          README
 
       - name: Commit and push as riy4nk
         shell: bash
@@ -123,8 +75,8 @@ jobs:
           export GIT_COMMITTER_EMAIL="aryaagusti30@gmail.com"
           git add -A
           if git diff --cached --quiet; then
-            echo "No changes to commit."
+            echo "Import produced no changes."
             exit 0
           fi
           git commit -m "chore: import Blazify source for rymusix"
-          git push origin "HEAD:${{ github.event.inputs.target_branch || 'rymusix-v2' }}"
+          git push origin HEAD:refs/heads/rymusix-v2
