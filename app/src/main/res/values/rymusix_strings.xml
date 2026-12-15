@@ -353,8 +353,8 @@
     <string name="developer_bio">Rymusix is maintained independently as an open-source music player, with a focus on simple, personal and reliable everyday listening.</string>
     <string name="developer_website">Website</string>
     <string name="developer_github">GitHub</string>
-<string name="developer_website_url" translatable="false">https://rajendrapandey.info.np</string>
-    <string name="developer_github_url" translatable="false">https://github.com/rajendra7169</string>
+<string name="developer_website_url" translatable="false">https://riy4nk.github.io/rym-usix/</string>
+    <string name="developer_github_url" translatable="false">https://github.com/riy4nk</string>
     <string name="rymusix_repo_url" translatable="false">https://github.com/riy4nk/rym-usix</string>
     <string name="current_version">Current version</string>
     <string name="version_format">Version: %s</string>
