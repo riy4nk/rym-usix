@@ -1,40 +1,26 @@
-# RYMUSIX — Review Aset Launcher Kucing
+# RYMUSIX — Perbandingan Gambar Lama dan Pengganti
 
-Dokumen ini hanya menampilkan perbandingan yang valid. Satu desain pengganti tidak boleh dipakai berulang untuk logo, ikon, ilustrasi, dan animasi yang memiliki fungsi berbeda.
+Gambar sumber dan gambar pengganti ditampilkan langsung berdampingan di halaman ini. **Kiri = gambar lama dari aplikasi. Kanan = gambar pengganti.**
 
-## Launcher icon
+## 1. Launcher icon
 
-| SEBELUM — launcher RYMUSIX | SESUDAH — sketsa kucing, master resolusi tinggi |
+| SUMBER — gambar lama | PENGGANTI — gambar baru |
 |---|---|
-| <img src="https://raw.githubusercontent.com/riy4nk/rym-usix/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" width="220" alt="Launcher lama"> | **Paket master baru sedang disiapkan untuk ditinjau.** Preview thumbnail lama dicabut karena hasil crop dan ketajamannya tidak memenuhi standar. |
+| <img src="https://raw.githubusercontent.com/riy4nk/rym-usix/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" width="240" alt="Launcher icon lama RYMUSIX"> | <img src="./preview/ic_launcher.webp" width="240" alt="Launcher icon pengganti sketsa kucing"> |
 
-## Hasil pemeriksaan sumber dan koreksi
+**Nama resource saat diterapkan:** `ic_launcher.webp`  
+**Lokasi resource:** `app/src/main/res/mipmap-xxxhdpi/` (dan folder density launcher lainnya).  
+**Catatan:** file preview kanan adalah gambar pengganti yang sama-sama dapat dilihat langsung di README. Saat integrasi, nama file dan lokasi resource akan mengikuti nama lama agar referensi aplikasi tetap cocok.
 
-- File sketsa sumber: 1619 × 971 px, RGBA.
-- Area objek yang terlihat (alpha > 20) dipotong dari koordinat sumber agar ruang transparan kosong di kiri tidak mengecilkan karakter.
-- Master launcher baru: PNG transparan 1024 × 1024 px.
-- Adaptive foreground: PNG transparan 432 × 432 px, dengan margin aman.
-- Density PNG dan WebP dibuat pada ukuran Android mdpi 48 px, hdpi 72 px, xhdpi 96 px, xxhdpi 144 px, dan xxxhdpi 192 px.
-- PNG master dipertahankan sebagai sumber utama; file density adalah turunan ekspor, bukan master untuk diedit ulang.
+## 2. Aset lain
 
-## Status aset lainnya
+Pasangan gambar untuk logo utama, logo headphone, logo putih, small icon, dan home artwork akan ditambahkan di bawah dengan pola yang sama setelah gambar pengganti khusus untuk masing-masing aset tersedia. Tidak ada gambar launcher yang diduplikasi untuk menyamar sebagai pengganti aset lain.
 
-| Aset | Status |
-|---|---|
-| Logo utama | Belum didesain ulang sebagai lockup/logo tersendiri |
-| Logo headphone | Belum didesain ulang |
-| Logo putih | Belum didesain ulang |
-| Small icon | Belum didesain ulang untuk keterbacaan ukuran kecil |
-| Home artwork dark/light | Perlu komposisi terpisah; jangan memakai ikon launcher yang diperbesar |
-| Provider logos dan QR | Pertahankan identitas/fungsi aslinya |
-| Monochrome icon | Mask alpha tersedia sebagai bahan awal; perlu pemeriksaan Android launcher |
-| Splash animation | Belum dibuat; perlu animasi khusus |
+## Status
 
-## Aturan sebelum integrasi
+- [x] Gambar lama launcher ditampilkan langsung dari branch `main`.
+- [x] Gambar pengganti launcher disimpan di repository dan ditampilkan langsung di README.
+- [ ] Siapkan pasangan pengganti untuk aset visual berikutnya.
+- [ ] Setelah disetujui, salin pengganti ke path resource asli dengan nama file yang sama.
 
-1. Review master 1024 px terlebih dahulu.
-2. Setujui crop, margin, dan komposisi.
-3. Setelah disetujui, gunakan master itu untuk semua ekspor density; jangan edit tiap ukuran secara terpisah.
-4. Jangan ganti runtime resources atau merge PR sebelum semua pasangan before/after disetujui.
-
-**Status:** paket launcher hasil koreksi dibuat secara lokal, tetapi belum diterapkan ke resource runtime. Aset non-launcher belum dinyatakan selesai.
+**Belum ada perubahan pada resource runtime aplikasi.**
