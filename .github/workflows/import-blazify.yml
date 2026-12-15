@@ -43,6 +43,7 @@ jobs:
           python3 <<'PY'
           from pathlib import Path
           import re
+          import json
           import shutil
 
           root = Path.cwd()
@@ -283,25 +284,175 @@ jobs:
                   updated = updated.replace("One developer, Riyank Azis, in Kathmandu, Nepal.", "Maintained by Riyank Azis.")
                   updated = updated.replace("It is made by one developer, Riyank Azis, in Kathmandu, Nepal.", "It is maintained by Riyank Azis.")
               if docs in path.parents and path.suffix.lower() == ".html":
+                  relative_parts = path.relative_to(docs).parts
+                  supported_locales = {"ar", "de", "es", "fr", "hi", "id", "it", "ja", "ko", "pt", "ru", "tr", "vi", "zh-CN", "zh-TW"}
+                  locale = relative_parts[0] if relative_parts and relative_parts[0] in supported_locales else "en"
+                  role_labels = {
+                      "en": "Maintainer", "id": "Pemelihara", "es": "Responsable",
+                      "fr": "Responsable", "de": "Betreuer", "hi": "संरक्षक",
+                      "it": "Responsabile", "ja": "メンテナー", "ko": "관리자",
+                      "pt": "Responsável", "ru": "Сопровождающий", "tr": "Bakımcı",
+                      "vi": "Người duy trì", "ar": "المشرف", "zh-CN": "维护者", "zh-TW": "維護者",
+                  }
+                  footer_texts = {
+                      "en": "Maintained independently.", "id": "Dikelola secara independen.",
+                      "es": "Mantenido de forma independiente.", "fr": "Maintenu de manière indépendante.",
+                      "de": "Unabhängig gepflegt.", "hi": "स्वतंत्र रूप से बनाए रखा जाता है।",
+                      "it": "Mantenuto in modo indipendente.", "ja": "独立してメンテナンスされています。",
+                      "ko": "독립적으로 유지 관리됩니다.", "pt": "Mantido de forma independente.",
+                      "ru": "Поддерживается независимо.", "tr": "Bağımsız olarak sürdürülür.",
+                      "vi": "Được duy trì độc lập.", "ar": "تتم صيانته بشكل مستقل.",
+                      "zh-CN": "独立维护。", "zh-TW": "獨立維護。",
+                  }
+                  intro_paragraphs = {
+                      "en": "      <p>The other difference is reach. <b>Nearly all of them run on one platform.</b> rymusix brings Android, Windows, Linux and iPhone together, with offline listening at its core.</p>",
+                      "id": "      <p>Perbedaan lainnya adalah jangkauan. <b>Hampir semuanya hanya berjalan di satu platform.</b> rymusix menggabungkan Android, Windows, Linux, dan iPhone, dengan pemutaran offline sebagai bagian utama.</p>",
+                      "es": "      <p>La otra diferencia es el alcance. <b>Casi todos funcionan en una sola plataforma.</b> rymusix reúne Android, Windows, Linux e iPhone, con la escucha sin conexión como prioridad.</p>",
+                      "fr": "      <p>L’autre différence, c’est la portée. <b>Presque tous ne tournent que sur une seule plateforme.</b> rymusix réunit Android, Windows, Linux et iPhone, avec l’écoute hors ligne au cœur du projet.</p>",
+                      "de": "      <p>Der andere Unterschied ist die Reichweite. <b>Fast alle laufen nur auf einer Plattform.</b> rymusix vereint Android, Windows, Linux und iPhone; Offline-Wiedergabe steht dabei im Mittelpunkt.</p>",
+                      "hi": "      <p>दूसरा फ़र्क है पहुँच। <b>इनमें से लगभग सभी सिर्फ़ एक प्लेटफ़ॉर्म पर चलते हैं।</b> rymusix Android, Windows, Linux और iPhone को एक ही प्रोजेक्ट में जोड़ता है, जहाँ ऑफ़लाइन सुनना प्राथमिकता है।</p>",
+                      "pt": "      <p>A outra diferença é o alcance. <b>Quase todos rodam em uma única plataforma.</b> O rymusix reúne Android, Windows, Linux e iPhone, com a reprodução offline como prioridade.</p>",
+                      "tr": "      <p>Diğer fark erişim. <b>Neredeyse hepsi tek bir platformda çalışır.</b> rymusix, çevrimdışı dinlemeyi merkeze alan Android, Windows, Linux ve iPhone için tek bir projedir.</p>",
+                  }
+                  place_pattern = re.compile(r"Kathmandu|Katmand[uú]|Katmandou|Katmandu|काठमांडू|काठमाण्डू|カトマンズ|ネパール|नेपाल|카트만두|네팔|Катманду|Непал|加德满都|尼泊尔|加德滿都|尼泊爾|كاتماندو|نيبال|Nepal([^A-Za-z]|$)", re.I)
                   cleaned_lines = []
                   for line in updated.splitlines():
-                      if "Kathmandu" in line and "Kathmandu Blue" not in line:
+                      has_place = place_pattern.search(line) is not None
+                      if has_place and "Kathmandu Blue" not in line:
                           if 'class="role"' in line:
-                              label = "Pemelihara" if path.parent.name == "id" else "Maintainer"
+                              label = role_labels.get(locale, "Maintainer")
                               line = re.sub(r'(<div class="role">).*?(</div>)', lambda m: m.group(1) + label + m.group(2), line)
+                          elif "<br>" in line and "</p>" in line:
+                              prefix = line.split("<br>", 1)[0]
+                              line = prefix + "<br>" + footer_texts.get(locale, footer_texts["en"]) + "</p>"
                           elif "<p>" in line and "</p>" in line:
-                              if path.parent.name == "id":
-                                  line = "      <p>Perbedaan lainnya adalah jangkauan. <b>Hampir semuanya hanya berjalan di satu platform.</b> rymusix menggabungkan Android, Windows, Linux, dan iPhone, dengan pemutaran offline sebagai bagian utama.</p>"
-                              else:
-                                  line = "      <p>The other difference is reach. <b>Nearly all of them run on one platform.</b> rymusix brings Android, Windows, Linux and iPhone together, with offline listening at its core.</p>"
-                      line = line.replace("Made in Nepal.", "Made for everyday listening.")
-                      line = line.replace("Dibuat di Nepal.", "Dibuat untuk pengalaman mendengarkan musik sehari-hari.")
+                              line = intro_paragraphs.get(locale, intro_paragraphs["en"])
+                      if "maintainer.svg" in line:
+                          line = line.replace('type="image/webp"', 'type="image/svg+xml"')
                       cleaned_lines.append(line)
                   updated = "\n".join(cleaned_lines)
               updated = updated.replace(upstream_token, "https://github.com/rajendra7169/blazify")
               if updated != original:
                   path.write_text(updated, encoding="utf-8")
 
+          # Update the canonical website translation data as well as rendered HTML.
+          locale_roles = {
+              "en": "Maintainer", "id": "Pemelihara", "es": "Responsable",
+              "fr": "Responsable", "de": "Betreuer", "hi": "संरक्षक",
+              "it": "Responsabile", "ja": "メンテナー", "ko": "관리자",
+              "pt": "Responsável", "ru": "Сопровazдющий", "tr": "Bakımcı",
+              "vi": "Người duy trì", "ar": "المشرف", "zh-CN": "维护者", "zh-TW": "維護者",
+          }
+          locale_footers = {
+              "en": "Maintained independently.", "id": "Dikelola secara independen.",
+              "es": "Mantenido de forma independiente.", "fr": "Maintenu de manière indépendante.",
+              "de": "Unabhängig gepflegt.", "hi": "स्वतंत्र रूप से बनाए रखा जाता है।",
+              "it": "Mantenuto in modo indipendente.", "ja": "独立してメンテナンスされています。",
+              "ko": "독립적으로 유지 관리됩니다.", "pt": "Mantido de forma independente.",
+              "ru": "Поддерживается независимо.", "tr": "Bağımsız olarak sürdürülür.",
+              "vi": "Được duy trì độc lập.", "ar": "تتم صيانته بشكل مستقل.",
+              "zh-CN": "独立维护。", "zh-TW": "獨立維護。",
+          }
+          locale_paragraphs = {
+              "en": "The other difference is reach. <b>Nearly all of them run on one platform.</b> rymusix brings Android, Windows, Linux and iPhone together, with offline listening at its core.",
+              "id": "Perbedaan lainnya adalah jangkauan. <b>Hampir semuanya hanya berjalan di satu platform.</b> rymusix menggabungkan Android, Windows, Linux, dan iPhone, dengan pemutaran offline sebagai bagian utama.",
+              "es": "La otra diferencia es el alcance. <b>Casi todos funcionan en una sola plataforma.</b> rymusix reúne Android, Windows, Linux e iPhone, con la escucha sin conexión como prioridad.",
+              "fr": "L’autre différence, c’est la portée. <b>Presque tous ne tournent que sur une seule plateforme.</b> rymusix réunit Android, Windows, Linux et iPhone, avec l’écoute hors ligne au cœur du projet.",
+              "de": "Der andere Unterschied ist die Reichweite. <b>Fast alle laufen nur auf einer Plattform.</b> rymusix vereint Android, Windows, Linux und iPhone; Offline-Wiedergabe steht dabei im Mittelpunkt.",
+              "hi": "दूसरा फ़र्क है पहुँच। <b>इनमें से लगभग सभी सिर्फ़ एक प्लेटफ़ॉर्म पर चलते हैं।</b> rymusix Android, Windows, Linux और iPhone को एक ही प्रोजेक्ट में जोड़ता है, जहाँ ऑफ़लाइन सुनना प्राथमिकता है।",
+              "pt": "A outra diferença é o alcance. <b>Quase todos rodam em uma única plataforma.</b> O rymusix reúne Android, Windows, Linux e iPhone, com a reprodução offline como prioridade.",
+              "tr": "Diğer fark erişim. <b>Neredeyse hepsi tek bir platformda çalışır.</b> rymusix, çevrimdışı dinlemeyi merkeze alan Android, Windows, Linux ve iPhone için tek bir projedir.",
+          }
+          locale_faqs = {
+              "en": "Yes. There are no paid plans, trials or ads. rymusix is an open-source project maintained independently.",
+              "id": "Ya. Tidak ada paket berbayar, masa uji coba, atau iklan. rymusix adalah proyek sumber terbuka yang dikelola secara independen.",
+              "es": "Sí. No hay planes de pago, pruebas ni anuncios. rymusix es un proyecto de código abierto mantenido de forma independiente.",
+              "fr": "Oui. Aucun forfait payant, essai ou publicité. rymusix est un projet open source maintenu de manière indépendante.",
+              "de": "Ja. Es gibt keine kostenpflichtigen Tarife, Testphasen oder Werbung. rymusix ist ein unabhängig gepflegtes Open-Source-Projekt.",
+              "hi": "हाँ। कोई सशुल्क योजना, परीक्षण अवधि या विज्ञापन नहीं है। rymusix एक स्वतंत्र रूप से बनाए रखा जाने वाला ओपन-सोर्स प्रोजेक्ट है।",
+              "it": "Sì. Nessun piano a pagamento, periodo di prova o pubblicità. rymusix è un progetto open source mantenuto in modo indipendente.",
+              "ja": "はい。有料プラン、試用期間、広告はありません。rymusixは独立してメンテナンスされているオープンソースプロジェクトです。",
+              "ko": "예. 유료 요금제, 체험판 또는 광고가 없습니다. rymusix는 독립적으로 유지 관리되는 오픈 소스 프로젝트입니다.",
+              "pt": "Sim. Não há planos pagos, períodos de teste nem anúncios. rymusix é um projeto de código aberto mantido de forma independente.",
+              "ru": "Да. Нет платных тарифов, пробных периодов и рекламы. rymusix — проект с открытым исходным кодом, который поддерживается независимо.",
+              "tr": "Evet. Ücretli plan, deneme süresi veya reklam yok. rymusix bağımsız olarak sürdürülen açık kaynaklı bir projedir.",
+              "vi": "Có. Không có gói trả phí, bản dùng thử hay quảng cáo. rymusix là dự án mã nguồn mở được duy trì độc lập.",
+              "ar": "نعم. لا توجد خطط مدفوعة أو فترات تجريبية أو إعلانات. rymusix مشروع مفتوح المصدر تتم صيانته بشكل مستقل.",
+              "zh-CN": "是的。没有付费套餐、试用期或广告。rymusix 是一个独立维护的开源项目。",
+              "zh-TW": "是的。沒有付費方案、試用期或廣告。rymusix 是一個獨立維護的開源專案。",
+          }
+          locale_maintainer_sentences = {
+              "en": "Maintained independently by Riyank Azis.",
+              "id": "Dikelola secara independen oleh Riyank Azis.",
+              "es": "Mantenido de forma independiente por Riyank Azis.",
+              "fr": "Maintenu de manière indépendante par Riyank Azis.",
+              "de": "Unabhängig von Riyank Azis gepflegt.",
+              "hi": "Riyank Azis द्वारा स्वतंत्र रूप से बनाए रखा जाता है।",
+              "it": "Mantenuto in modo indipendente da Riyank Azis.",
+              "ja": "Riyank Azisによって独立してメンテナンスされています。",
+              "ko": "Riyank Azis가 독립적으로 유지 관리합니다.",
+              "pt": "Mantido de forma independente por Riyank Azis.",
+              "ru": "Независимо поддерживается Riyank Azis.",
+              "tr": "Riyank Azis tarafından bağımsız olarak sürdürülür.",
+              "vi": "Được Riyank Azis duy trì độc lập.",
+              "ar": "تتم صيانته بشكل مستقل بواسطة Riyank Azis.",
+              "zh-CN": "由 Riyank Azis 独立维护。",
+              "zh-TW": "由 Riyank Azis 獨立維護。",
+          }
+          source_rewrites = {
+              "The other difference is reach. <b>Nearly all of them run on one platform.</b> rymusix is one project across Android, Windows, Linux and iPhone, written by one person in Kathmandu, where a dropped connection is ordinary and mobile data is not cheap. That is why the music already on your phone plays beside everything streamed, and why offline was never an afterthought.": locale_paragraphs["en"],
+              "Developer · Kathmandu, Nepal": "Maintainer",
+              "Stream it. Feel it. rym-usix it.<br>Made in Nepal.": "Stream it. Feel it. rym-usix it.<br>Maintained independently.",
+              "Yes. There is no paid plan, no trial and no advert. It is open-source software under the GPL-3.0 licence, made by one developer in Kathmandu.": locale_faqs["en"],
+          }
+          place_pattern_json = re.compile(r"Kathmandu|Katmand[uú]|Katmandou|Katmandu|काठमांडू|काठमाण्डू|カトマンズ|ネパール|नेपाल|카트만두|네팔|Катманду|Непал|加德满都|尼泊尔|加德滿都|尼泊爾|كاتماندو|نيبال|Nepal([^A-Za-z]|$)", re.I)
+          translations_dir = root / "website-i18n"
+          if translations_dir.exists():
+              for translation_file in translations_dir.glob("*.json"):
+                  try:
+                      data = json.loads(translation_file.read_text(encoding="utf-8"))
+                  except (json.JSONDecodeError, OSError):
+                      continue
+                  locale = translation_file.stem
+                  if locale == "source":
+                      locale = "en"
+                  if isinstance(data, list):
+                      data = [source_rewrites.get(value, value) if isinstance(value, str) else value for value in data]
+                  elif isinstance(data, dict):
+                      for old_text, new_text in source_rewrites.items():
+                          if old_text in data:
+                              old_value = data.pop(old_text)
+                              data[new_text] = old_value
+                      reach_key = source_rewrites[next(key for key in source_rewrites if key.startswith("The other difference"))]
+                      role_key = "Maintainer"
+                      footer_key = "Stream it. Feel it. rym-usix it.<br>Maintained independently."
+                      faq_key = locale_faqs["en"]
+                      if reach_key in data:
+                          data[reach_key] = locale_paragraphs.get(locale, locale_paragraphs["en"])
+                      if role_key in data:
+                          data[role_key] = locale_roles.get(locale, locale_roles["en"])
+                      if footer_key in data:
+                          old_footer_value = data[footer_key]
+                          tagline = old_footer_value.split("<br>", 1)[0]
+                          data[footer_key] = tagline + "<br>" + locale_footers.get(locale, locale_footers["en"])
+                      if faq_key in data:
+                          data[faq_key] = locale_faqs.get(locale, locale_faqs["en"])
+                      for key, value in list(data.items()):
+                          if not isinstance(value, str) or not place_pattern_json.search(value):
+                              continue
+                          if "<br>" in value:
+                              tagline = value.split("<br>", 1)[0]
+                              data[key] = tagline + "<br>" + locale_footers.get(locale, locale_footers["en"])
+                              continue
+                          sentences = re.split(r"(?<=[.!?。！？])\s*", value)
+                          cleaned = []
+                          for sentence in sentences:
+                              if place_pattern_json.search(sentence):
+                                  cleaned.append(locale_maintainer_sentences.get(locale, locale_maintainer_sentences["en"]))
+                              elif sentence.strip():
+                                  cleaned.append(sentence)
+                          data[key] = " ".join(cleaned).strip() or locale_maintainer_sentences.get(locale, locale_maintainer_sentences["en"])
+                  translation_file.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
           # Point the in-app developer card at the repository owner's public GitHub profile.
           about = root / "app/src/main/kotlin/app/riynk/rymusix/ui/screens/settings/AboutScreen.kt"
           if about.exists():
@@ -445,12 +596,12 @@ jobs:
             echo "Legacy maintainer identity remains in Android resources."
             exit 1
           fi
-          if grep -R -n -E 'one person in Kathmandu|written by one person in Kathmandu|Developer · Kathmandu|Made in Nepal' docs; then
-          if grep -R -n -F '../https://' docs; then
-            echo "Broken localized image URL remains on the website."
+          if grep -R -n -E 'Kathmandu|Katmand[uú]|Katmandou|काठमांडू|काठमाण्डू|カトマンズ|ネパール|नेपाल|카트만두|네팔|Катманду|Непал|加德满都|尼泊尔|加德滿都|尼泊爾|كاتماندو|نيبال|Nepal([^[:alpha:]]|$)' docs website-i18n | grep -v 'Kathmandu Blue'; then
+            echo "Legacy maintainer location remains in website translations."
             exit 1
           fi
-            echo "Legacy maintainer location remains on the website."
+          if grep -R -n -F '../https://' docs; then
+            echo "Broken localized image URL remains on the website."
             exit 1
           fi
           if grep -R -n 'DeveloperApps()' app/src/main/kotlin; then
