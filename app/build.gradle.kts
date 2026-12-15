@@ -108,8 +108,8 @@ android {
         applicationId = applicationIdOverride ?: baseApplicationId
         minSdk = 26
         targetSdk = 36
-        versionCode = 166
-        versionName = "9.21.0"
+        versionCode = 1
+        versionName = "1.0.0"
         resValue("string", "app_name", appNameOverride ?: "rymusix")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
