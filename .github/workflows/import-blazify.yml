@@ -1,4 +1,4 @@
-name: Import Blazify source into rymusix-v3
+name: Import and rebrand source for rymusix-v3
 
 on:
   push:
@@ -37,6 +37,143 @@ jobs:
           test -f "$source_dir/README.md"
           rsync -a --delete --exclude='.git/' "$source_dir/" "$GITHUB_WORKSPACE/"
 
+      - name: Apply rymusix identity and package migration
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 <<'PY'
+          from pathlib import Path
+          import re
+
+          root = Path.cwd()
+          excluded_parts = {".git", ".gradle", "build", "node_modules"}
+          excluded_names = {"LICENSE", "NOTICE"}
+          text_suffixes = {
+              ".kt", ".kts", ".java", ".xml", ".gradle", ".properties",
+              ".toml", ".json", ".yml", ".yaml", ".md", ".txt", ".html",
+              ".js", ".ts", ".css", ".sh", ".py", ".pro", ".cfg", ".plist",
+              ".strings", ".xcconfig"
+          }
+
+          # Move Java/Kotlin package trees and Room schema namespace.
+          for path in sorted(root.rglob("*"), key=lambda p: len(p.parts), reverse=True):
+              if any(part in excluded_parts for part in path.parts):
+                  continue
+              old = "com/blazify/music"
+              if old in path.as_posix():
+                  new_path = Path(path.as_posix().replace(old, "app/riynk/rymusix"))
+                  new_path.parent.mkdir(parents=True, exist_ok=True)
+                  if path.exists():
+                      path.rename(new_path)
+
+          # Rename localized branding resource files.
+          for path in list(root.rglob("*blazify_strings.xml")):
+              if path.is_file():
+                  path.rename(path.with_name(path.name.replace("blazify_strings.xml", "rymusix_strings.xml")))
+
+          replacements = [
+              ("com.blazify.music", "app.riynk.rymusix"),
+              ("com/blazify/music", "app/riynk/rymusix"),
+              ("blazify_strings", "rymusix_strings"),
+              ("Blazify Debug", "rymusix Debug"),
+              ("Theme.Blazify", "Theme.Rymusix"),
+              ("blazifydiscord", "rymusixdiscord"),
+              ("blazify://", "rymusix://"),
+              ("blazify", "rymusix"),
+          ]
+
+          preserve_name_parts = {
+              "docs", "LICENSE", "NOTICE", ".git", ".github"
+          }
+          for path in root.rglob("*"):
+              if not path.is_file() or path.name in excluded_names:
+                  continue
+              if any(part in excluded_parts or part in preserve_name_parts for part in path.parts):
+                  continue
+              if path.suffix.lower() not in text_suffixes and path.name not in {
+                  "AndroidManifest.xml", "README.md"
+              }:
+                  continue
+              try:
+                  original = path.read_text(encoding="utf-8")
+              except (UnicodeDecodeError, OSError):
+                  continue
+              updated = original
+              for old, new in replacements:
+                  updated = updated.replace(old, new)
+              # Exact standalone product-name references only; preserve identifiers
+              # such as BlazifyExtractor and all upstream attribution/legal notices.
+              updated = re.sub(r"\bBlazify\b", "rymusix", updated)
+              updated = re.sub(r"\bBlaze\b", "rym-usix", updated)
+              if path.name == "settings.gradle.kts":
+                  updated = updated.replace('rootProject.name = "rymusix"', 'rootProject.name = "rym-usix"')
+              if path.as_posix() == "app/build.gradle.kts":
+                  updated = updated.replace('baseApplicationId = "com.blazify.music"', 'baseApplicationId = "app.riynk.rymusix"')
+                  updated = updated.replace('namespace = "com.blazify.music"', 'namespace = "app.riynk.rymusix"')
+                  updated = updated.replace('applicationId = baseApplicationId', 'applicationId = baseApplicationId')
+              if updated != original:
+                  path.write_text(updated, encoding="utf-8")
+
+          # Ensure canonical Gradle identity even if upstream formatting changes.
+          gradle = root / "app/build.gradle.kts"
+          if gradle.exists():
+              s = gradle.read_text(encoding="utf-8")
+              s = s.replace('baseApplicationId = "com.blazify.music"', 'baseApplicationId = "app.riynk.rymusix"')
+              s = s.replace('namespace = "com.blazify.music"', 'namespace = "app.riynk.rymusix"')
+              s = s.replace('applicationId = "com.blazify.music"', 'applicationId = "app.riynk.rymusix"')
+              s = s.replace('BLAZIFY_APPLICATION_ID', 'RYMUSIX_APPLICATION_ID')
+              s = s.replace('BLAZIFY_APP_NAME', 'RYMUSIX_APP_NAME')
+              s = s.replace('"Blazify"', '"rymusix"').replace('"Blazify Debug"', '"rymusix Debug"')
+              gradle.write_text(s, encoding="utf-8")
+
+          settings = root / "settings.gradle.kts"
+          if settings.exists():
+              s = settings.read_text(encoding="utf-8").replace('rootProject.name = "Blazify"', 'rootProject.name = "rym-usix"')
+              settings.write_text(s, encoding="utf-8")
+
+          # Replace the upstream README with an accurate fork README while retaining attribution.
+          readme = """# rym-usix
+
+          **rym-usix (rymusix)** adalah fork Android music player berbasis source open-source Blazify.
+
+          - Nama aplikasi: **rymusix**
+          - Identitas proyek: **rym-usix**
+          - Package / namespace: `app.riynk.rymusix`
+          - Pemelihara fork: **riy4nk (Riyank Azis)**
+
+          ## Source dan atribusi
+
+          Source dasar berasal dari [Blazify](https://github.com/rajendra7169/blazify), karya Rajendra Pandey dan para kontributor upstream. Fork ini mempertahankan `LICENSE`, `NOTICE`, atribusi, serta pemberitahuan hak cipta upstream. Perubahan identitas fork tidak mengklaim kepemilikan atas karya asli.
+
+          ## Build
+
+          Proyek menggunakan Gradle Wrapper. Periksa task dan flavor yang tersedia dengan `./gradlew tasks`. Package ID baru harus digunakan konsisten untuk build, provider authority, deep link, dan distribusi.
+
+          ## Status
+
+          Rebranding otomatis menerapkan nama proyek, nama aplikasi, package path, namespace, application ID, serta identifier tekstual yang dapat dimigrasikan secara aman. Integrasi eksternal, signing, layanan updater, domain, dan distribusi masih harus diverifikasi sebelum rilis.
+
+          ## Lisensi
+
+          GNU GPL-3.0. Lihat [LICENSE](LICENSE) dan [NOTICE](NOTICE). Atribusi upstream wajib tetap disertakan.
+          """
+          (root / "README.md").write_text(readme, encoding="utf-8")
+          PY
+
+      - name: Validate package migration
+        shell: bash
+        run: |
+          set -euo pipefail
+          grep -q 'baseApplicationId = "app.riynk.rymusix"' app/build.gradle.kts
+          grep -q 'namespace = "app.riynk.rymusix"' app/build.gradle.kts
+          grep -q 'rootProject.name = "rym-usix"' settings.gradle.kts
+          if grep -R -n --include='*.kt' --include='*.java' --include='*.xml' 'com\.blazify\.music' app/src app/schemas; then
+            echo "Old application package reference remains."
+            exit 1
+          fi
+          test -f LICENSE
+          test -f NOTICE
+
       - name: Commit and push as riy4nk
         shell: bash
         run: |
@@ -49,8 +186,8 @@ jobs:
           export GIT_COMMITTER_EMAIL="aryaagusti30@gmail.com"
           git add -A
           if git diff --cached --quiet; then
-            echo "Import produced no changes."
+            echo "Import and rebrand produced no changes."
             exit 0
           fi
-          git commit -m "chore: sync Blazify source for rymusix"
+          git commit -m "feat: rebrand source as rymusix"
           git push origin HEAD:refs/heads/rymusix-v3
