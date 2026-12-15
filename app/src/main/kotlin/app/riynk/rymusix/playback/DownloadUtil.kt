@@ -18,7 +18,7 @@ import androidx.media3.datasource.okhttp.OkHttpDataSource
 import androidx.media3.exoplayer.offline.Download
 import androidx.media3.exoplayer.offline.DownloadManager
 import androidx.media3.exoplayer.offline.DownloadNotificationHelper
-import com.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.YouTube
 import app.riynk.rymusix.constants.AudioQuality
 import app.riynk.rymusix.constants.AudioQualityKey
 import app.riynk.rymusix.db.MusicDatabase

@@ -86,7 +86,7 @@ import app.riynk.rymusix.ui.utils.backToMain
 import app.riynk.rymusix.utils.rememberEnumPreference
 import app.riynk.rymusix.utils.rememberPreference
 import app.riynk.rymusix.viewmodels.HomeViewModel
-import com.rymusix.innertube.utils.parseCookieString
+import app.riynk.rymusix.innertube.utils.parseCookieString
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 

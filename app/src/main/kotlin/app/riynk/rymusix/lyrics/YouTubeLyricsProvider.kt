@@ -7,8 +7,8 @@
 package app.riynk.rymusix.lyrics
 
 import android.content.Context
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.WatchEndpoint
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.WatchEndpoint
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext

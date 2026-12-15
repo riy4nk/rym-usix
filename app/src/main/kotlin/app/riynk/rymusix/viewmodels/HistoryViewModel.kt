@@ -9,8 +9,8 @@ package app.riynk.rymusix.viewmodels
 import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.pages.HistoryPage
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.pages.HistoryPage
 import app.riynk.rymusix.constants.HideVideoSongsKey
 import app.riynk.rymusix.constants.HistorySource
 import app.riynk.rymusix.db.MusicDatabase

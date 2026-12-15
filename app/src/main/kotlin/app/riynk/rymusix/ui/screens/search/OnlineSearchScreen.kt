@@ -27,7 +27,7 @@ import androidx.compose.foundation.layout.offset
 import app.riynk.rymusix.utils.BrowseArt
 import android.net.Uri
 import androidx.compose.runtime.remember
-import com.rymusix.innertube.pages.MoodAndGenres
+import app.riynk.rymusix.innertube.pages.MoodAndGenres
 import app.riynk.rymusix.viewmodels.BROWSE_GENRES_MIN
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
@@ -99,12 +99,12 @@ import app.riynk.rymusix.db.entities.SearchHistory
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import app.riynk.rymusix.LocalNavController
 import app.riynk.rymusix.LocalPlayerAwareWindowInsets
-import com.rymusix.innertube.models.AlbumItem
-import com.rymusix.innertube.models.ArtistItem
-import com.rymusix.innertube.models.EpisodeItem
-import com.rymusix.innertube.models.PlaylistItem
-import com.rymusix.innertube.models.PodcastItem
-import com.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.models.AlbumItem
+import app.riynk.rymusix.innertube.models.ArtistItem
+import app.riynk.rymusix.innertube.models.EpisodeItem
+import app.riynk.rymusix.innertube.models.PlaylistItem
+import app.riynk.rymusix.innertube.models.PodcastItem
+import app.riynk.rymusix.innertube.models.SongItem
 import app.riynk.rymusix.LocalDatabase
 import app.riynk.rymusix.LocalPlayerConnection
 import app.riynk.rymusix.R

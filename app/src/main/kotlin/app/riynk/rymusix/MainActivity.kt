@@ -144,9 +144,9 @@ import coil3.request.ImageRequest
 import coil3.request.allowHardware
 import coil3.request.crossfade
 import coil3.toBitmap
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.SongItem
-import com.rymusix.innertube.models.WatchEndpoint
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.models.WatchEndpoint
 import app.riynk.rymusix.constants.AppBarHeight
 import app.riynk.rymusix.constants.AppLanguageKey
 import app.riynk.rymusix.constants.BetaUpdatesKey

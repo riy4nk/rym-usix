@@ -6,10 +6,10 @@
 
 package app.riynk.rymusix.extensions
 
-import com.rymusix.innertube.models.AlbumItem
-import com.rymusix.innertube.models.ArtistItem
-import com.rymusix.innertube.models.SongItem
-import com.rymusix.innertube.models.YTItem
+import app.riynk.rymusix.innertube.models.AlbumItem
+import app.riynk.rymusix.innertube.models.ArtistItem
+import app.riynk.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.models.YTItem
 import app.riynk.rymusix.utils.BlockedArtists
 import app.riynk.rymusix.db.entities.Album
 import app.riynk.rymusix.db.entities.Playlist

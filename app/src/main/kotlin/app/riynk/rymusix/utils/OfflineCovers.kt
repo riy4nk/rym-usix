@@ -3,7 +3,7 @@ package app.riynk.rymusix.utils
 import android.content.Context
 import coil3.intercept.Interceptor
 import coil3.request.ImageResult
-import com.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.YouTube
 import app.riynk.rymusix.ui.utils.resize
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext

@@ -14,7 +14,7 @@ import androidx.compose.runtime.setValue
 import kotlinx.coroutines.CoroutineScope
 import app.riynk.rymusix.playback.PlayerConnection
 import androidx.navigation.NavController
-import com.rymusix.innertube.models.WatchEndpoint
+import app.riynk.rymusix.innertube.models.WatchEndpoint
 import app.riynk.rymusix.LocalPlayerConnection
 import app.riynk.rymusix.playback.queues.YouTubeQueue
 import app.riynk.rymusix.utils.SearchRoutes

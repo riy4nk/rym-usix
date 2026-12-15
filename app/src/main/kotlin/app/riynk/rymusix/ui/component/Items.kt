@@ -88,14 +88,14 @@ import androidx.media3.exoplayer.offline.Download.STATE_DOWNLOADING
 import androidx.media3.exoplayer.offline.Download.STATE_QUEUED
 import coil3.compose.AsyncImage
 import coil3.request.ImageRequest
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.AlbumItem
-import com.rymusix.innertube.models.ArtistItem
-import com.rymusix.innertube.models.EpisodeItem
-import com.rymusix.innertube.models.PlaylistItem
-import com.rymusix.innertube.models.PodcastItem
-import com.rymusix.innertube.models.SongItem
-import com.rymusix.innertube.models.YTItem
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.AlbumItem
+import app.riynk.rymusix.innertube.models.ArtistItem
+import app.riynk.rymusix.innertube.models.EpisodeItem
+import app.riynk.rymusix.innertube.models.PlaylistItem
+import app.riynk.rymusix.innertube.models.PodcastItem
+import app.riynk.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.models.YTItem
 import app.riynk.rymusix.LocalDatabase
 import app.riynk.rymusix.LocalDownloadUtil
 import app.riynk.rymusix.LocalNavController
@@ -190,7 +190,7 @@ fun ClickableArtistText(
 @JvmName("ClickableArtistTextInnerTube")
 @Composable
 fun ClickableArtistText(
-    artists: List<com.rymusix.innertube.models.Artist>,
+    artists: List<app.riynk.rymusix.innertube.models.Artist>,
     modifier: Modifier = Modifier,
     style: TextStyle = MaterialTheme.typography.bodySmall,
     maxLines: Int = 1,

@@ -23,9 +23,9 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import com.rymusix.innertube.models.ArtistItem
-import com.rymusix.innertube.models.SongItem
-import com.rymusix.innertube.models.YTItem
+import app.riynk.rymusix.innertube.models.ArtistItem
+import app.riynk.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.models.YTItem
 import app.riynk.rymusix.R
 import app.riynk.rymusix.constants.ThumbnailCornerRadius
 import app.riynk.rymusix.ui.utils.resize

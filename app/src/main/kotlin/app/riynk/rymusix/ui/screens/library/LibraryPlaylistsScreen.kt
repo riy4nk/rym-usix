@@ -54,7 +54,7 @@ import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.navigation.NavController
 import androidx.navigation.compose.currentBackStackEntryAsState
-import com.rymusix.innertube.utils.parseCookieString
+import app.riynk.rymusix.innertube.utils.parseCookieString
 import app.riynk.rymusix.LocalPlayerAwareWindowInsets
 import app.riynk.rymusix.R
 import app.riynk.rymusix.constants.CONTENT_TYPE_HEADER

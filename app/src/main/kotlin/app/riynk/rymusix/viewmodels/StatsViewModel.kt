@@ -11,8 +11,8 @@ import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.snapshotFlow
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.Artist
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.Artist
 import app.riynk.rymusix.constants.HideVideoSongsKey
 import app.riynk.rymusix.constants.LastMonthlyMostPlaylistSyncKey
 import app.riynk.rymusix.constants.LastWeeklyMostPlaylistSyncKey

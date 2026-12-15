@@ -6,7 +6,7 @@
 
 package app.riynk.rymusix.models
 
-import com.rymusix.innertube.models.YTItem
+import app.riynk.rymusix.innertube.models.YTItem
 import app.riynk.rymusix.db.entities.LocalItem
 
 data class SimilarRecommendation(

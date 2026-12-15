@@ -13,16 +13,16 @@ import androidx.compose.runtime.setValue
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.AlbumItem
-import com.rymusix.innertube.models.EpisodeItem
-import com.rymusix.innertube.models.PlaylistItem
-import com.rymusix.innertube.models.PodcastItem
-import com.rymusix.innertube.models.SongItem
-import com.rymusix.innertube.models.filterExplicit
-import com.rymusix.innertube.models.filterVideoSongs
-import com.rymusix.innertube.models.filterYoutubeShorts
-import com.rymusix.innertube.pages.ArtistPage
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.AlbumItem
+import app.riynk.rymusix.innertube.models.EpisodeItem
+import app.riynk.rymusix.innertube.models.PlaylistItem
+import app.riynk.rymusix.innertube.models.PodcastItem
+import app.riynk.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.models.filterExplicit
+import app.riynk.rymusix.innertube.models.filterVideoSongs
+import app.riynk.rymusix.innertube.models.filterYoutubeShorts
+import app.riynk.rymusix.innertube.pages.ArtistPage
 import app.riynk.rymusix.constants.HideExplicitKey
 import app.riynk.rymusix.constants.HideVideoSongsKey
 import app.riynk.rymusix.constants.HideYoutubeShortsKey
@@ -178,7 +178,7 @@ class ArtistViewModel @Inject constructor(
                         emptyMap()
                     }
 
-                    fun com.rymusix.innertube.models.Artist.resolve() =
+                    fun app.riynk.rymusix.innertube.models.Artist.resolve() =
                         if (id == null) resolvedIdMap[name]?.let { copy(id = it) } ?: this else this
 
                     // Resolve artist IDs and fetch durations from more endpoint

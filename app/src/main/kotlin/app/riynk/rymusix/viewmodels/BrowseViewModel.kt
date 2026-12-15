@@ -9,8 +9,8 @@ package app.riynk.rymusix.viewmodels
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.YTItem
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.YTItem
 import app.riynk.rymusix.utils.reportException
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow

@@ -108,10 +108,10 @@ import androidx.media3.exoplayer.offline.DownloadRequest
 import androidx.media3.exoplayer.offline.DownloadService
 import androidx.navigation.NavController
 import coil3.compose.AsyncImage
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.PlaylistItem
-import com.rymusix.innertube.models.SongItem
-import com.rymusix.innertube.utils.completed
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.PlaylistItem
+import app.riynk.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.utils.completed
 import app.riynk.rymusix.LocalDatabase
 import app.riynk.rymusix.LocalDownloadUtil
 import app.riynk.rymusix.LocalNavController

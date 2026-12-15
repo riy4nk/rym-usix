@@ -60,8 +60,8 @@ import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
 import coil3.compose.AsyncImage
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.utils.parseCookieString
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.utils.parseCookieString
 import app.riynk.rymusix.BuildConfig
 import app.riynk.rymusix.R
 import app.riynk.rymusix.constants.AccountChannelHandleKey

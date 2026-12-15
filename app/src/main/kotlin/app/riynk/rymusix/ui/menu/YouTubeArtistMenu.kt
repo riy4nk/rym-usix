@@ -31,7 +31,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import com.rymusix.innertube.models.ArtistItem
+import app.riynk.rymusix.innertube.models.ArtistItem
 import app.riynk.rymusix.LocalDatabase
 import app.riynk.rymusix.LocalListenTogetherManager
 import app.riynk.rymusix.LocalPlayerConnection

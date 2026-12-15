@@ -8,8 +8,8 @@ package app.riynk.rymusix.viewmodels
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.pages.ChartsPage
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.pages.ChartsPage
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow

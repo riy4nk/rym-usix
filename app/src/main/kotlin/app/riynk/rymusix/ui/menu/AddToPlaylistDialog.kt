@@ -31,8 +31,8 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.utils.parseCookieString
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.utils.parseCookieString
 import app.riynk.rymusix.LocalDatabase
 import app.riynk.rymusix.R
 import app.riynk.rymusix.constants.AddToPlaylistAtTopKey

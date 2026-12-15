@@ -6,13 +6,13 @@
 package app.riynk.rymusix.utils
 
 import android.content.Context
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.AlbumItem
-import com.rymusix.innertube.models.ArtistItem
-import com.rymusix.innertube.models.PlaylistItem
-import com.rymusix.innertube.models.SongItem
-import com.rymusix.innertube.models.YTItem
-import com.rymusix.innertube.pages.MoodAndGenres
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.AlbumItem
+import app.riynk.rymusix.innertube.models.ArtistItem
+import app.riynk.rymusix.innertube.models.PlaylistItem
+import app.riynk.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.models.YTItem
+import app.riynk.rymusix.innertube.pages.MoodAndGenres
 import app.riynk.rymusix.constants.GenreTasteArtistsKey
 import app.riynk.rymusix.constants.GenreTasteGenresKey
 import app.riynk.rymusix.constants.GenreTasteOpenedKey

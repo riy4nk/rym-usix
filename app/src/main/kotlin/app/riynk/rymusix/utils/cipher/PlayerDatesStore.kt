@@ -2,7 +2,7 @@ package app.riynk.rymusix.utils.cipher
 
 import android.content.Context
 import android.util.Base64
-import com.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.YouTube
 import app.riynk.rymusix.utils.SecureHttp
 import okhttp3.Request
 import kotlinx.serialization.json.Json

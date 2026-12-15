@@ -12,8 +12,8 @@ import app.riynk.rymusix.utils.GenreTaste
 import dagger.hilt.android.qualifiers.ApplicationContext
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.pages.MoodAndGenres
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.pages.MoodAndGenres
 import app.riynk.rymusix.utils.reportException
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow

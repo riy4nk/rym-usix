@@ -6,7 +6,7 @@
 
 package app.riynk.rymusix.models
 
-import com.rymusix.innertube.models.YTItem
+import app.riynk.rymusix.innertube.models.YTItem
 
 data class ItemsPage(
     val items: List<YTItem>,

@@ -61,10 +61,10 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.navigation.NavController
-import com.rymusix.innertube.models.ArtistItem
-import com.rymusix.innertube.models.PlaylistItem
-import com.rymusix.innertube.models.SongItem
-import com.rymusix.innertube.models.WatchEndpoint
+import app.riynk.rymusix.innertube.models.ArtistItem
+import app.riynk.rymusix.innertube.models.PlaylistItem
+import app.riynk.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.models.WatchEndpoint
 import app.riynk.rymusix.LocalPlayerAwareWindowInsets
 import app.riynk.rymusix.LocalPlayerConnection
 import app.riynk.rymusix.R

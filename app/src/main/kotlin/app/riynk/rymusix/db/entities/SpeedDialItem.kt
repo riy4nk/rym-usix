@@ -2,15 +2,15 @@ package app.riynk.rymusix.db.entities
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey
-import com.rymusix.innertube.models.AlbumItem
-import com.rymusix.innertube.models.Artist
-import com.rymusix.innertube.models.looksLikeArtistName
-import com.rymusix.innertube.models.ArtistItem
-import com.rymusix.innertube.models.EpisodeItem
-import com.rymusix.innertube.models.PlaylistItem
-import com.rymusix.innertube.models.PodcastItem
-import com.rymusix.innertube.models.SongItem
-import com.rymusix.innertube.models.YTItem
+import app.riynk.rymusix.innertube.models.AlbumItem
+import app.riynk.rymusix.innertube.models.Artist
+import app.riynk.rymusix.innertube.models.looksLikeArtistName
+import app.riynk.rymusix.innertube.models.ArtistItem
+import app.riynk.rymusix.innertube.models.EpisodeItem
+import app.riynk.rymusix.innertube.models.PlaylistItem
+import app.riynk.rymusix.innertube.models.PodcastItem
+import app.riynk.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.models.YTItem
 
 @Entity(tableName = "speed_dial_item")
 data class SpeedDialItem(
@@ -45,7 +45,7 @@ data class SpeedDialItem(
                 id = id,
                 title = title,
                 artists = savedArtists() ?: emptyList(),
-                album = if (albumId != null && albumName != null) com.rymusix.innertube.models.Album(name = albumName, id = albumId) else null,
+                album = if (albumId != null && albumName != null) app.riynk.rymusix.innertube.models.Album(name = albumName, id = albumId) else null,
                 thumbnail = thumbnailUrl ?: "",
                 explicit = explicit
             )

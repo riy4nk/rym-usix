@@ -66,10 +66,10 @@ import androidx.media3.exoplayer.source.TrackGroupArray
 import androidx.media3.exoplayer.trackselection.ExoTrackSelection
 import androidx.media3.exoplayer.upstream.Allocator
 import coil3.compose.AsyncImage
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.videoart.VideoArtFinder
-import com.rymusix.innertube.videoart.VideoArtSong
-import com.rymusix.innertube.videoart.VideoArtText
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.videoart.VideoArtFinder
+import app.riynk.rymusix.innertube.videoart.VideoArtSong
+import app.riynk.rymusix.innertube.videoart.VideoArtText
 import app.riynk.rymusix.R
 import app.riynk.rymusix.constants.VideoOnMobileKey
 import app.riynk.rymusix.models.MediaMetadata

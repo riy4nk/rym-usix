@@ -13,8 +13,8 @@ import android.net.Uri
 import android.os.Build
 import android.provider.MediaStore
 import androidx.core.content.ContextCompat
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.SongItem
 import app.riynk.rymusix.constants.LocalMusicArtworkOnlineKey
 import app.riynk.rymusix.ui.utils.resize
 import app.riynk.rymusix.db.MusicDatabase

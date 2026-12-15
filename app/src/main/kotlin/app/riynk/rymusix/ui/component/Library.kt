@@ -14,9 +14,9 @@ import androidx.compose.material3.Icon
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
-import com.rymusix.innertube.models.PlaylistItem
+import app.riynk.rymusix.innertube.models.PlaylistItem
 import app.riynk.rymusix.LocalNavController
-import com.rymusix.innertube.models.WatchEndpoint
+import app.riynk.rymusix.innertube.models.WatchEndpoint
 import app.riynk.rymusix.R
 import app.riynk.rymusix.db.entities.Album
 import app.riynk.rymusix.db.entities.Artist

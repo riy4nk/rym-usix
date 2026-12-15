@@ -1,13 +1,13 @@
 package app.riynk.rymusix.db.entities
 
-import com.rymusix.innertube.models.ArtistItem
-import com.rymusix.innertube.models.AlbumItem
-import com.rymusix.innertube.models.EpisodeItem
-import com.rymusix.innertube.models.PlaylistItem
-import com.rymusix.innertube.models.PodcastItem
-import com.rymusix.innertube.models.SongItem
-import com.rymusix.innertube.models.YTItem
-import com.rymusix.innertube.pages.ArtistSection
+import app.riynk.rymusix.innertube.models.ArtistItem
+import app.riynk.rymusix.innertube.models.AlbumItem
+import app.riynk.rymusix.innertube.models.EpisodeItem
+import app.riynk.rymusix.innertube.models.PlaylistItem
+import app.riynk.rymusix.innertube.models.PodcastItem
+import app.riynk.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.models.YTItem
+import app.riynk.rymusix.innertube.pages.ArtistSection
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.encodeToString
@@ -130,7 +130,7 @@ fun serializeArtistPage(
     subscriberCountText: String?,
     monthlyListenerCount: String?,
     isSubscribed: Boolean,
-    artist: com.rymusix.innertube.models.ArtistItem? = null,
+    artist: app.riynk.rymusix.innertube.models.ArtistItem? = null,
 ): String {
     val cached = CachedArtistPage(
         artist = artist?.let { CachedArtistItem(it.id, it.title, it.thumbnail, it.channelId, it.isProfile) },
@@ -154,10 +154,10 @@ fun deserializeArtistPage(jsonString: String): CachedArtistPage {
     return json.decodeFromString(jsonString)
 }
 
-fun CachedArtistPage.toArtistPage(): com.rymusix.innertube.pages.ArtistPage {
-    return com.rymusix.innertube.pages.ArtistPage(
+fun CachedArtistPage.toArtistPage(): app.riynk.rymusix.innertube.pages.ArtistPage {
+    return app.riynk.rymusix.innertube.pages.ArtistPage(
         artist = artist?.let { cached ->
-            com.rymusix.innertube.models.ArtistItem(
+            app.riynk.rymusix.innertube.models.ArtistItem(
                 id = cached.id,
                 title = cached.title,
                 thumbnail = cached.thumbnail,
@@ -167,7 +167,7 @@ fun CachedArtistPage.toArtistPage(): com.rymusix.innertube.pages.ArtistPage {
                 radioEndpoint = null,
                 isProfile = cached.isProfile,
             )
-        } ?: com.rymusix.innertube.models.ArtistItem(
+        } ?: app.riynk.rymusix.innertube.models.ArtistItem(
             id = "",
             title = "",
             thumbnail = null,
@@ -179,7 +179,7 @@ fun CachedArtistPage.toArtistPage(): com.rymusix.innertube.pages.ArtistPage {
                 title = section.title,
                 items = section.items.map { it.toYTItem() },
                 moreEndpoint = section.moreBrowseId?.let { browseId ->
-                    com.rymusix.innertube.models.BrowseEndpoint(
+                    app.riynk.rymusix.innertube.models.BrowseEndpoint(
                         browseId = browseId,
                         params = section.moreParams,
                     )
@@ -200,8 +200,8 @@ private fun CachedItem.toYTItem(): YTItem {
             title = title,
             thumbnail = thumbnail,
             explicit = explicit,
-            artists = artists.map { com.rymusix.innertube.models.Artist(it.name, it.id) },
-            album = album?.let { com.rymusix.innertube.models.Album(it.name, it.id) },
+            artists = artists.map { app.riynk.rymusix.innertube.models.Artist(it.name, it.id) },
+            album = album?.let { app.riynk.rymusix.innertube.models.Album(it.name, it.id) },
             duration = duration,
             setVideoId = videoId,
         )
@@ -212,14 +212,14 @@ private fun CachedItem.toYTItem(): YTItem {
             title = title,
             thumbnail = thumbnail,
             explicit = explicit,
-            artists = artists.map { com.rymusix.innertube.models.Artist(it.name, it.id) }.ifEmpty { null },
+            artists = artists.map { app.riynk.rymusix.innertube.models.Artist(it.name, it.id) }.ifEmpty { null },
             year = year,
         )
         is CachedItem.Playlist -> PlaylistItem(
             id = id,
             title = title,
             thumbnail = thumbnail.takeIf { it.isNotBlank() },
-            author = author?.let { com.rymusix.innertube.models.Artist(it.name, it.id) },
+            author = author?.let { app.riynk.rymusix.innertube.models.Artist(it.name, it.id) },
             songCountText = songCountText,
             playEndpoint = null,
             shuffleEndpoint = null,
@@ -239,7 +239,7 @@ private fun CachedItem.toYTItem(): YTItem {
             id = id,
             title = title,
             thumbnail = thumbnail.takeIf { it.isNotBlank() },
-            author = author?.let { com.rymusix.innertube.models.Artist(it.name, it.id) },
+            author = author?.let { app.riynk.rymusix.innertube.models.Artist(it.name, it.id) },
             episodeCountText = episodeCountText,
             playEndpoint = null,
             shuffleEndpoint = null,
@@ -250,8 +250,8 @@ private fun CachedItem.toYTItem(): YTItem {
             title = title,
             thumbnail = thumbnail,
             explicit = explicit,
-            author = author?.let { com.rymusix.innertube.models.Artist(it.name, it.id) },
-            podcast = album?.let { com.rymusix.innertube.models.Album(it.name, it.id) },
+            author = author?.let { app.riynk.rymusix.innertube.models.Artist(it.name, it.id) },
+            podcast = album?.let { app.riynk.rymusix.innertube.models.Album(it.name, it.id) },
             duration = duration,
             endpoint = null,
         )

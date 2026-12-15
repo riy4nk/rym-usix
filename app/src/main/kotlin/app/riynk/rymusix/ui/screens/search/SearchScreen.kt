@@ -69,8 +69,8 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.SavedStateHandle
 import app.riynk.rymusix.LocalNavController
-import com.rymusix.innertube.models.WatchEndpoint
-import com.rymusix.innertube.utils.YouTubeUrlParser
+import app.riynk.rymusix.innertube.models.WatchEndpoint
+import app.riynk.rymusix.innertube.utils.YouTubeUrlParser
 import app.riynk.rymusix.LocalDatabase
 import app.riynk.rymusix.LocalIsPlayerExpanded
 import app.riynk.rymusix.LocalPlayerAwareWindowInsets

@@ -7,7 +7,7 @@
 package app.riynk.rymusix.lyrics
 
 import android.content.Context
-import com.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.YouTube
 
 object YouTubeSubtitleLyricsProvider : LyricsProvider {
     override val name = "YouTube Subtitle"

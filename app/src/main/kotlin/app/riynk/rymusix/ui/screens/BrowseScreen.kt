@@ -33,9 +33,9 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.navigation.NavController
-import com.rymusix.innertube.models.AlbumItem
-import com.rymusix.innertube.models.ArtistItem
-import com.rymusix.innertube.models.PlaylistItem
+import app.riynk.rymusix.innertube.models.AlbumItem
+import app.riynk.rymusix.innertube.models.ArtistItem
+import app.riynk.rymusix.innertube.models.PlaylistItem
 import app.riynk.rymusix.LocalPlayerAwareWindowInsets
 import app.riynk.rymusix.LocalPlayerConnection
 import app.riynk.rymusix.R

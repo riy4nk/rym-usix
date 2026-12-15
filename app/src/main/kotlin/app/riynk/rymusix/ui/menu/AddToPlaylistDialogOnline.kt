@@ -35,8 +35,8 @@ import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.TextUnitType
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.SongItem
 import app.riynk.rymusix.LocalDatabase
 import app.riynk.rymusix.R
 import app.riynk.rymusix.constants.AddToPlaylistAtTopKey

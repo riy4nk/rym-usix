@@ -8,8 +8,8 @@ package app.riynk.rymusix.ui.screens.wrapped
 
 import android.content.Context
 import android.graphics.Bitmap
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.AccountInfo
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.AccountInfo
 import app.riynk.rymusix.constants.ArtistSongSortType
 import app.riynk.rymusix.db.DatabaseDao
 import app.riynk.rymusix.db.entities.Artist

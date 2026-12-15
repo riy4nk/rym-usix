@@ -14,8 +14,8 @@ import androidx.datastore.preferences.core.edit
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.launch
-import com.rymusix.innertube.utils.parseCookieString
-import com.rymusix.innertube.utils.sha1
+import app.riynk.rymusix.innertube.utils.parseCookieString
+import app.riynk.rymusix.innertube.utils.sha1
 import app.riynk.rymusix.R
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.jsonArray

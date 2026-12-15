@@ -1,6 +1,6 @@
 package app.riynk.rymusix.utils.cipher
 
-import com.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.YouTube
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import okhttp3.OkHttpClient

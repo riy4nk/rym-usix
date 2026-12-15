@@ -8,14 +8,14 @@
 package app.riynk.rymusix.utils
 
 import android.content.Context
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.AlbumItem
-import com.rymusix.innertube.models.ArtistItem
-import com.rymusix.innertube.models.PlaylistItem
-import com.rymusix.innertube.models.PodcastItem
-import com.rymusix.innertube.models.SongItem
-import com.rymusix.innertube.utils.completed
-import com.rymusix.innertube.utils.parseCookieString
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.AlbumItem
+import app.riynk.rymusix.innertube.models.ArtistItem
+import app.riynk.rymusix.innertube.models.PlaylistItem
+import app.riynk.rymusix.innertube.models.PodcastItem
+import app.riynk.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.utils.completed
+import app.riynk.rymusix.innertube.utils.parseCookieString
 import com.rymusix.lastfm.LastFM
 import app.riynk.rymusix.constants.InnerTubeCookieKey
 import app.riynk.rymusix.constants.LastFMUseSendLikes

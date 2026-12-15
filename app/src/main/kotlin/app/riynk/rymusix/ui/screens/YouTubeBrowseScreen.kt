@@ -25,7 +25,7 @@ import androidx.compose.foundation.ExperimentalFoundationApi
 import app.riynk.rymusix.ui.component.NavigationTitle
 import app.riynk.rymusix.playback.queues.ListQueue
 import app.riynk.rymusix.extensions.toMediaItem
-import com.rymusix.innertube.models.YTItem
+import app.riynk.rymusix.innertube.models.YTItem
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.layout.systemBars
@@ -60,12 +60,12 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.navigation.NavController
-import com.rymusix.innertube.models.AlbumItem
-import com.rymusix.innertube.models.ArtistItem
-import com.rymusix.innertube.models.EpisodeItem
-import com.rymusix.innertube.models.PlaylistItem
-import com.rymusix.innertube.models.PodcastItem
-import com.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.models.AlbumItem
+import app.riynk.rymusix.innertube.models.ArtistItem
+import app.riynk.rymusix.innertube.models.EpisodeItem
+import app.riynk.rymusix.innertube.models.PlaylistItem
+import app.riynk.rymusix.innertube.models.PodcastItem
+import app.riynk.rymusix.innertube.models.SongItem
 import app.riynk.rymusix.LocalPlayerAwareWindowInsets
 import app.riynk.rymusix.LocalPlayerConnection
 import app.riynk.rymusix.R

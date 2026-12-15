@@ -10,7 +10,7 @@ import android.os.Bundle
 import androidx.core.net.toUri
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MediaMetadata.MEDIA_TYPE_MUSIC
-import com.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.models.SongItem
 import app.riynk.rymusix.db.entities.Song
 import app.riynk.rymusix.models.MediaMetadata
 import app.riynk.rymusix.models.toMediaMetadata

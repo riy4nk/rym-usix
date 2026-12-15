@@ -6,7 +6,7 @@
 package app.riynk.rymusix.utils
 
 import android.content.Context
-import com.rymusix.innertube.models.BrowseEndpoint
+import app.riynk.rymusix.innertube.models.BrowseEndpoint
 import app.riynk.rymusix.constants.BrowseArtKey
 import app.riynk.rymusix.constants.BrowseArtSavedAtKey
 import androidx.datastore.preferences.core.longPreferencesKey

@@ -6,7 +6,7 @@
 
 package app.riynk.rymusix.ui.screens.wrapped
 
-import com.rymusix.innertube.models.AccountInfo
+import app.riynk.rymusix.innertube.models.AccountInfo
 import app.riynk.rymusix.db.entities.Album
 import app.riynk.rymusix.db.entities.Artist
 import app.riynk.rymusix.db.entities.SongWithStats

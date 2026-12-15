@@ -69,7 +69,7 @@ import androidx.navigation.NavController
 import coil3.compose.AsyncImage
 import coil3.request.ImageRequest
 import app.riynk.rymusix.ui.utils.resize
-import com.rymusix.innertube.models.PodcastItem
+import app.riynk.rymusix.innertube.models.PodcastItem
 import timber.log.Timber
 import app.riynk.rymusix.LocalDatabase
 import app.riynk.rymusix.LocalPlayerAwareWindowInsets

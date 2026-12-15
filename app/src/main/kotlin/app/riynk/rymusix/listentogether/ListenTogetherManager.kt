@@ -11,8 +11,8 @@ import android.os.SystemClock
 import androidx.media3.common.MediaItem
 import androidx.media3.common.PlaybackParameters
 import androidx.media3.common.Player
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.WatchEndpoint
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.WatchEndpoint
 import app.riynk.rymusix.constants.ListenTogetherSyncVolumeKey
 import app.riynk.rymusix.extensions.currentMetadata
 import app.riynk.rymusix.extensions.metadata

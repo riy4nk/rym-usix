@@ -10,10 +10,10 @@ import android.content.Context
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.BrowseEndpoint
-import com.rymusix.innertube.models.filterExplicit
-import com.rymusix.innertube.models.filterVideoSongs
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.BrowseEndpoint
+import app.riynk.rymusix.innertube.models.filterExplicit
+import app.riynk.rymusix.innertube.models.filterVideoSongs
 import app.riynk.rymusix.constants.HideExplicitKey
 import app.riynk.rymusix.constants.HideVideoSongsKey
 import app.riynk.rymusix.models.ItemsPage

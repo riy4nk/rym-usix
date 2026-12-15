@@ -8,8 +8,8 @@ package app.riynk.rymusix.utils
 import android.content.Context
 import android.content.Intent
 import androidx.datastore.preferences.core.edit
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.utils.parseCookieString
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.utils.parseCookieString
 import app.riynk.rymusix.constants.AccountChannelHandleKey
 import app.riynk.rymusix.constants.AccountEmailKey
 import app.riynk.rymusix.constants.AccountNameKey

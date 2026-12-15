@@ -6,8 +6,8 @@
 package app.riynk.rymusix.utils
 
 import androidx.annotation.DrawableRes
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.SongItem
 import app.riynk.rymusix.R
 import io.ktor.client.HttpClient
 import io.ktor.client.engine.cio.CIO

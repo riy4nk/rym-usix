@@ -13,10 +13,10 @@ import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import androidx.media3.datasource.cache.Cache
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.PlaylistItem
-import com.rymusix.innertube.pages.MoodAndGenres
-import com.rymusix.innertube.utils.completed
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.PlaylistItem
+import app.riynk.rymusix.innertube.pages.MoodAndGenres
+import app.riynk.rymusix.innertube.utils.completed
 import app.riynk.rymusix.constants.HiddenSongIdsKey
 import app.riynk.rymusix.db.MusicDatabase
 import app.riynk.rymusix.di.DownloadCache

@@ -33,11 +33,11 @@ import androidx.media3.session.SessionResult
 import com.google.common.collect.ImmutableList
 import com.google.common.util.concurrent.Futures
 import com.google.common.util.concurrent.ListenableFuture
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.PlaylistItem
-import com.rymusix.innertube.models.SongItem
-import com.rymusix.innertube.models.filterExplicit
-import com.rymusix.innertube.models.filterVideoSongs
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.PlaylistItem
+import app.riynk.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.models.filterExplicit
+import app.riynk.rymusix.innertube.models.filterVideoSongs
 import app.riynk.rymusix.R
 import app.riynk.rymusix.constants.HideExplicitKey
 import app.riynk.rymusix.constants.HideVideoSongsKey
@@ -375,7 +375,7 @@ constructor(
                             emptyList()
                         } else {
                             try {
-                                val allSections = mutableListOf<com.rymusix.innertube.pages.HomePage.Section>()
+                                val allSections = mutableListOf<app.riynk.rymusix.innertube.pages.HomePage.Section>()
                                 var continuation: String? = null
                                 val maxPages = 4
 

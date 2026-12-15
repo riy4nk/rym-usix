@@ -10,10 +10,10 @@ import android.content.Context
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.PlaylistItem
-import com.rymusix.innertube.models.SongItem
-import com.rymusix.innertube.models.filterVideoSongs
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.PlaylistItem
+import app.riynk.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.models.filterVideoSongs
 import app.riynk.rymusix.constants.HideVideoSongsKey
 import app.riynk.rymusix.db.MusicDatabase
 import app.riynk.rymusix.utils.dataStore
@@ -33,8 +33,8 @@ import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import app.riynk.rymusix.constants.SongSortType
-import com.rymusix.innertube.models.Artist
-import com.rymusix.innertube.models.Album
+import app.riynk.rymusix.innertube.models.Artist
+import app.riynk.rymusix.innertube.models.Album
 import timber.log.Timber
 import java.util.concurrent.ConcurrentHashMap
 import javax.inject.Inject
@@ -183,7 +183,7 @@ class OnlinePlaylistViewModel @Inject constructor(
                     id = song.song.id,
                     title = song.song.title,
                     artists = song.artists.map { Artist(it.id, it.name) },
-                    album = song.album?.let { com.rymusix.innertube.models.Album(it.id, it.title) },
+                    album = song.album?.let { app.riynk.rymusix.innertube.models.Album(it.id, it.title) },
                     duration = song.song.duration,
                     thumbnail = song.song.thumbnailUrl ?: "",
                     explicit = song.song.explicit,

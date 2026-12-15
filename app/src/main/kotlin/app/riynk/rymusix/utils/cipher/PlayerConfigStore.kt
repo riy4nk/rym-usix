@@ -1,7 +1,7 @@
 package app.riynk.rymusix.utils.cipher
 
 import android.content.Context
-import com.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.YouTube
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob

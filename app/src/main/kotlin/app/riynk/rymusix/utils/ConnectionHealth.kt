@@ -5,7 +5,7 @@ import android.net.ConnectivityManager
 import android.net.Network
 import android.net.NetworkCapabilities
 import android.os.SystemClock
-import com.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.YouTube
 import app.riynk.rymusix.extensions.isInternetConfirmed
 import app.riynk.rymusix.extensions.isInternetConnected
 import kotlinx.coroutines.Dispatchers

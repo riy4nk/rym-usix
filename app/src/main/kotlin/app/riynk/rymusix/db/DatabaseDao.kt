@@ -19,10 +19,10 @@ import androidx.room.Transaction
 import androidx.room.Update
 import androidx.room.Upsert
 import androidx.sqlite.db.SupportSQLiteQuery
-import com.rymusix.innertube.models.PlaylistItem
-import com.rymusix.innertube.models.SongItem
-import com.rymusix.innertube.pages.AlbumPage
-import com.rymusix.innertube.pages.ArtistPage
+import app.riynk.rymusix.innertube.models.PlaylistItem
+import app.riynk.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.pages.AlbumPage
+import app.riynk.rymusix.innertube.pages.ArtistPage
 import app.riynk.rymusix.constants.AlbumSortType
 import app.riynk.rymusix.constants.ArtistSongSortType
 import app.riynk.rymusix.constants.ArtistSortType

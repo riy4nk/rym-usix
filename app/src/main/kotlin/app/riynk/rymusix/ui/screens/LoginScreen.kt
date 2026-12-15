@@ -35,7 +35,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.navigation.NavController
-import com.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.YouTube
 import app.riynk.rymusix.LocalPlayerAwareWindowInsets
 import app.riynk.rymusix.R
 import app.riynk.rymusix.constants.AccountChannelHandleKey
@@ -73,7 +73,7 @@ fun LoginScreen(navController: NavController) {
     var dataSyncIdFromWeb by remember { mutableStateOf("") }
     val accountsViewModel: app.riynk.rymusix.viewmodels.AccountSettingsViewModel = androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel()
     var channelChoice by remember {
-        mutableStateOf<Pair<List<com.rymusix.innertube.models.AccountChannel>, kotlinx.coroutines.CompletableDeferred<com.rymusix.innertube.models.AccountChannel>>?>(null)
+        mutableStateOf<Pair<List<app.riynk.rymusix.innertube.models.AccountChannel>, kotlinx.coroutines.CompletableDeferred<app.riynk.rymusix.innertube.models.AccountChannel>>?>(null)
     }
 
     /** The account that was in use before, put back whole: cookie, visitor and channel. */
@@ -163,7 +163,7 @@ fun LoginScreen(navController: NavController) {
                             .orEmpty()
                     val chosen =
                         if (channels.size > 1) {
-                            val answer = kotlinx.coroutines.CompletableDeferred<com.rymusix.innertube.models.AccountChannel>()
+                            val answer = kotlinx.coroutines.CompletableDeferred<app.riynk.rymusix.innertube.models.AccountChannel>()
                             channelChoice = channels to answer
                             answer.await().also { channelChoice = null }
                         } else {
@@ -379,4 +379,4 @@ fun LoginScreen(navController: NavController) {
 
 /** A cookie that belongs to a signed-in account: YouTube signs every request with its SAPISID. */
 private fun isSignedInCookie(cookie: String): Boolean =
-    cookie.isNotBlank() && "SAPISID" in com.rymusix.innertube.utils.parseCookieString(cookie)
+    cookie.isNotBlank() && "SAPISID" in app.riynk.rymusix.innertube.utils.parseCookieString(cookie)

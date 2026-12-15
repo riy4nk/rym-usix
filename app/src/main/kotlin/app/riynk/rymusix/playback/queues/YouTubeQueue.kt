@@ -7,9 +7,9 @@
 package app.riynk.rymusix.playback.queues
 
 import androidx.media3.common.MediaItem
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.SongItem
-import com.rymusix.innertube.models.WatchEndpoint
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.models.WatchEndpoint
 import app.riynk.rymusix.extensions.toMediaItem
 import app.riynk.rymusix.models.MediaMetadata
 import app.riynk.rymusix.models.toMediaMetadata

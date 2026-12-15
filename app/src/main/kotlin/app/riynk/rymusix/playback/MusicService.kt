@@ -105,10 +105,10 @@ import androidx.media3.session.MediaSessionService
 import androidx.media3.session.SessionToken
 import com.google.common.collect.ImmutableList
 import com.google.common.util.concurrent.MoreExecutors
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.utils.parseCookieString
-import com.rymusix.innertube.models.SongItem
-import com.rymusix.innertube.models.WatchEndpoint
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.utils.parseCookieString
+import app.riynk.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.models.WatchEndpoint
 import com.rymusix.lastfm.LastFM
 import app.riynk.rymusix.MainActivity
 import app.riynk.rymusix.R
@@ -244,7 +244,7 @@ import app.riynk.rymusix.utils.cipher.CipherDeobfuscator
 import app.riynk.rymusix.utils.dataStore
 import app.riynk.rymusix.utils.get
 import app.riynk.rymusix.utils.reportException
-import app.riynk.rymusix.widget.BlazifyWidgetManager
+import app.riynk.rymusix.widget.RymusixWidgetManager
 import app.riynk.rymusix.widget.MusicWidgetReceiver
 import app.riynk.rymusix.widget.PlaylistWidgetReceiver
 import app.riynk.rymusix.ui.utils.resize
@@ -326,7 +326,7 @@ class MusicService :
     lateinit var eqProfileRepository: EQProfileRepository
 
     @Inject
-    lateinit var widgetManager: BlazifyWidgetManager
+    lateinit var widgetManager: RymusixWidgetManager
 
     @Inject
     lateinit var listenTogetherManager: app.riynk.rymusix.listentogether.ListenTogetherManager

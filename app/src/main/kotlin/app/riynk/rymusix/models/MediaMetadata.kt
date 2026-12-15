@@ -7,9 +7,9 @@
 package app.riynk.rymusix.models
 
 import androidx.compose.runtime.Immutable
-import com.rymusix.innertube.models.EpisodeItem
-import com.rymusix.innertube.models.SongItem
-import com.rymusix.innertube.models.WatchEndpoint.WatchEndpointMusicSupportedConfigs.WatchEndpointMusicConfig.Companion.MUSIC_VIDEO_TYPE_ATV
+import app.riynk.rymusix.innertube.models.EpisodeItem
+import app.riynk.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.models.WatchEndpoint.WatchEndpointMusicSupportedConfigs.WatchEndpointMusicConfig.Companion.MUSIC_VIDEO_TYPE_ATV
 import app.riynk.rymusix.db.entities.Song
 import app.riynk.rymusix.db.entities.SongEntity
 import app.riynk.rymusix.ui.utils.resize
@@ -88,8 +88,8 @@ data class MediaMetadata(
     fun toYTItem() = SongItem(
         id = id,
         title = title,
-        artists = artists.map { com.rymusix.innertube.models.Artist(name = it.name, id = it.id) },
-        album = album?.let { com.rymusix.innertube.models.Album(name = it.title, id = it.id) },
+        artists = artists.map { app.riynk.rymusix.innertube.models.Artist(name = it.name, id = it.id) },
+        album = album?.let { app.riynk.rymusix.innertube.models.Album(name = it.title, id = it.id) },
         duration = duration,
         musicVideoType = musicVideoType,
         thumbnail = thumbnailUrl ?: "",

@@ -10,8 +10,8 @@ import android.content.Context
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.PlaylistItem
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.PlaylistItem
 import app.riynk.rymusix.constants.PlaylistSongSortDescendingKey
 import app.riynk.rymusix.constants.PlaylistSongSortType
 import app.riynk.rymusix.constants.PlaylistSongSortTypeKey

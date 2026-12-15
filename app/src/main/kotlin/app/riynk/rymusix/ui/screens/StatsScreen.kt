@@ -62,9 +62,9 @@ import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.navigation.NavController
-import com.rymusix.innertube.models.Artist
-import com.rymusix.innertube.models.WatchEndpoint
-import com.rymusix.innertube.utils.parseCookieString
+import app.riynk.rymusix.innertube.models.Artist
+import app.riynk.rymusix.innertube.models.WatchEndpoint
+import app.riynk.rymusix.innertube.utils.parseCookieString
 import app.riynk.rymusix.LocalPlayerAwareWindowInsets
 import app.riynk.rymusix.LocalPlayerConnection
 import app.riynk.rymusix.R

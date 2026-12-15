@@ -14,9 +14,9 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.ArtistItem
-import com.rymusix.innertube.utils.completed
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.ArtistItem
+import app.riynk.rymusix.innertube.utils.completed
 import app.riynk.rymusix.constants.AlbumFilter
 import app.riynk.rymusix.constants.AlbumFilterKey
 import app.riynk.rymusix.constants.AlbumSortDescendingKey
@@ -466,11 +466,11 @@ constructor(
         .stateIn(viewModelScope, SharingStarted.Eagerly, emptyList())
 
     // SE "Episodes for Later" playlist fetched from YT Music (like AccountScreen)
-    private val _sePlaylist = MutableStateFlow<com.rymusix.innertube.models.PlaylistItem?>(null)
+    private val _sePlaylist = MutableStateFlow<app.riynk.rymusix.innertube.models.PlaylistItem?>(null)
     val sePlaylist = _sePlaylist.asStateFlow()
 
     // RDPN "New Episodes" playlist fetched from YouTube Music (real thumbnail + episode count)
-    private val _rdpnPlaylist = MutableStateFlow<com.rymusix.innertube.models.PlaylistItem?>(null)
+    private val _rdpnPlaylist = MutableStateFlow<app.riynk.rymusix.innertube.models.PlaylistItem?>(null)
     val rdpnPlaylist = _rdpnPlaylist.asStateFlow()
 
     // Podcast host channels fetched from YT Music library/podcast_channels
@@ -530,7 +530,7 @@ constructor(
     private suspend fun fetchSePlaylist() {
         YouTube.library("FEmusic_liked_playlists").completed().onSuccess {
             _sePlaylist.value = it.items
-                .filterIsInstance<com.rymusix.innertube.models.PlaylistItem>()
+                .filterIsInstance<app.riynk.rymusix.innertube.models.PlaylistItem>()
                 .find { it.id == "SE" }
         }.onFailure {
             timber.log.Timber.e(it, "[PODCAST] Failed to fetch SE playlist")

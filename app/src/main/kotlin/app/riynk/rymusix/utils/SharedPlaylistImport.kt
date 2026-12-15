@@ -5,7 +5,7 @@
 
 package app.riynk.rymusix.utils
 
-import com.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.YouTube
 import app.riynk.rymusix.db.MusicDatabase
 import app.riynk.rymusix.db.entities.PlaylistEntity
 import app.riynk.rymusix.models.toMediaMetadata

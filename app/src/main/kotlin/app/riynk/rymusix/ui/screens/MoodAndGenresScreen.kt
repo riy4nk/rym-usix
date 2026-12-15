@@ -90,7 +90,7 @@ fun MoodAndGenresScreen(
                 if (isGenres) {
                     moodAndGenres.items.withIndex()
                         .sortedWith(
-                            compareByDescending<IndexedValue<com.rymusix.innertube.pages.MoodAndGenres.Item>> { genreScores[it.value.title] ?: 0.0 }
+                            compareByDescending<IndexedValue<app.riynk.rymusix.innertube.pages.MoodAndGenres.Item>> { genreScores[it.value.title] ?: 0.0 }
                                 .thenBy { it.index },
                         ).map { it.value }
                 } else {

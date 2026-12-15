@@ -9,28 +9,28 @@ package app.riynk.rymusix.viewmodels
 import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.AlbumItem
-import com.rymusix.innertube.models.Artist
-import com.rymusix.innertube.models.ArtistItem
-import com.rymusix.innertube.models.PlaylistItem
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.AlbumItem
+import app.riynk.rymusix.innertube.models.Artist
+import app.riynk.rymusix.innertube.models.ArtistItem
+import app.riynk.rymusix.innertube.models.PlaylistItem
 import app.riynk.rymusix.constants.ContentCountryKey
 import app.riynk.rymusix.constants.SYSTEM_DEFAULT
 import app.riynk.rymusix.festival.festivalCountry
-import com.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.models.SongItem
 import app.riynk.rymusix.models.toMediaMetadata
 import app.riynk.rymusix.ui.screens.wrapped.WrappedConstants
 import app.riynk.rymusix.utils.mixQuickPicks
 import kotlinx.coroutines.flow.combine
-import com.rymusix.innertube.models.WatchEndpoint
-import com.rymusix.innertube.models.BrowseEndpoint
-import com.rymusix.innertube.models.YTItem
-import com.rymusix.innertube.models.filterExplicit
-import com.rymusix.innertube.models.filterVideoSongs
-import com.rymusix.innertube.models.filterYoutubeShorts
-import com.rymusix.innertube.pages.ExplorePage
-import com.rymusix.innertube.pages.HomePage
-import com.rymusix.innertube.utils.completed
+import app.riynk.rymusix.innertube.models.WatchEndpoint
+import app.riynk.rymusix.innertube.models.BrowseEndpoint
+import app.riynk.rymusix.innertube.models.YTItem
+import app.riynk.rymusix.innertube.models.filterExplicit
+import app.riynk.rymusix.innertube.models.filterVideoSongs
+import app.riynk.rymusix.innertube.models.filterYoutubeShorts
+import app.riynk.rymusix.innertube.pages.ExplorePage
+import app.riynk.rymusix.innertube.pages.HomePage
+import app.riynk.rymusix.innertube.utils.completed
 import app.riynk.rymusix.constants.HideExplicitKey
 import app.riynk.rymusix.constants.OfflineHomeCachedKey
 import app.riynk.rymusix.constants.OfflineHomeDeviceKey
@@ -192,7 +192,7 @@ class HomeViewModel @Inject constructor(
     private val previousHomePage = MutableStateFlow<HomePage?>(null)
 
     // Official API data for podcast sections
-    val savedPodcastShows = MutableStateFlow<List<com.rymusix.innertube.models.PodcastItem>>(emptyList())
+    val savedPodcastShows = MutableStateFlow<List<app.riynk.rymusix.innertube.models.PodcastItem>>(emptyList())
     val episodesForLater = MutableStateFlow<List<SongItem>>(emptyList())
 
     val allLocalItems = MutableStateFlow<List<LocalItem>>(emptyList())

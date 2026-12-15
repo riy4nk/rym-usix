@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.rymusix.innertube"
+    namespace = "app.riynk.rymusix.innertube"
     compileSdk = 37
 
     defaultConfig {

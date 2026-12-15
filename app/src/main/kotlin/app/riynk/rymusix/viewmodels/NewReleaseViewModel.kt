@@ -9,9 +9,9 @@ package app.riynk.rymusix.viewmodels
 import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.AlbumItem
-import com.rymusix.innertube.models.filterExplicit
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.AlbumItem
+import app.riynk.rymusix.innertube.models.filterExplicit
 import app.riynk.rymusix.constants.HideExplicitKey
 import app.riynk.rymusix.db.MusicDatabase
 import app.riynk.rymusix.utils.dataStore

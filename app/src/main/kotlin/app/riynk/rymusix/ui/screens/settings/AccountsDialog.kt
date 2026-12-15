@@ -46,8 +46,8 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import coil3.compose.AsyncImage
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.AccountChannel
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.AccountChannel
 import app.riynk.rymusix.R
 import app.riynk.rymusix.constants.AccountEmailKey
 import app.riynk.rymusix.constants.AccountNameKey

@@ -1,6 +1,6 @@
 package app.riynk.rymusix.utils
 
-import com.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.models.SongItem
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Test
@@ -113,7 +113,7 @@ class SpotifyImportTest {
         SongItem(
             id = id,
             title = title,
-            artists = listOfNotNull(artist?.let { com.rymusix.innertube.models.Artist(name = it, id = null) }),
+            artists = listOfNotNull(artist?.let { app.riynk.rymusix.innertube.models.Artist(name = it, id = null) }),
             duration = duration,
             thumbnail = "",
         )

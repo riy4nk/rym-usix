@@ -9,7 +9,7 @@ package app.riynk.rymusix.extensions
 import android.content.Context
 import android.net.ConnectivityManager
 import android.net.NetworkCapabilities
-import com.rymusix.innertube.utils.parseCookieString
+import app.riynk.rymusix.innertube.utils.parseCookieString
 import app.riynk.rymusix.constants.InnerTubeCookieKey
 import app.riynk.rymusix.constants.YtmSyncKey
 import app.riynk.rymusix.utils.dataStore

@@ -23,9 +23,9 @@ import coil3.memory.MemoryCache
 import coil3.request.CachePolicy
 import coil3.request.allowHardware
 import coil3.request.crossfade
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.ArtistConjunctions
-import com.rymusix.innertube.models.YouTubeLocale
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.ArtistConjunctions
+import app.riynk.rymusix.innertube.models.YouTubeLocale
 import com.rymusix.kugou.KuGou
 import app.riynk.rymusix.lyrics.JapaneseDictionary
 import com.rymusix.lastfm.LastFM
@@ -40,7 +40,7 @@ import app.riynk.rymusix.utils.YTPlayerUtils
 import app.riynk.rymusix.utils.cipher.CipherDeobfuscator
 import app.riynk.rymusix.utils.OfflineCovers
 import app.riynk.rymusix.utils.dataStore
-import com.rymusix.innertube.models.looksLikeArtistName
+import app.riynk.rymusix.innertube.models.looksLikeArtistName
 import app.riynk.rymusix.db.MusicDatabase
 import app.riynk.rymusix.utils.safeDataStoreEdit
 import app.riynk.rymusix.utils.settingsSnapshot

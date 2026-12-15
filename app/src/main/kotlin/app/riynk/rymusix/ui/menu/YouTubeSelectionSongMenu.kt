@@ -37,8 +37,8 @@ import androidx.core.net.toUri
 import androidx.media3.exoplayer.offline.Download
 import androidx.media3.exoplayer.offline.DownloadRequest
 import androidx.media3.exoplayer.offline.DownloadService
-import com.rymusix.innertube.YouTube
-import com.rymusix.innertube.models.SongItem
+import app.riynk.rymusix.innertube.YouTube
+import app.riynk.rymusix.innertube.models.SongItem
 import app.riynk.rymusix.LocalDatabase
 import app.riynk.rymusix.LocalDownloadUtil
 import app.riynk.rymusix.LocalPlayerConnection
