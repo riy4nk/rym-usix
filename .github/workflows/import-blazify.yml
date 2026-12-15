@@ -1,6 +1,8 @@
 name: Import Blazify ZIP to rymusix branch
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
     inputs:
       blazify_zip_url:
