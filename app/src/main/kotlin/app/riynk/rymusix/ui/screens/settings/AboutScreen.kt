@@ -73,7 +73,7 @@ private const val GITHUB_URL = "https://github.com/riy4nk"
 private const val PROJECT_URL = "https://github.com/riy4nk/rym-usix"
 private const val LICENSE_URL = "https://github.com/riy4nk/rym-usix/blob/main/LICENSE"
 private const val INSTAGRAM_URL = "https://www.instagram.com/riynkk_/"
-private const val GITHUB_AVATAR = "https://github.com/riy4nk.png?size=256"
+private const val INSTAGRAM_AVATAR = "https://unavatar.io/instagram/riynkk_"
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -157,10 +157,10 @@ fun AboutScreen(
                         val fallback = painterResource(R.drawable.person)
                         AsyncImage(
                             model = ImageRequest.Builder(LocalContext.current)
-                                .data(GITHUB_AVATAR)
+                                .data(INSTAGRAM_AVATAR)
                                 .crossfade(true)
                                 .build(),
-                            contentDescription = "Foto profil GitHub Riyank Azis",
+                            contentDescription = "Foto profil Instagram @riynkk_",
                             contentScale = ContentScale.Crop,
                             modifier = Modifier.fillMaxSize(),
                             placeholder = fallback,
