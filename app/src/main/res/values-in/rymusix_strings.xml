@@ -972,11 +972,11 @@
     <string name="update_up_to_date">Anda memakai versi terbaru</string>
     <string name="error_age_restricted">Lagu ini dibatasi usia, dan rymusix belum bisa memutar lagu yang dibatasi usia.</string>
     <string name="error_job_cancelled">Video ini tidak tersedia untuk diputar. Coba lagi atau lewati ke lagu berikutnya.</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="copy_details">Salin detail</string>
     <string name="add_to_playlist_top">Tambahkan lagu baru ke atas playlist</string>
     <string name="add_to_playlist_top_desc">Matikan untuk menambahkannya ke akhir</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="enable_landscape_scaling">Skala Lanskap</string>
     <string name="enable_landscape_scaling_desc">Skalakan UI dalam mode lanskap untuk layar yang lebih besar</string>
     <string name="dynamic_theme">Tema Dinamis</string>
@@ -1084,7 +1084,7 @@
     <string name="edit_tags_reset">Gunakan tag file</string>
     <string name="edit_tags_note">Hanya ditampilkan di rymusix. File-nya tidak diubah, jadi aplikasi lain tetap melihat tag aslinya.</string>
     <string name="local_music_permission">rymusix perlu izin untuk membaca file audio</string>
-    <string name="blaze_greeting_default_name">Pencinta Musik</string>
+    <string name="rymusix_greeting_default_name">Pencinta Musik</string>
     <string name="star_on_github">Beri bintang rymusix di GitHub</string>
     <string name="star_prompt_title">Suka memakai rymusix?</string>
     <string name="star_prompt_body">Aplikasi ini dibuat oleh satu orang dan dibagikan gratis, tanpa iklan dan tanpa pelacakan. Bintang di GitHub adalah cara utama orang lain menemukannya.</string>

@@ -912,11 +912,11 @@
     <string name="wizard_save_profiles">프로필 저장</string>
     <string name="error_age_restricted">이 노래는 연령 제한이 있으며, rym-usix는 아직 연령 제한 노래를 재생할 수 없습니다.</string>
     <string name="error_job_cancelled">이 동영상은 재생할 수 없습니다. 다시 시도하거나 다음 곡으로 넘어가세요.</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="copy_details">세부정보 복사</string>
     <string name="add_to_playlist_top">새 노래를 재생목록 맨 위에 추가</string>
     <string name="add_to_playlist_top_desc">끄면 맨 아래에 추가합니다</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="enable_landscape_scaling">가로 모드 크기 조정</string>
     <string name="enable_landscape_scaling_desc">큰 화면을 위해 가로 모드에서 UI 크기를 조정합니다</string>
     <string name="dynamic_theme">다이내믹 테마</string>
@@ -1084,7 +1084,7 @@
     <string name="edit_tags_reset">파일 태그 사용</string>
     <string name="edit_tags_note">rym-usix에서만 표시됩니다. 파일 자체는 바뀌지 않으므로 다른 앱에서는 원래 태그가 보입니다.</string>
     <string name="local_music_permission">rym-usix에 오디오 파일 읽기 권한이 필요합니다</string>
-    <string name="blaze_greeting_default_name">음악 애호가</string>
+    <string name="rymusix_greeting_default_name">음악 애호가</string>
     <string name="star_on_github">GitHub에서 rym-usix에 스타 주기</string>
     <string name="star_prompt_title">rymusix 잘 쓰고 계신가요?</string>
     <string name="star_prompt_body">한 사람이 만들어 무료로 배포하며, 광고도 추적도 없습니다. GitHub 스타는 다른 사람들이 이 앱을 찾는 주요 방법입니다.</string>

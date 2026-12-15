@@ -1048,12 +1048,12 @@
     <string name="listen_together_song_hint">เล่นพร้อมกันกับเพื่อน ๆ ในห้อง</string>
     <string name="error_age_restricted">เพลงนี้จำกัดอายุผู้ฟัง และ rymusix ยังเล่นเพลงที่จำกัดอายุไม่ได้</string>
     <string name="error_job_cancelled">วิดีโอนี้ไม่พร้อมให้เล่น ลองอีกครั้งหรือข้ามไปเพลงถัดไป</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="listen_together_host_not_allowed">เซิร์ฟเวอร์นี้ยังไม่อนุญาตให้ rymusix สร้างห้อง แต่คุณยังเข้าร่วมห้องที่คนอื่นสร้างไว้ได้</string>
     <string name="copy_details">คัดลอกรายละเอียด</string>
     <string name="add_to_playlist_top">เพิ่มเพลงใหม่ไว้ด้านบนสุดของเพลย์ลิสต์</string>
     <string name="add_to_playlist_top_desc">ปิดเพื่อเพิ่มไว้ท้ายสุดแทน</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="enable_landscape_scaling">ปรับขนาดในแนวนอน</string>
     <string name="enable_landscape_scaling_desc">ปรับขนาดหน้าจอแอปในโหมดแนวนอนสำหรับจอขนาดใหญ่</string>
     <string name="dynamic_theme">ธีมไดนามิก</string>
@@ -1182,7 +1182,7 @@
     <string name="edit_tags_reset">ใช้แท็กจากไฟล์</string>
     <string name="edit_tags_note">แสดงเฉพาะใน rymusix เท่านั้น ตัวไฟล์จะไม่ถูกแก้ไข แอปอื่นจึงยังเห็นแท็กเดิมของไฟล์</string>
     <string name="local_music_permission">rymusix ต้องได้รับสิทธิ์ในการอ่านไฟล์เสียง</string>
-    <string name="blaze_greeting_default_name">คนรักเสียงเพลง</string>
+    <string name="rymusix_greeting_default_name">คนรักเสียงเพลง</string>
     <string name="star_on_github">ติดดาว rymusix บน GitHub</string>
     <string name="star_prompt_title">ใช้ rymusix เป็นอย่างไรบ้าง?</string>
     <string name="star_prompt_body">แอปนี้สร้างโดยคนคนเดียวและแจกให้ใช้ฟรี ไม่มีโฆษณาและไม่มีการติดตามใด ๆ ดาวบน GitHub คือช่องทางหลักที่ทำให้คนอื่นค้นพบแอปนี้</string>

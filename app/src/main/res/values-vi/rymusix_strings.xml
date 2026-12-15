@@ -972,11 +972,11 @@
     <string name="update_up_to_date">Bạn đang dùng phiên bản mới nhất</string>
     <string name="error_age_restricted">Bài hát này bị giới hạn độ tuổi và rymusix chưa thể phát bài hát bị giới hạn độ tuổi.</string>
     <string name="error_job_cancelled">Video không phát được. Hãy thử lại hoặc chuyển sang bài tiếp theo.</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="copy_details">Sao chép chi tiết</string>
     <string name="add_to_playlist_top">Thêm bài hát mới lên đầu danh sách phát</string>
     <string name="add_to_playlist_top_desc">Tắt để thêm vào cuối danh sách</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="enable_landscape_scaling">Co giãn khi xoay ngang</string>
     <string name="enable_landscape_scaling_desc">Co giãn giao diện ở chế độ ngang cho màn hình lớn</string>
     <string name="dynamic_theme">Giao diện động</string>
@@ -1084,7 +1084,7 @@
     <string name="edit_tags_reset">Dùng thẻ của tệp</string>
     <string name="edit_tags_note">Chỉ hiển thị trong rymusix. Tệp gốc không bị thay đổi nên ứng dụng khác vẫn thấy thẻ ban đầu.</string>
     <string name="local_music_permission">rymusix cần quyền đọc tệp âm thanh</string>
-    <string name="blaze_greeting_default_name">Người yêu nhạc</string>
+    <string name="rymusix_greeting_default_name">Người yêu nhạc</string>
     <string name="star_on_github">Gắn sao cho rymusix trên GitHub</string>
     <string name="star_prompt_title">Bạn dùng rymusix thấy ổn chứ?</string>
     <string name="star_prompt_body">Ứng dụng do một người làm và phát hành miễn phí, không quảng cáo và không theo dõi gì cả. Một ngôi sao trên GitHub là cách chính để người khác tìm thấy nó.</string>

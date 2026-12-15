@@ -972,11 +972,11 @@
     <string name="update_up_to_date">你已在使用最新版本</string>
     <string name="error_age_restricted">这首歌有年龄限制，rymusix 目前还无法播放有年龄限制的歌曲。</string>
     <string name="error_job_cancelled">该视频无法播放。请重试或跳到下一首。</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="copy_details">复制详情</string>
     <string name="add_to_playlist_top">将新歌曲添加到歌单顶部</string>
     <string name="add_to_playlist_top_desc">关闭后会添加到末尾</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="enable_landscape_scaling">横屏缩放</string>
     <string name="enable_landscape_scaling_desc">在横屏模式下为大屏幕缩放界面</string>
     <string name="dynamic_theme">动态主题</string>
@@ -1084,7 +1084,7 @@
     <string name="edit_tags_reset">使用文件标签</string>
     <string name="edit_tags_note">仅在 rymusix 中显示。文件本身不会被修改，其他应用仍会看到原来的标签。</string>
     <string name="local_music_permission">rymusix 需要读取音频文件的权限</string>
-    <string name="blaze_greeting_default_name">音乐爱好者</string>
+    <string name="rymusix_greeting_default_name">音乐爱好者</string>
     <string name="star_on_github">在 GitHub 上为 rymusix 点星</string>
     <string name="star_prompt_title">rymusix 用得还顺手吗？</string>
     <string name="star_prompt_body">它由一个人开发并免费提供，没有广告，也不追踪任何东西。GitHub 上的一颗星几乎是别人发现它的主要方式。</string>

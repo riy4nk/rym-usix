@@ -993,11 +993,11 @@
     <string name="update_up_to_date">У вас последняя версия</string>
     <string name="error_age_restricted">У этой песни возрастное ограничение, а rymusix пока не умеет воспроизводить такие песни.</string>
     <string name="error_job_cancelled">Видео недоступно для воспроизведения. Попробуйте ещё раз или переключитесь на следующую песню.</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="copy_details">Скопировать подробности</string>
     <string name="add_to_playlist_top">Добавлять новые песни в начало плейлистов</string>
     <string name="add_to_playlist_top_desc">Отключите, чтобы добавлять их в конец</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="enable_landscape_scaling">Масштаб в горизонтальном режиме</string>
     <string name="enable_landscape_scaling_desc">Масштабировать интерфейс в горизонтальной ориентации для больших экранов</string>
     <string name="dynamic_theme">Динамическая тема</string>
@@ -1108,7 +1108,7 @@
     <string name="edit_tags_reset">Взять теги из файла</string>
     <string name="edit_tags_note">Меняется только в rymusix. Сам файл не трогается, поэтому другие приложения видят исходные теги.</string>
     <string name="local_music_permission">rymusix нужно разрешение на чтение аудиофайлов</string>
-    <string name="blaze_greeting_default_name">Меломан</string>
+    <string name="rymusix_greeting_default_name">Меломан</string>
     <string name="star_on_github">Поставить звезду rymusix на GitHub</string>
     <string name="star_prompt_title">Нравится rymusix?</string>
     <string name="star_prompt_body">Его делает один человек и раздаёт бесплатно, без рекламы и без слежки. Звезда на GitHub — почти единственный способ, которым другие его находят.</string>

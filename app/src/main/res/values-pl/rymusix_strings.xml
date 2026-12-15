@@ -1014,13 +1014,13 @@
     <string name="wizard_save_profiles">Zapisz profile</string>
     <string name="error_age_restricted">Ten utwór ma ograniczenie wiekowe, a rymusix nie może jeszcze odtwarzać takich utworów.</string>
     <string name="error_job_cancelled">Ten film nie jest dostępny do odtworzenia. Spróbuj ponownie lub przejdź do następnego utworu.</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="listen_together_host_not_allowed">Ten serwer nie pozwala jeszcze rymusix tworzyć pokoi. Nadal możesz dołączyć do pokoju utworzonego przez kogoś innego.</string>
     <string name="copy_details">Kopiuj szczegóły</string>
     <string name="add_to_playlist_top">Dodawaj nowe utwory na początek playlist</string>
     <string name="add_to_playlist_top_desc">Wyłącz, aby dodawać je na koniec</string>
     <string name="ai_system_prompt_placeholder">Użyj {lineCount} jako symbolu zastępczego liczby linii do przetłumaczenia</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="enable_landscape_scaling">Skalowanie w poziomie</string>
     <string name="enable_landscape_scaling_desc">Skaluj interfejs w trybie poziomym na większych ekranach</string>
     <string name="dynamic_theme">Dynamiczny motyw</string>
@@ -1209,7 +1209,7 @@
     <string name="edit_tags_reset">Użyj tagów pliku</string>
     <string name="edit_tags_note">Widoczne tylko w rymusix. Sam plik pozostaje bez zmian, więc inne aplikacje nadal widzą oryginalne tagi.</string>
     <string name="local_music_permission">rymusix potrzebuje uprawnienia do odczytu plików audio</string>
-    <string name="blaze_greeting_default_name">Melomanie</string>
+    <string name="rymusix_greeting_default_name">Melomanie</string>
     <string name="star_on_github">Daj gwiazdkę rymusix na GitHub</string>
     <string name="star_prompt_title">Jak Ci się podoba rymusix?</string>
     <string name="star_prompt_body">Tworzy ją jedna osoba i rozdaje za darmo, bez reklam i śledzenia. Gwiazdka na GitHub to główny sposób, w jaki inni ją znajdują.</string>

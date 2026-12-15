@@ -979,11 +979,11 @@
     <string name="update_up_to_date">En son sürümü kullanıyorsunuz</string>
     <string name="error_age_restricted">Bu şarkıda yaş sınırlaması var ve rymusix henüz yaş sınırlamalı şarkıları çalamıyor.</string>
     <string name="error_job_cancelled">Video oynatılamıyor. Tekrar deneyin veya sonraki şarkıya geçin.</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="copy_details">Ayrıntıları kopyala</string>
     <string name="add_to_playlist_top">Yeni şarkıları çalma listelerinin başına ekle</string>
     <string name="add_to_playlist_top_desc">Sona eklemek için kapatın</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="enable_landscape_scaling">Yatay Ölçekleme</string>
     <string name="enable_landscape_scaling_desc">Büyük ekranlar için yatay modda arayüzü ölçekle</string>
     <string name="dynamic_theme">Dinamik Tema</string>
@@ -1092,7 +1092,7 @@
     <string name="edit_tags_reset">Dosya etiketlerini kullan</string>
     <string name="edit_tags_note">Yalnızca rymusix\'da gösterilir. Dosyanın kendisine dokunulmaz, bu yüzden diğer uygulamalar özgün etiketleri görmeye devam eder.</string>
     <string name="local_music_permission">rymusix\'ın ses dosyalarını okuma iznine ihtiyacı var</string>
-    <string name="blaze_greeting_default_name">Müzik Sever</string>
+    <string name="rymusix_greeting_default_name">Müzik Sever</string>
     <string name="star_on_github">GitHub\'da rymusix\'a yıldız ver</string>
     <string name="star_prompt_title">rymusix\'dan memnun musunuz?</string>
     <string name="star_prompt_body">Tek bir kişi tarafından yapılıp ücretsiz dağıtılıyor; reklam yok, hiçbir şey takip edilmiyor. GitHub\'daki bir yıldız, başkalarının onu bulmasının başlıca yolu.</string>

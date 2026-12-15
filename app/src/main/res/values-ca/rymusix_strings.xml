@@ -960,7 +960,7 @@
     <string name="your_daily_discover">El teu descobriment diari</string>
     <string name="error_age_restricted">Aquesta cançó té restricció d\'edat i rymusix encara no pot reproduir cançons amb restricció d\'edat.</string>
     <string name="error_job_cancelled">El vídeo no està disponible per reproduir. Torna-ho a provar o passa a la cançó següent.</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="listen_together_host_not_allowed">Aquest servidor encara no permet que rymusix creï sales. Encara pots unir-te a una sala creada per algú altre.</string>
     <string name="copy_all_lyrics">Copia tota la lletra</string>
     <string name="change">Canvia</string>
@@ -1006,7 +1006,7 @@
     <string name="ai_system_prompt_placeholder">Fes servir {lineCount} com a marcador per al nombre de línies a traduir</string>
     <string name="ai_system_prompt_default">Per defecte</string>
     <string name="ai_system_prompt_reset">Restableix el valor per defecte</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="enable_landscape_scaling">Escalat en horitzontal</string>
     <string name="enable_landscape_scaling_desc">Escala la interfície en mode horitzontal per a pantalles grans</string>
     <string name="dynamic_theme">Tema dinàmic</string>
@@ -1223,7 +1223,7 @@
     <string name="edit_tags_reset">Fes servir les etiquetes del fitxer</string>
     <string name="edit_tags_note">Només es mostra a rymusix. El fitxer no es modifica, així que les altres aplicacions continuen veient-ne les etiquetes originals.</string>
     <string name="local_music_permission">rymusix necessita permís per llegir fitxers d\'àudio</string>
-    <string name="blaze_greeting_default_name">Melòman</string>
+    <string name="rymusix_greeting_default_name">Melòman</string>
     <string name="star_on_github">Posa una estrella a rymusix a GitHub</string>
     <string name="star_prompt_title">T\'agrada rymusix?</string>
     <string name="star_prompt_body">El fa una sola persona i és gratuït, sense anuncis ni seguiment. Una estrella a GitHub és la principal manera com altres persones el troben.</string>

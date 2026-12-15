@@ -27,7 +27,7 @@ internal fun TogetherDemo(
 ) {
     val group = painterResource(R.drawable.group)
     val measurer = rememberTextMeasurer()
-    val title = stringResource(R.string.blaze_together)
+    val title = stringResource(R.string.rymusix_together)
     val codeLabel = stringResource(R.string.room_code)
     val usersLabel = stringResource(R.string.connected_users)
     DemoCanvas(loopMs = 5200, stillAt = 0.70f, playing = playing, modifier = modifier) { t, c ->

@@ -938,11 +938,11 @@
     <string name="update_up_to_date">Você está na versão mais recente</string>
     <string name="error_age_restricted">Esta música tem restrição de idade, e o rymusix ainda não consegue tocar músicas com restrição de idade.</string>
     <string name="error_job_cancelled">O vídeo não está disponível para reprodução. Tente de novo ou pule para a próxima música.</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="copy_details">Copiar detalhes</string>
     <string name="add_to_playlist_top">Adicionar músicas novas no topo das playlists</string>
     <string name="add_to_playlist_top_desc">Desative para adicioná-las ao final</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="enable_landscape_scaling">Escala no modo paisagem</string>
     <string name="enable_landscape_scaling_desc">Ajusta a interface no modo paisagem para telas maiores</string>
     <string name="dynamic_theme">Tema dinâmico</string>
@@ -1100,7 +1100,7 @@
     <string name="edit_tags_reset">Usar as tags do arquivo</string>
     <string name="edit_tags_note">Mostrado só no rymusix. O arquivo não é alterado, então outros apps continuam vendo as tags originais.</string>
     <string name="local_music_permission">O rymusix precisa de permissão para ler arquivos de áudio</string>
-    <string name="blaze_greeting_default_name">Amante da música</string>
+    <string name="rymusix_greeting_default_name">Amante da música</string>
     <string name="star_on_github">Dê uma estrela ao rymusix no GitHub</string>
     <string name="star_prompt_title">Curtindo o rymusix?</string>
     <string name="star_prompt_body">Ele é feito por uma só pessoa e distribuído de graça, sem anúncios e sem rastrear nada. Uma estrela no GitHub é quase a única forma de outras pessoas o encontrarem.</string>

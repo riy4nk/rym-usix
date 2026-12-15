@@ -1005,12 +1005,12 @@
     <string name="listen_together_song_hint">একটি রুমে বন্ধুদের সাথে একসাথে চালান</string>
     <string name="error_age_restricted">এই গানটি বয়স-সীমাবদ্ধ, আর rymusix এখনো বয়স-সীমাবদ্ধ গান চালাতে পারে না।</string>
     <string name="error_job_cancelled">ভিডিওটি চালানোর জন্য উপলব্ধ নয়। আবার চেষ্টা করুন বা পরের গানে যান।</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="listen_together_host_not_allowed">এই সার্ভার এখনো rymusix-কে রুম হোস্ট করতে দেয় না। তবে অন্য কারো তৈরি রুমে আপনি যোগ দিতে পারেন।</string>
     <string name="copy_details">বিস্তারিত কপি করুন</string>
     <string name="add_to_playlist_top">নতুন গান প্লেলিস্টের শুরুতে যোগ করুন</string>
     <string name="add_to_playlist_top_desc">বন্ধ করলে গানগুলো শেষে যোগ হবে</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="enable_landscape_scaling">ল্যান্ডস্কেপ স্কেলিং</string>
     <string name="enable_landscape_scaling_desc">বড় স্ক্রিনের জন্য ল্যান্ডস্কেপ মোডে UI স্কেল করুন</string>
     <string name="dynamic_theme">ডায়নামিক থিম</string>
@@ -1191,7 +1191,7 @@
     <string name="edit_tags_reset">ফাইলের ট্যাগ ব্যবহার করুন</string>
     <string name="edit_tags_note">শুধু rymusix-তে দেখানো হয়। ফাইলটি নিজে অপরিবর্তিত থাকে, তাই অন্য অ্যাপগুলো এর আসল ট্যাগই দেখবে।</string>
     <string name="local_music_permission">অডিও ফাইল পড়ার জন্য rymusix-এর অনুমতি দরকার</string>
-    <string name="blaze_greeting_default_name">সংগীতপ্রেমী</string>
+    <string name="rymusix_greeting_default_name">সংগীতপ্রেমী</string>
     <string name="star_on_github">GitHub-এ rymusix-কে স্টার দিন</string>
     <string name="star_prompt_title">rymusix কেমন লাগছে?</string>
     <string name="star_prompt_body">এটি একজন মানুষের তৈরি এবং বিনামূল্যে দেওয়া, কোনো বিজ্ঞাপন নেই, কিছুই ট্র্যাক করা হয় না। GitHub-এ একটি স্টারই মূলত অন্যদের এটি খুঁজে পাওয়ার উপায়।</string>

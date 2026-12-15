@@ -907,7 +907,7 @@
     <string name="your_daily_discover">اكتشافك اليومي</string>
     <string name="error_age_restricted">هذه الأغنية مقيّدة بالعمر، ولا يستطيع rymusix بعدُ تشغيل الأغاني المقيّدة بالعمر.</string>
     <string name="error_job_cancelled">الفيديو غير متاح للتشغيل. حاول مرة أخرى أو انتقل إلى الأغنية التالية.</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="copy_all_lyrics">نسخ كل الكلمات</string>
     <string name="change">تغيير</string>
     <string name="copy_details">نسخ التفاصيل</string>
@@ -919,7 +919,7 @@
     <string name="ai_system_prompt_placeholder">استخدم {lineCount} مكانًا لعدد الأسطر المراد ترجمتها</string>
     <string name="ai_system_prompt_default">افتراضي</string>
     <string name="ai_system_prompt_reset">إعادة إلى الافتراضي</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="enable_landscape_scaling">التحجيم في الوضع الأفقي</string>
     <string name="enable_landscape_scaling_desc">تحجيم الواجهة في الوضع الأفقي للشاشات الكبيرة</string>
     <string name="dynamic_theme">مظهر ديناميكي</string>
@@ -1122,7 +1122,7 @@
     <string name="edit_tags_reset">استخدام وسوم الملف</string>
     <string name="edit_tags_note">يظهر في rymusix فقط. لا يُعدَّل الملف نفسه، لذا تواصل التطبيقات الأخرى رؤية وسومه الأصلية.</string>
     <string name="local_music_permission">يحتاج rymusix إلى إذن قراءة الملفات الصوتية</string>
-    <string name="blaze_greeting_default_name">محب الموسيقى</string>
+    <string name="rymusix_greeting_default_name">محب الموسيقى</string>
     <string name="star_on_github">امنح rymusix نجمة على GitHub</string>
     <string name="star_prompt_title">هل أعجبك rymusix؟</string>
     <string name="star_prompt_body">يصنعه شخص واحد ويقدّمه مجانًا، بلا إعلانات وبلا تتبّع. النجمة على GitHub هي الطريقة الأساسية التي يجده بها الآخرون.</string>

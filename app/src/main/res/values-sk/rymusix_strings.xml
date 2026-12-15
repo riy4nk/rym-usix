@@ -681,7 +681,7 @@
     <string name="widget_recognizer_channel_desc">Zobrazí upozornenie počas rozpoznávania skladby z miniaplikácie</string>
     <string name="widget_recognizer_notification_text">Nahráva sa zvuk na rozpoznanie skladby…</string>
     <string name="together">rym-usix Together</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="listen_together">rym-usix Together</string>
     <string name="listen_together_server_url">URL servera</string>
     <string name="listen_together_choose_server">Vybrať server</string>
@@ -857,7 +857,7 @@
     <string name="crash_close">Zatvoriť</string>
     <string name="crash_no_log">Nie je dostupný žiadny záznam o páde</string>
     <string name="palette_dynamic">Dynamická</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="palette_crimson">Karmínová</string>
     <string name="palette_rose">Ružová</string>
     <string name="palette_purple">Fialová</string>
@@ -1217,7 +1217,7 @@
     <string name="edit_tags_reset">Použiť značky zo súboru</string>
     <string name="edit_tags_note">Zobrazuje sa iba v rymusix. Samotný súbor zostane nezmenený, takže ostatné aplikácie stále vidia jeho pôvodné značky.</string>
     <string name="local_music_permission">rymusix potrebuje povolenie na čítanie zvukových súborov</string>
-    <string name="blaze_greeting_default_name">Milovník hudby</string>
+    <string name="rymusix_greeting_default_name">Milovník hudby</string>
     <string name="star_on_github">Dajte rymusix hviezdičku na GitHube</string>
     <string name="star_prompt_title">Darí sa vám s rymusix?</string>
     <string name="star_prompt_body">Vytvára ho jeden človek a rozdáva ho zadarmo, bez reklám a bez sledovania. Hviezdička na GitHube je hlavný spôsob, ako ho nájdu ďalší ľudia.</string>

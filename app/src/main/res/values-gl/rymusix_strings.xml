@@ -1049,7 +1049,7 @@
     <string name="listen_together_song_hint">Reproduce á vez cos amigos nunha sala</string>
     <string name="error_age_restricted">Esta canción ten restrición de idade e rymusix aínda non pode reproducir cancións con restrición de idade.</string>
     <string name="error_job_cancelled">O vídeo non está dispoñible para reprodución. Téntao de novo ou salta á seguinte canción.</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="listen_together_host_not_allowed">Este servidor aínda non permite que rymusix cree salas. Podes unirte igualmente a unha sala creada por outra persoa.</string>
     <string name="copy_details">Copiar detalles</string>
     <string name="add_to_playlist_top">Engadir as cancións novas ao principio das listas</string>
@@ -1087,7 +1087,7 @@
     <string name="together_qr">Código QR</string>
     <string name="together_scan_to_join">Escanea para unirte</string>
     <string name="together_scan_desc">Apunta a cámara dun teléfono a este código para abrir a invitación.</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="enable_landscape_scaling">Escalado en horizontal</string>
     <string name="enable_landscape_scaling_desc">Escalar a interface en modo horizontal para pantallas grandes</string>
     <string name="dynamic_theme">Tema dinámico</string>
@@ -1213,7 +1213,7 @@
     <string name="edit_tags_reset">Usar as etiquetas do ficheiro</string>
     <string name="edit_tags_note">Só se amosa en rymusix. O ficheiro non se modifica, así que outras aplicacións seguen vendo as súas etiquetas orixinais.</string>
     <string name="local_music_permission">rymusix precisa permiso para ler ficheiros de audio</string>
-    <string name="blaze_greeting_default_name">Amante da música</string>
+    <string name="rymusix_greeting_default_name">Amante da música</string>
     <string name="star_on_github">Dálle unha estrela a rymusix en GitHub</string>
     <string name="star_prompt_title">Que tal con rymusix?</string>
     <string name="star_prompt_body">Faino unha soa persoa e é gratuíto, sen anuncios e sen rastrexo. Unha estrela en GitHub é a principal forma en que outras persoas o descobren.</string>

@@ -598,7 +598,7 @@
     <string name="widget_recognizer_channel_desc">विजेट से गाना पहचानते समय सूचना दिखाता है</string>
     <string name="widget_recognizer_notification_text">गाना पहचानने के लिए आवाज़ रिकॉर्ड हो रही है…</string>
     <string name="together">rym-usix Together</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="listen_together">rym-usix Together</string>
     <string name="listen_together_server_url">सर्वर URL</string>
     <string name="listen_together_choose_server">सर्वर चुनें</string>
@@ -740,7 +740,7 @@
     <string name="crash_close">बंद करें</string>
     <string name="crash_no_log">कोई क्रैश लॉग उपलब्ध नहीं</string>
     <string name="palette_dynamic">डायनैमिक</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="palette_crimson">गहरा लाल</string>
     <string name="palette_rose">गुलाबी</string>
     <string name="palette_purple">बैंगनी</string>
@@ -1092,7 +1092,7 @@
     <string name="edit_tags_reset">फ़ाइल के टैग इस्तेमाल करें</string>
     <string name="edit_tags_note">यह सिर्फ़ rymusix में दिखेगा। फ़ाइल नहीं बदली जाती, इसलिए दूसरे ऐप्स में उसके असली टैग ही दिखेंगे।</string>
     <string name="local_music_permission">rymusix को ऑडियो फ़ाइलें पढ़ने की अनुमति चाहिए</string>
-    <string name="blaze_greeting_default_name">संगीत प्रेमी</string>
+    <string name="rymusix_greeting_default_name">संगीत प्रेमी</string>
     <string name="star_on_github">GitHub पर rymusix को स्टार दें</string>
     <string name="star_prompt_title">rymusix पसंद आ रहा है?</string>
     <string name="star_prompt_body">इसे एक ही व्यक्ति बनाता है और मुफ़्त में देता है, बिना विज्ञापन और बिना किसी ट्रैकिंग के। GitHub पर एक स्टार ही वह मुख्य तरीका है जिससे दूसरे लोग इसे ढूँढ पाते हैं।</string>

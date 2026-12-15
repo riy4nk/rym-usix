@@ -1064,12 +1064,12 @@
     <string name="listen_together_song_hint">Redă sincronizat cu prietenii într-o cameră</string>
     <string name="error_age_restricted">Această melodie are restricții de vârstă, iar rymusix nu poate reda încă melodii cu restricții de vârstă.</string>
     <string name="error_job_cancelled">Videoclipul nu este disponibil pentru redare. Încearcă din nou sau treci la următoarea melodie.</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="listen_together_host_not_allowed">Acest server nu permite încă rymusix să găzduiască camere. Poți totuși să te alături unei camere create de altcineva.</string>
     <string name="copy_details">Copiază detaliile</string>
     <string name="add_to_playlist_top">Adaugă melodiile noi la începutul playlisturilor</string>
     <string name="add_to_playlist_top_desc">Dezactivează pentru a le adăuga la final</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="enable_landscape_scaling">Scalare în modul peisaj</string>
     <string name="enable_landscape_scaling_desc">Scalează interfața în modul peisaj pentru ecrane mai mari</string>
     <string name="dynamic_theme">Temă dinamică</string>
@@ -1200,7 +1200,7 @@
     <string name="edit_tags_reset">Folosește etichetele fișierului</string>
     <string name="edit_tags_note">Afișat doar în rymusix. Fișierul în sine rămâne neschimbat, așa că alte aplicații îi văd în continuare etichetele originale.</string>
     <string name="local_music_permission">rymusix are nevoie de permisiunea de a citi fișierele audio</string>
-    <string name="blaze_greeting_default_name">Iubitor de muzică</string>
+    <string name="rymusix_greeting_default_name">Iubitor de muzică</string>
     <string name="star_on_github">Dă o stea pentru rymusix pe GitHub</string>
     <string name="star_prompt_title">Îți place rymusix?</string>
     <string name="star_prompt_body">Este făcut de o singură persoană și oferit gratuit, fără reclame și fără urmărire. O stea pe GitHub este principalul mod prin care alții îl descoperă.</string>

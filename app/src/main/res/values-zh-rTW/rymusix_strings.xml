@@ -923,11 +923,11 @@
     <string name="audio_track_playback_params_description">使用 Android 的 AudioTrack 調整速度和音高，而非軟體處理。對極端的音高值更可靠</string>
     <string name="error_age_restricted">這首歌有年齡限制，rymusix 目前還無法播放有年齡限制的歌曲。</string>
     <string name="error_job_cancelled">此影片無法播放。請重試或跳到下一首。</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="copy_details">複製詳細資料</string>
     <string name="add_to_playlist_top">將新歌曲加到播放清單頂端</string>
     <string name="add_to_playlist_top_desc">關閉後會加到結尾</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="enable_landscape_scaling">橫向縮放</string>
     <string name="enable_landscape_scaling_desc">在橫向模式下為大螢幕縮放介面</string>
     <string name="dynamic_theme">動態主題</string>
@@ -1084,7 +1084,7 @@
     <string name="edit_tags_reset">使用檔案標籤</string>
     <string name="edit_tags_note">只在 rymusix 中顯示。檔案本身不會被修改，其他應用程式仍會看到原本的標籤。</string>
     <string name="local_music_permission">rymusix 需要讀取音訊檔案的權限</string>
-    <string name="blaze_greeting_default_name">音樂愛好者</string>
+    <string name="rymusix_greeting_default_name">音樂愛好者</string>
     <string name="star_on_github">在 GitHub 上為 rymusix 加星號</string>
     <string name="star_prompt_title">rymusix 用得還順手嗎？</string>
     <string name="star_prompt_body">它由一個人開發並免費提供，沒有廣告，也不追蹤任何資料。GitHub 上的一顆星幾乎是別人找到它的主要方式。</string>

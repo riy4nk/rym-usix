@@ -894,13 +894,13 @@
     <string name="wizard_save_profiles">שמור פרופילים</string>
     <string name="error_age_restricted">השיר הזה מוגבל לפי גיל, ו-rymusix עדיין לא יכולה לנגן שירים מוגבלי גיל.</string>
     <string name="error_job_cancelled">הסרטון אינו זמין לניגון. נסה שוב או דלג לשיר הבא.</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="listen_together_host_not_allowed">השרת הזה עדיין לא מאפשר ל-rymusix לארח חדרים. עדיין אפשר להצטרף לחדר שמישהו אחר יצר.</string>
     <string name="copy_details">העתק פרטים</string>
     <string name="add_to_playlist_top">הוסף שירים חדשים לראש הפלייליסטים</string>
     <string name="add_to_playlist_top_desc">כבה כדי להוסיף אותם לסוף במקום</string>
     <string name="ai_deepl_formality">רמת רשמיות</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="enable_landscape_scaling">התאמת גודל לרוחב</string>
     <string name="enable_landscape_scaling_desc">שנה את קנה המידה של הממשק במצב רוחב למסכים גדולים</string>
     <string name="dynamic_theme">עיצוב דינמי</string>
@@ -1200,7 +1200,7 @@
     <string name="edit_tags_reset">השתמש בתגיות הקובץ</string>
     <string name="edit_tags_note">מוצג רק ב-rymusix. הקובץ עצמו לא משתנה, כך שאפליקציות אחרות עדיין רואות את התגיות המקוריות שלו.</string>
     <string name="local_music_permission">rymusix צריכה הרשאה לקרוא קובצי שמע</string>
-    <string name="blaze_greeting_default_name">חובב מוזיקה</string>
+    <string name="rymusix_greeting_default_name">חובב מוזיקה</string>
     <string name="star_on_github">תן כוכב ל-rymusix ב-GitHub</string>
     <string name="star_prompt_title">נהנה מ-rymusix?</string>
     <string name="star_prompt_body">היא נוצרה על ידי אדם אחד ומחולקת בחינם, בלי פרסומות ובלי מעקב. כוכב ב-GitHub הוא הדרך העיקרית שבה אחרים מוצאים אותה.</string>

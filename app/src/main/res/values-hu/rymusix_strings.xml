@@ -1008,12 +1008,12 @@
     <string name="listen_together_song_hint">Lejátszás a barátokkal egy szobában, összehangolva</string>
     <string name="error_age_restricted">Ez a dal korhatáros, és a rymusix egyelőre nem tud korhatáros dalokat lejátszani.</string>
     <string name="error_job_cancelled">A videó nem játszható le. Próbáld újra, vagy ugorj a következő dalra.</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="listen_together_host_not_allowed">Ez a szerver még nem engedi, hogy a rymusix szobát hozzon létre. Más által létrehozott szobához viszont csatlakozhatsz.</string>
     <string name="copy_details">Részletek másolása</string>
     <string name="add_to_playlist_top">Új dalok hozzáadása a lejátszási listák elejére</string>
     <string name="add_to_playlist_top_desc">Kapcsold ki, ha inkább a végére kerüljenek</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="enable_landscape_scaling">Fekvő méretezés</string>
     <string name="enable_landscape_scaling_desc">A felület méretezése fekvő módban nagyobb képernyőkhöz</string>
     <string name="dynamic_theme">Dinamikus téma</string>
@@ -1191,7 +1191,7 @@
     <string name="edit_tags_reset">Fájlcímkék használata</string>
     <string name="edit_tags_note">Csak a rym-usixban jelenik meg. Maga a fájl változatlan marad, így más alkalmazások továbbra is az eredeti címkéit látják.</string>
     <string name="local_music_permission">A rym-usixnak engedély kell a hangfájlok olvasásához</string>
-    <string name="blaze_greeting_default_name">Zenerajongó</string>
+    <string name="rymusix_greeting_default_name">Zenerajongó</string>
     <string name="star_on_github">Adj csillagot a rym-usixnak a GitHubon</string>
     <string name="star_prompt_title">Tetszik a rymusix?</string>
     <string name="star_prompt_body">Egyetlen ember készíti, és ingyen adja, reklámok és követés nélkül. Mások leginkább a GitHubon kapott csillagok révén találnak rá.</string>

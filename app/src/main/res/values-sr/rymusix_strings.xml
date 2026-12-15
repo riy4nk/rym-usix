@@ -651,7 +651,7 @@
     <string name="widget_recognizer_channel_desc">Приказује обавештење док се песма препознаје из виџета</string>
     <string name="widget_recognizer_notification_text">Снимам звук да препознам песму…</string>
     <string name="together">rym-usix Together</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="listen_together">rym-usix Together</string>
     <string name="listen_together_server_url">URL сервера</string>
     <string name="listen_together_choose_server">Изабери сервер</string>
@@ -827,7 +827,7 @@
     <string name="crash_close">Затвори</string>
     <string name="crash_no_log">Нема доступног записа о паду</string>
     <string name="palette_dynamic">Динамичка</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="palette_crimson">Гримизна</string>
     <string name="palette_rose">Ружичаста</string>
     <string name="palette_purple">Љубичаста</string>
@@ -1188,7 +1188,7 @@
     <string name="edit_tags_reset">Користи ознаке из датотеке</string>
     <string name="edit_tags_note">Приказује се само у rymusix-у. Сама датотека остаје нетакнута, па друге апликације и даље виде њене оригиналне ознаке.</string>
     <string name="local_music_permission">rymusix-у је потребна дозвола за читање аудио датотека</string>
-    <string name="blaze_greeting_default_name">Љубитељу музике</string>
+    <string name="rymusix_greeting_default_name">Љубитељу музике</string>
     <string name="star_on_github">Дај rymusix-у звездицу на GitHub-у</string>
     <string name="star_prompt_title">Како ти иде са rymusix-ом?</string>
     <string name="star_prompt_body">Прави га једна особа и даје бесплатно, без реклама и без праћења. Звездица на GitHub-у је главни начин на који га други проналазе.</string>

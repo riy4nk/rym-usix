@@ -1336,7 +1336,7 @@ fun HomeScreen(
             ) {
                 // rymusix header: account | logo + wordmark | settings,
                 // greeting card with overflowing hero image, and search bar
-                item(key = "blaze_header") {
+                item(key = "rymusix_header") {
                     val speedDialTitle = stringResource(R.string.speed_dial)
                     val forYouTitle = stringResource(R.string.home_for_you)
                     // Each button shows the cover of the song it starts with; the view
@@ -1348,7 +1348,7 @@ fun HomeScreen(
                         // Asked for by a user: greet the person, not "Music Lover",
                         // once we actually know who they are.
                         userName = accountName.trim().takeIf { it.isNotEmpty() && isLoggedIn }
-                            ?: stringResource(R.string.blaze_greeting_default_name),
+                            ?: stringResource(R.string.rymusix_greeting_default_name),
                         // Profile: the account sheet either way. Signed out, it
                         // is not an empty screen — it offers signing in, but also
                         // the token route, rym-usix Together, integrations and

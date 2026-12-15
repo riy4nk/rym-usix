@@ -986,11 +986,11 @@
     <string name="update_up_to_date">Vous avez la dernière version</string>
     <string name="error_age_restricted">Ce titre est soumis à une limite d\'âge, et rymusix ne peut pas encore lire ce type de titre.</string>
     <string name="error_job_cancelled">La vidéo n\'est pas disponible à la lecture. Réessayez ou passez au titre suivant.</string>
-    <string name="blaze_together">rym-usix Ensemble</string>
+    <string name="rymusix_together">rym-usix Ensemble</string>
     <string name="copy_details">Copier les détails</string>
     <string name="add_to_playlist_top">Ajouter les nouveaux titres en haut des playlists</string>
     <string name="add_to_playlist_top_desc">Désactivez pour les ajouter à la fin</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="enable_landscape_scaling">Mise à l\'échelle en paysage</string>
     <string name="enable_landscape_scaling_desc">Adapter l\'interface en mode paysage pour les grands écrans</string>
     <string name="dynamic_theme">Thème dynamique</string>
@@ -1100,7 +1100,7 @@
     <string name="edit_tags_reset">Utiliser les tags du fichier</string>
     <string name="edit_tags_note">Affiché uniquement dans rymusix. Le fichier n\'est pas modifié, les autres applications voient donc toujours ses tags d\'origine.</string>
     <string name="local_music_permission">rymusix a besoin de l\'autorisation de lire les fichiers audio</string>
-    <string name="blaze_greeting_default_name">Mélomane</string>
+    <string name="rymusix_greeting_default_name">Mélomane</string>
     <string name="star_on_github">Mettre une étoile à rymusix sur GitHub</string>
     <string name="star_prompt_title">rymusix vous plaît ?</string>
     <string name="star_prompt_body">Il est fait par une seule personne et offert gratuitement, sans publicité ni pistage. Une étoile sur GitHub est le principal moyen pour que d\'autres le découvrent.</string>

@@ -778,7 +778,7 @@
 
     <!-- Listen Together -->
     <string name="together">rym-usix Together</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="listen_together">rym-usix Together</string>
     <string name="listen_together_server_url">Server URL</string>
     <string name="listen_together_choose_server">Choose server</string>
@@ -960,7 +960,7 @@
 
     <!-- Theme Palette Names -->
     <string name="palette_dynamic">Dynamic</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="palette_crimson">Crimson</string>
     <string name="palette_rose">Rose</string>
     <string name="palette_purple">Purple</string>
@@ -1381,7 +1381,7 @@
     <string name="edit_tags_reset">Use file tags</string>
     <string name="edit_tags_note">Shown in rymusix only. The file itself is left alone, so other apps still see its original tags.</string>
     <string name="local_music_permission">rymusix needs permission to read audio files</string>
-    <string name="blaze_greeting_default_name">Music Lover</string>
+    <string name="rymusix_greeting_default_name">Music Lover</string>
     <string name="star_on_github">Star rymusix on GitHub</string>
     <string name="star_prompt_title">Getting on with rymusix?</string>
     <string name="star_prompt_body">It is made by one person and given away, with no ads and nothing tracked. A star on GitHub is most of how anyone else finds it.</string>

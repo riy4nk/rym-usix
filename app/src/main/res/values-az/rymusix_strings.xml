@@ -660,7 +660,7 @@
     <string name="widget_recognizer_channel_desc">Vidcetdən mahnı tanınarkən bildiriş göstərir</string>
     <string name="widget_recognizer_notification_text">Mahnını tanımaq üçün səs yazılır…</string>
     <string name="together">rym-usix Together</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="listen_together">rym-usix Together</string>
     <string name="listen_together_server_url">Server URL-i</string>
     <string name="listen_together_choose_server">Server seçin</string>
@@ -836,7 +836,7 @@
     <string name="crash_close">Bağla</string>
     <string name="crash_no_log">Çökmə jurnalı yoxdur</string>
     <string name="palette_dynamic">Dinamik</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="palette_crimson">Al qırmızı</string>
     <string name="palette_rose">Qızılgül</string>
     <string name="palette_purple">Bənövşəyi</string>
@@ -1197,7 +1197,7 @@
     <string name="edit_tags_reset">Faylın teqlərindən istifadə et</string>
     <string name="edit_tags_note">Yalnız rymusix-da göstərilir. Faylın özünə toxunulmur, ona görə digər tətbiqlər hələ də onun orijinal teqlərini görür.</string>
     <string name="local_music_permission">rymusix-a audio faylları oxumaq üçün icazə lazımdır</string>
-    <string name="blaze_greeting_default_name">Musiqisevər</string>
+    <string name="rymusix_greeting_default_name">Musiqisevər</string>
     <string name="star_on_github">GitHub-da rymusix-a ulduz verin</string>
     <string name="star_prompt_title">rymusix-ı bəyənirsiniz?</string>
     <string name="star_prompt_body">Onu bir nəfər hazırlayır və pulsuz paylayır, reklamsız və heç nə izlənmədən. GitHub-dakı ulduz başqalarının onu tapmasının əsas yoludur.</string>

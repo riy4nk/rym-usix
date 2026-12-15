@@ -108,7 +108,7 @@ import app.riynk.rymusix.constants.UseNewMiniPlayerDesignKey
 import app.riynk.rymusix.ui.player.MiniPlayerDesign
 import app.riynk.rymusix.ui.theme.RymusixThemeColor
 import app.riynk.rymusix.ui.theme.DefaultThemeColor
-import app.riynk.rymusix.ui.theme.BlazifyTheme
+import app.riynk.rymusix.ui.theme.RymusixTheme
 import app.riynk.rymusix.utils.rememberEnumPreference
 import app.riynk.rymusix.utils.rememberPreference
 
@@ -119,7 +119,7 @@ data class ThemePalette(
 
 val PaletteColors = listOf(
     ThemePalette(R.string.palette_dynamic, Color.Transparent), // Sentinel for System/Dynamic colors
-    ThemePalette(R.string.palette_blaze, RymusixThemeColor), // rymusix brand color (default)
+    ThemePalette(R.string.palette_rymusix, RymusixThemeColor), // rymusix brand color (default)
     ThemePalette(R.string.palette_crimson, Color(0xFFEC5464)), // Slightly shifted from DefaultThemeColor (0xFFED5564) to avoid conflict
     ThemePalette(R.string.palette_rose, Color(0xFFD81B60)),
     ThemePalette(R.string.palette_purple, Color(0xFF8E24AA)),
@@ -689,7 +689,7 @@ internal fun ThemePhonePreview(
     val (showGreetingCard) = rememberPreference(ShowHomeGreetingKey, defaultValue = true)
     val (showSearchPill) = rememberPreference(ShowHomeSearchBarKey, defaultValue = true)
     val (navStyle) = rememberEnumPreference(NavBarStyleKey, NavBarStyle.PILL)
-    BlazifyTheme(darkTheme = useDark, pureBlack = pureBlack, themeColor = themeColor) {
+    RymusixTheme(darkTheme = useDark, pureBlack = pureBlack, themeColor = themeColor) {
         val cs = MaterialTheme.colorScheme
         Column(
             modifier = Modifier
@@ -753,7 +753,7 @@ internal fun ThemePhonePreview(
                     // the block: the greeting sits lower, 'Enjoy the music' higher, with
                     // even padding above and below.
                     Text(stringResource(greetingLineRes()), color = onCard, fontSize = 8.5.sp, fontWeight = FontWeight.Bold, lineHeight = 9.5.sp, maxLines = 2)
-                    Text(stringResource(R.string.blaze_greeting_default_name), color = onCard.copy(alpha = 0.95f), fontSize = 7.5.sp, fontWeight = FontWeight.Bold, lineHeight = 8.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    Text(stringResource(R.string.rymusix_greeting_default_name), color = onCard.copy(alpha = 0.95f), fontSize = 7.5.sp, fontWeight = FontWeight.Bold, lineHeight = 8.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
                     // The card's two buttons, in miniature: For you (cover square and label)
                     // and Speed dial (cover square only). The real ones show song covers.
                     Row(

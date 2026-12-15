@@ -1072,12 +1072,12 @@
     <string name="listen_together_song_hint">Přehrávat synchronně s přáteli v místnosti</string>
     <string name="error_age_restricted">Tato skladba má věkové omezení a rymusix zatím neumí přehrávat skladby s věkovým omezením.</string>
     <string name="error_job_cancelled">Video nelze přehrát. Zkuste to znovu nebo přeskočte na další skladbu.</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="listen_together_host_not_allowed">Tento server zatím rymusix nedovoluje zakládat místnosti. Stále se ale můžete připojit k místnosti, kterou vytvořil někdo jiný.</string>
     <string name="copy_details">Kopírovat podrobnosti</string>
     <string name="add_to_playlist_top">Přidávat nové skladby na začátek playlistů</string>
     <string name="add_to_playlist_top_desc">Vypněte, chcete-li je přidávat na konec</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="enable_landscape_scaling">Škálování na šířku</string>
     <string name="enable_landscape_scaling_desc">Škálovat rozhraní v režimu na šířku pro větší obrazovky</string>
     <string name="dynamic_theme">Dynamický motiv</string>
@@ -1209,7 +1209,7 @@
     <string name="edit_tags_reset">Použít štítky souboru</string>
     <string name="edit_tags_note">Zobrazuje se jen v rymusix. Samotný soubor zůstane beze změny, takže ostatní aplikace dál vidí jeho původní štítky.</string>
     <string name="local_music_permission">rymusix potřebuje oprávnění ke čtení zvukových souborů</string>
-    <string name="blaze_greeting_default_name">Milovník hudby</string>
+    <string name="rymusix_greeting_default_name">Milovník hudby</string>
     <string name="star_on_github">Dát rymusix hvězdičku na GitHubu</string>
     <string name="star_prompt_title">Jak se vám s rymusix daří?</string>
     <string name="star_prompt_body">Vytváří ji jeden člověk a je zdarma, bez reklam a bez sledování. Hvězdička na GitHubu je hlavní způsob, jak ji najdou další lidé.</string>

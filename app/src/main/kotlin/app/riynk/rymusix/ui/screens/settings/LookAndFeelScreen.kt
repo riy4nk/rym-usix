@@ -98,7 +98,7 @@ import app.riynk.rymusix.ui.component.Material3SettingsItem
 import app.riynk.rymusix.ui.player.MiniPlayerDesign
 import app.riynk.rymusix.ui.player.PlayerDesign
 import app.riynk.rymusix.ui.theme.RymusixThemeColor
-import app.riynk.rymusix.ui.theme.BlazifyTheme
+import app.riynk.rymusix.ui.theme.RymusixTheme
 import app.riynk.rymusix.ui.theme.DefaultThemeColor
 import app.riynk.rymusix.utils.rememberEnumPreference
 import app.riynk.rymusix.utils.rememberPreference
@@ -553,7 +553,7 @@ internal fun LyricsSampleInterior(
         DarkMode.ON -> true
         DarkMode.OFF -> false
     }
-    BlazifyTheme(darkTheme = useDark, pureBlack = pureBlack, themeColor = themeColor) {
+    RymusixTheme(darkTheme = useDark, pureBlack = pureBlack, themeColor = themeColor) {
         val cs = MaterialTheme.colorScheme
         val pc = LocalPlayerConnection.current
         val meta by (pc?.mediaMetadata ?: remember { MutableStateFlow<MediaMetadata?>(null) }).collectAsState()

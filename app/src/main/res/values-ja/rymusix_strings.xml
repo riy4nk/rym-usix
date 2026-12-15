@@ -924,11 +924,11 @@
     <string name="audio_track_playback_params_description">速度やピッチの変更にソフトウェア処理ではなく Android の AudioTrack を使います。極端なピッチでも安定します</string>
     <string name="error_age_restricted">この曲には年齢制限があり、rymusix はまだ年齢制限のある曲を再生できません。</string>
     <string name="error_job_cancelled">この動画は再生できません。もう一度試すか、次の曲にスキップしてください。</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="copy_details">詳細をコピー</string>
     <string name="add_to_playlist_top">新しい曲をプレイリストの先頭に追加</string>
     <string name="add_to_playlist_top_desc">オフにすると末尾に追加します</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="enable_landscape_scaling">横向き時のスケーリング</string>
     <string name="enable_landscape_scaling_desc">大きな画面向けに横向きで UI を拡大縮小</string>
     <string name="dynamic_theme">ダイナミックテーマ</string>
@@ -1084,7 +1084,7 @@
     <string name="edit_tags_reset">ファイルのタグを使う</string>
     <string name="edit_tags_note">rymusix の中だけの表示です。ファイル自体は変更されないので、ほかのアプリでは元のタグのままです。</string>
     <string name="local_music_permission">rymusix には音声ファイルを読み込む権限が必要です</string>
-    <string name="blaze_greeting_default_name">音楽ファン</string>
+    <string name="rymusix_greeting_default_name">音楽ファン</string>
     <string name="star_on_github">GitHub で rymusix にスターを付ける</string>
     <string name="star_prompt_title">rymusix はいかがですか？</string>
     <string name="star_prompt_body">ひとりで作って無料で配布しています。広告もトラッキングもありません。GitHub のスターが、ほかの人に見つけてもらうほぼ唯一の方法です。</string>

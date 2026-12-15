@@ -651,7 +651,7 @@
     <string name="widget_recognizer_channel_desc">വിജറ്റിൽ നിന്ന് പാട്ട് തിരിച്ചറിയുമ്പോൾ ഒരു അറിയിപ്പ് കാണിക്കുന്നു</string>
     <string name="widget_recognizer_notification_text">പാട്ട് തിരിച്ചറിയാൻ ഓഡിയോ റെക്കോർഡ് ചെയ്യുന്നു…</string>
     <string name="together">rym-usix Together</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="listen_together">rym-usix Together</string>
     <string name="listen_together_server_url">സെർവർ URL</string>
     <string name="listen_together_choose_server">സെർവർ തിരഞ്ഞെടുക്കുക</string>
@@ -827,7 +827,7 @@
     <string name="crash_close">അടയ്ക്കുക</string>
     <string name="crash_no_log">ക്രാഷ് ലോഗ് ലഭ്യമല്ല</string>
     <string name="palette_dynamic">ഡൈനാമിക്</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="palette_crimson">കടുംചുവപ്പ്</string>
     <string name="palette_rose">റോസ്</string>
     <string name="palette_purple">പർപ്പിൾ</string>
@@ -1188,7 +1188,7 @@
     <string name="edit_tags_reset">ഫയൽ ടാഗുകൾ ഉപയോഗിക്കുക</string>
     <string name="edit_tags_note">rymusix-ൽ മാത്രം കാണിക്കും. ഫയലിൽ മാറ്റമൊന്നും വരുത്തുന്നില്ല, അതിനാൽ മറ്റ് ആപ്പുകൾ ഇപ്പോഴും യഥാർത്ഥ ടാഗുകൾ കാണും.</string>
     <string name="local_music_permission">ഓഡിയോ ഫയലുകൾ വായിക്കാൻ rymusix-ക്ക് അനുമതി വേണം</string>
-    <string name="blaze_greeting_default_name">സംഗീത പ്രേമി</string>
+    <string name="rymusix_greeting_default_name">സംഗീത പ്രേമി</string>
     <string name="star_on_github">GitHub-ൽ rymusix-ക്ക് സ്റ്റാർ നൽകുക</string>
     <string name="star_prompt_title">rymusix ഇഷ്ടമായോ?</string>
     <string name="star_prompt_body">ഇത് ഒരാൾ നിർമ്മിച്ച് സൗജന്യമായി നൽകുന്നതാണ്, പരസ്യങ്ങളോ ട്രാക്കിംഗോ ഇല്ല. മറ്റുള്ളവർ ഇത് കണ്ടെത്തുന്നത് പ്രധാനമായും GitHub-ലെ ഒരു സ്റ്റാറിലൂടെയാണ്.</string>

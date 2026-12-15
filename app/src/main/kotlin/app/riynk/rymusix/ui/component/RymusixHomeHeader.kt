@@ -103,7 +103,7 @@ private val SearchRowHeight = 52.dp
  */
 @Composable
 fun RymusixHomeHeader(
-    userName: String = stringResource(R.string.blaze_greeting_default_name),
+    userName: String = stringResource(R.string.rymusix_greeting_default_name),
     onAccountClick: () -> Unit = {},
     onSettingsClick: () -> Unit = {},
     onSearchClick: () -> Unit = {},

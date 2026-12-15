@@ -1026,12 +1026,12 @@
     <string name="listen_together_song_hint">Ascolta in sincronia con gli amici in una stanza</string>
     <string name="error_age_restricted">Questo brano ha limiti di età e rymusix non può ancora riprodurre brani con limiti di età.</string>
     <string name="error_job_cancelled">Il video non è disponibile per la riproduzione. Riprova o passa al brano successivo.</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="listen_together_host_not_allowed">Questo server non permette ancora a rymusix di creare stanze. Puoi comunque entrare in una stanza creata da qualcun altro.</string>
     <string name="copy_details">Copia dettagli</string>
     <string name="add_to_playlist_top">Aggiungi i nuovi brani in cima alle playlist</string>
     <string name="add_to_playlist_top_desc">Disattiva per aggiungerli invece in fondo</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="enable_landscape_scaling">Ridimensionamento orizzontale</string>
     <string name="enable_landscape_scaling_desc">Ridimensiona l\'interfaccia in orizzontale per schermi più grandi</string>
     <string name="dynamic_theme">Tema dinamico</string>
@@ -1201,7 +1201,7 @@
     <string name="edit_tags_reset">Usa i tag del file</string>
     <string name="edit_tags_note">Visibile solo in rymusix. Il file non viene modificato, quindi le altre app vedono ancora i tag originali.</string>
     <string name="local_music_permission">rymusix ha bisogno del permesso per leggere i file audio</string>
-    <string name="blaze_greeting_default_name">Amante della musica</string>
+    <string name="rymusix_greeting_default_name">Amante della musica</string>
     <string name="star_on_github">Metti una stella a rymusix su GitHub</string>
     <string name="star_prompt_title">Ti trovi bene con rymusix?</string>
     <string name="star_prompt_body">È fatto da una sola persona e regalato, senza pubblicità e senza tracciamento. Una stella su GitHub è il modo principale in cui gli altri lo trovano.</string>

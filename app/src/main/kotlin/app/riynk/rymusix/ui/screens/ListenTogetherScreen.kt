@@ -149,7 +149,7 @@ private fun shareInvite(context: Context, roomCode: String) {
         type = "text/plain"
         putExtra(Intent.EXTRA_TEXT, text)
     }
-    context.startActivity(Intent.createChooser(send, context.getString(R.string.blaze_together)))
+    context.startActivity(Intent.createChooser(send, context.getString(R.string.rymusix_together)))
 }
 
 @Composable
@@ -482,7 +482,7 @@ fun ListenTogetherScreen(
                         modifier = Modifier.size(26.dp),
                     )
                     Spacer(Modifier.width(10.dp))
-                    Text(stringResource(R.string.blaze_together))
+                    Text(stringResource(R.string.rymusix_together))
                 }
             },
             navigationIcon = {

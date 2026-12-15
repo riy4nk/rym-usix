@@ -830,7 +830,7 @@
     <string name="found_in_settings_content">Див. Параметри &gt; Вміст</string>
     <string name="error_age_restricted">Ця пісня має вікові обмеження, а rymusix поки не може відтворювати такі пісні.</string>
     <string name="error_job_cancelled">Це відео недоступне для відтворення. Спробуйте ще раз або перейдіть до наступної пісні.</string>
-    <string name="blaze_together">rym-usix Together</string>
+    <string name="rymusix_together">rym-usix Together</string>
     <string name="listen_together_host_not_allowed">Цей сервер поки не дозволяє rymusix створювати кімнати. Ви все одно можете приєднатися до чужої кімнати.</string>
     <string name="listen_together_in_top_bar_desc">Показувати rym-usix Together у верхній панелі замість панелі навігації</string>
     <string name="listen_together_not_configured">rym-usix Together не налаштовано. Укажіть URL сервера в: rym-usix Together &gt; Параметри &gt; URL сервера</string>
@@ -868,7 +868,7 @@
     <string name="crash_close">Закрити</string>
     <string name="crash_no_log">Журнал збою недоступний</string>
     <string name="palette_dynamic">Динамічна</string>
-    <string name="palette_blaze">rym-usix</string>
+    <string name="palette_rymusix">rym-usix</string>
     <string name="palette_crimson">Малинова</string>
     <string name="palette_rose">Рожева</string>
     <string name="palette_teal">Бірюзова</string>
@@ -1209,7 +1209,7 @@
     <string name="edit_tags_reset">Використати теги файлу</string>
     <string name="edit_tags_note">Показується лише в rymusix. Сам файл не змінюється, тож інші застосунки бачать його початкові теги.</string>
     <string name="local_music_permission">rymusix потрібен дозвіл на читання аудіофайлів</string>
-    <string name="blaze_greeting_default_name">Меломан</string>
+    <string name="rymusix_greeting_default_name">Меломан</string>
     <string name="star_on_github">Поставити зірку rymusix на GitHub</string>
     <string name="star_prompt_title">Як вам rymusix?</string>
     <string name="star_prompt_body">Його робить одна людина й роздає безкоштовно, без реклами та стеження. Зірка на GitHub — головний спосіб, яким інші люди його знаходять.</string>

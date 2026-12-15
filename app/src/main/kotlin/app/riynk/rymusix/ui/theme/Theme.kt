@@ -50,7 +50,7 @@ val RymusixBlackSurface = Color(0xFF141414)
 val RymusixBlackSurfaceHigh = Color(0xFF1F1F1F)
 
 @Composable
-fun BlazifyTheme(
+fun RymusixTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     pureBlack: Boolean = false,
     themeColor: Color = DefaultThemeColor,
