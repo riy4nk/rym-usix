@@ -1,0 +1,209 @@
+name: Apply RYMUSIX assets from verified ZIP
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  apply-assets:
+    if: ${{ contains(github.event.head_commit.message, '[apply-assets-zip]') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Validate and apply image assets
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import csv, hashlib, io, pathlib, zipfile
+          from xml.etree import ElementTree as ET
+
+          root = pathlib.Path(".")
+          archive_path = root / "RYMUSIX-normal-app-assets.zip"
+          if not archive_path.is_file():
+              raise SystemExit("Asset ZIP is missing from repository root.")
+
+          with zipfile.ZipFile(archive_path) as archive:
+              bad = archive.testzip()
+              if bad:
+                  raise SystemExit(f"ZIP integrity error: {bad}")
+
+              manifest = list(csv.DictReader(io.StringIO(archive.read("manifest.csv").decode("utf-8"))))
+              if len(manifest) != 40:
+                  raise SystemExit(f"Expected 40 manifest assets, found {len(manifest)}.")
+
+              names = set(archive.namelist())
+              manifest_paths = {row["path"] for row in manifest}
+              image_entries = {
+                  n for n in names
+                  if n.startswith("app/src/main/") and n.lower().endswith((".png", ".webp"))
+              }
+              if image_entries != manifest_paths:
+                  missing = sorted(manifest_paths - image_entries)
+                  extra = sorted(image_entries - manifest_paths)
+                  raise SystemExit(f"Manifest mismatch. Missing={missing}; extra={extra}")
+
+              for row in manifest:
+                  name = row["path"]
+                  target = pathlib.PurePosixPath(name)
+                  if target.is_absolute() or ".." in target.parts or not name.startswith("app/src/main/"):
+                      raise SystemExit(f"Unsafe asset path: {name}")
+                  data = archive.read(name)
+                  if len(data) != int(row["bytes"]):
+                      raise SystemExit(f"Size mismatch in archive: {name}")
+                  if hashlib.sha256(data).hexdigest() != row["sha256"]:
+                      raise SystemExit(f"SHA-256 mismatch in archive: {name}")
+                  if row["format"] == "PNG" and not data.startswith(b"\\x89PNG\\r\\n\\x1a\\n"):
+                      raise SystemExit(f"Invalid PNG: {name}")
+                  if row["format"] == "WEBP" and not (data[:4] == b"RIFF" and data[8:12] == b"WEBP"):
+                      raise SystemExit(f"Invalid WebP: {name}")
+                  destination = root / name
+                  if not destination.is_file():
+                      raise SystemExit(f"Expected original resource path is missing: {name}")
+                  destination.write_bytes(data)
+
+          android_ns = "http://schemas.android.com/apk/res/android"
+          ns = f"xmlns:android=\"{android_ns}\""
+
+          launcher_icon = f'''<?xml version="1.0" encoding="utf-8"?>
+          <adaptive-icon {ns}>
+              <background android:drawable="@color/ic_launcher_background" />
+              <foreground android:drawable="@drawable/ic_launcher_foreground_inset" />
+              <monochrome android:drawable="@drawable/ic_launcher_monochrome" />
+          </adaptive-icon>
+          '''
+          static_icon = f'''<?xml version="1.0" encoding="utf-8"?>
+          <adaptive-icon {ns}>
+              <background android:drawable="@color/ic_launcher_background" />
+              <foreground android:drawable="@mipmap/ic_launcher_fg_rymusix" />
+              <monochrome android:drawable="@drawable/ic_launcher_monochrome" />
+          </adaptive-icon>
+          '''
+          for folder in ("mipmap-anydpi", "mipmap-anydpi-v26", "mipmap-anydpi-v31"):
+              for name in ("ic_launcher.xml", "ic_launcher_round.xml"):
+                  (root / "app/src/main/res" / folder / name).write_text(launcher_icon, encoding="utf-8")
+          for name in ("ic_launcher_static.xml", "ic_launcher_static_round.xml"):
+              (root / "app/src/main/res/mipmap-anydpi" / name).write_text(static_icon, encoding="utf-8")
+
+          updates = {
+              "app/src/main/res/drawable/ic_launcher_foreground_inset.xml": f'''<?xml version="1.0" encoding="utf-8"?>
+          <!-- The foreground artwork already includes transparent safe-zone padding. Do not inset it a second time. -->
+          <layer-list {ns}>
+              <item android:drawable="@mipmap/ic_launcher_fg_rymusix" />
+          </layer-list>
+          ''',
+              "app/src/main/res/drawable/ic_launcher_monochrome.xml": f'''<?xml version="1.0" encoding="utf-8"?>
+          <!-- Reuse the launcher artwork's alpha as the Android themed-icon mask. -->
+          <bitmap {ns} android:src="@mipmap/ic_launcher_fg_rymusix" android:gravity="center" />
+          ''',
+              "app/src/main/res/drawable/app_logo.xml": f'''<?xml version="1.0" encoding="utf-8"?>
+          <!-- Shared app mark: use the same cat artwork as the home header and launcher. -->
+          <bitmap {ns} android:src="@drawable/rymusix_logo" android:gravity="center" />
+          ''',
+              "app/src/main/res/drawable/ic_launcher_static_foreground.xml": f'''<?xml version="1.0" encoding="utf-8"?>
+          <!-- Static launcher foreground kept in sync with the current logo artwork. -->
+          <bitmap {ns} android:src="@drawable/rymusix_logo" android:gravity="center" />
+          ''',
+              "app/src/main/res/drawable/ic_logo_oval.xml": f'''<?xml version="1.0" encoding="utf-8"?>
+          <!-- Legacy drawable alias retained for callers, now showing the current app mark. -->
+          <bitmap {ns} android:src="@drawable/rymusix_logo" android:gravity="center" />
+          ''',
+              "app/src/main/res/drawable/splash_icon_animated.xml": f'''<?xml version="1.0" encoding="utf-8"?>
+          <!-- The splash artwork is the same density-aware transparent logo used by the launcher. -->
+          <bitmap {ns} android:src="@mipmap/ic_launcher_fg_rymusix" android:gravity="center" />
+          ''',
+          }
+          for name, content in updates.items():
+              (root / name).write_text(content, encoding="utf-8")
+
+          styles = root / "app/src/main/res/values-v31/styles.xml"
+          text = styles.read_text(encoding="utf-8")
+          old = '''    <!-- Android 12+: the system launch screen plays the logo's story while the app loads,
+               instead of a still icon; MainActivity glides it into Home's header when Home is ready. -->
+          <style name="Theme.Rymusix.Splash" parent="Theme.Rymusix">
+              <item name="android:windowBackground">#000000</item>
+              <item name="android:windowSplashScreenBackground">#000000</item>
+              <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_icon_animated</item>
+              <item name="android:windowSplashScreenAnimationDuration">750</item>
+          </style>'''
+          new = '''    <!-- Android 12+: use the same current logo artwork as the launcher and home header. -->
+          <style name="Theme.Rymusix.Splash" parent="Theme.Rymusix">
+              <item name="android:windowBackground">#000000</item>
+              <item name="android:windowSplashScreenBackground">#000000</item>
+              <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_fg_rymusix</item>
+          </style>'''
+          if old not in text:
+              raise SystemExit("Could not find the expected Android 12 splash style block.")
+          styles.write_text(text.replace(old, new), encoding="utf-8")
+
+          xml_paths = [
+              "app/src/main/res/drawable/ic_launcher_foreground_inset.xml",
+              "app/src/main/res/drawable/ic_launcher_monochrome.xml",
+              "app/src/main/res/drawable/app_logo.xml",
+              "app/src/main/res/drawable/ic_launcher_static_foreground.xml",
+              "app/src/main/res/drawable/ic_logo_oval.xml",
+              "app/src/main/res/drawable/splash_icon_animated.xml",
+              "app/src/main/res/values-v31/styles.xml",
+          ]
+          xml_paths += [
+              f"app/src/main/res/{folder}/{name}"
+              for folder in ("mipmap-anydpi", "mipmap-anydpi-v26", "mipmap-anydpi-v31")
+              for name in ("ic_launcher.xml", "ic_launcher_round.xml")
+          ]
+          xml_paths += [
+              f"app/src/main/res/mipmap-anydpi/{name}"
+              for name in ("ic_launcher_static.xml", "ic_launcher_static_round.xml")
+          ]
+          for name in xml_paths:
+              ET.parse(root / name)
+
+          print(f"Applied and verified {len(manifest)} image files; parsed {len(xml_paths)} updated XML resources.")
+          PY
+      - name: Prepare Android SDK and Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: android-actions/setup-android@v4
+      - name: Install Android SDK
+        run: |
+          sdkmanager "platforms;android-37.0" "build-tools;37.0.0"
+          if [ -d "$ANDROID_SDK_ROOT/platforms/android-37.0" ] && [ ! -e "$ANDROID_SDK_ROOT/platforms/android-37" ]; then
+            ln -s android-37.0 "$ANDROID_SDK_ROOT/platforms/android-37"
+          fi
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build debug APK to validate resources
+        id: build
+        shell: bash
+        run: |
+          set +e
+          ./gradlew :app:assembleFossDebug
+          status=$?
+          echo "$status" > "$RUNNER_TEMP/rym-build-status"
+          exit 0
+      - name: Commit applied assets and remove one-time runner
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app/src/main/ic_launcher-playstore.png app/src/main/res/drawable-nodpi
+          git add app/src/main/res/drawable app/src/main/res/mipmap-anydpi app/src/main/res/mipmap-anydpi-v26 app/src/main/res/mipmap-anydpi-v31
+          git add app/src/main/res/mipmap-hdpi app/src/main/res/mipmap-mdpi app/src/main/res/mipmap-xhdpi app/src/main/res/mipmap-xxhdpi app/src/main/res/mipmap-xxxhdpi
+          git add app/src/main/res/values-v31/styles.xml
+          git rm -f .github/workflows/apply-asset-zip.yml .assets-apply-trigger
+          git commit -m "chore: apply RYMUSIX image assets and align Android XML"
+          git push origin HEAD:main
+      - name: Report build result
+        if: always()
+        shell: bash
+        run: |
+          status="$(cat "$RUNNER_TEMP/rym-build-status" 2>/dev/null || echo 1)"
+          if [ "$status" != "0" ]; then
+            echo "::error::Assets were committed, but the debug APK build failed (exit $status)."
+            exit "$status"
+          fi
+          echo "Debug APK build passed."
