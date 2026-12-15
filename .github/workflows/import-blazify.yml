@@ -90,6 +90,14 @@ jobs:
                   raise RuntimeError("Room schema destination already exists")
               shutil.move(str(old_schema), str(new_schema))
 
+          # Remove now-empty legacy package directories after moving their files.
+          for path in sorted(root.rglob("*"), key=lambda p: len(p.parts), reverse=True):
+              if path.is_dir() and path.name == "blazify":
+                  try:
+                      path.rmdir()
+                  except OSError:
+                      pass
+
           # Rename project-owned identifiers in directory and file names.
           for path in sorted(root.rglob("*"), key=lambda p: len(p.parts), reverse=True):
               if any(part in excluded_parts for part in path.parts):
@@ -124,7 +132,6 @@ jobs:
               ("blazifydiscord", "rymusixdiscord"),
               ("blazify://", "rymusix://"),
               ("BLAZIFY_", "RYMUSIX_"),
-              ("Blazify", "rymusix"),
               ("blazify", "rymusix"),
           ]
 
