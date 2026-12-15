@@ -277,7 +277,7 @@ jobs:
                   updated = updated.replace("Blaze", "Rymusix")
                   updated = updated.replace("blaze", "rymusix")
                   updated = updated.replace("https://www.instagram.com/raja.indra7169", "https://www.instagram.com/riy4nk")
-                  updated = updated.replace("assets/maintainer.svg", "https://avatars.githubusercontent.com/u/353579729?v=4")
+# Keep relative maintainer.svg paths intact for localized pages.
                   updated = updated.replace("https://www.github.com/riy4nk/", "https://github.com/riy4nk")
                   updated = updated.replace("/blob/main/ROADMAP.md", "/blob/rymusix-v3/ROADMAP.md")
                   updated = updated.replace("/blob/main/LICENSE", "/blob/rymusix-v3/LICENSE")
@@ -326,6 +326,9 @@ jobs:
               "developer_bio": "Rymusix is maintained independently as an open-source music player, with a focus on simple, personal and reliable everyday listening.",
               "about_me_body": "Rymusix is maintained as an independent open-source music player, with a focus on simple, personal and reliable everyday listening. Thank you for supporting the project.",
               "made_with_love": "Made with ❤️ by Riyank Azis",
+              "developer_website_url": "https://riy4nk.github.io/rym-usix/",
+              "developer_github_url": "https://github.com/riy4nk",
+              "rymusix_repo_url": "https://github.com/riy4nk/rym-usix",
           }
           indonesian_maintainer = {
               "developer_name": "Riyank Azis",
@@ -334,6 +337,9 @@ jobs:
               "developer_bio": "Saya memelihara rymusix sebagai pemutar musik sumber terbuka independen. Proyek ini dibangun di atas karya sumber terbuka upstream dan terus dikembangkan untuk pengalaman mendengarkan sehari-hari.",
               "about_me_body": "Saya Riyank Azis, pemelihara rymusix. Saya mengembangkan pemutar musik sumber terbuka ini agar mendengarkan musik sehari-hari terasa sederhana, personal, dan andal. Terima kasih telah menggunakan dan mendukung pengembangannya.",
               "made_with_love": "Dibuat dengan ❤️ oleh Riyank Azis",
+              "developer_website_url": "https://riy4nk.github.io/rym-usix/",
+              "developer_github_url": "https://github.com/riy4nk",
+              "rymusix_repo_url": "https://github.com/riy4nk/rym-usix",
           }
           retired_string_keys = {
               "developer_more_apps", "developer_app_blazix",
@@ -436,7 +442,7 @@ jobs:
             echo "Upstream developer app portfolio reference remains."
             exit 1
           fi
-          if grep -R -n -E 'Rajendra Pandey|Builds rymusix, from Kathmandu|Developer, Kathmandu|Kathmandu' app/src/main/res; then
+          if grep -R -n -E 'Rajendra Pandey|Builds rymusix, from Kathmandu|Developer, Kathmandu|Kathmandu|rajendrapandey\.info\.np|github\.com/rajendra7169' app/src/main/res; then
             echo "Legacy maintainer identity remains in Android resources."
             exit 1
           fi
