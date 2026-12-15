@@ -48,6 +48,7 @@ import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -56,6 +57,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.navigation.NavController
 import coil3.compose.AsyncImage
+import coil3.request.ImageRequest
 import app.riynk.rymusix.BuildConfig
 import app.riynk.rymusix.LocalPlayerAwareWindowInsets
 import app.riynk.rymusix.R
@@ -70,7 +72,7 @@ private const val GITHUB_URL = "https://github.com/riy4nk"
 private const val PROJECT_URL = "https://github.com/riy4nk/rym-usix"
 private const val LICENSE_URL = "https://github.com/riy4nk/rym-usix/blob/main/LICENSE"
 private const val INSTAGRAM_URL = "https://www.instagram.com/riynkk_/"
-private const val GITHUB_AVATAR = "https://avatars.githubusercontent.com/u/353579729?v=4"
+private const val GITHUB_AVATAR = "https://github.com/riy4nk.png?size=256"
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -153,12 +155,14 @@ fun AboutScreen(
                     ) {
                         val fallback = painterResource(R.drawable.person)
                         AsyncImage(
-                            model = GITHUB_AVATAR,
-                            contentDescription = "Riyank Azis",
+                            model = ImageRequest.Builder(LocalContext.current)
+                                .data(GITHUB_AVATAR)
+                                .crossfade(true)
+                                .build(),
+                            contentDescription = "Foto profil GitHub Riyank Azis",
                             contentScale = ContentScale.Crop,
                             modifier = Modifier.fillMaxSize(),
                             placeholder = fallback,
-                            fallback = fallback,
                             error = fallback,
                         )
                     }
