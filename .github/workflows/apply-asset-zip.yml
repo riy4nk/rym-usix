@@ -19,7 +19,7 @@ jobs:
         shell: bash
         run: |
           python3 - <<'PY'
-          import csv, hashlib, io, pathlib, zipfile
+          import csv, hashlib, io, pathlib, re, zipfile
           from xml.etree import ElementTree as ET
 
           root = pathlib.Path(".")
@@ -57,7 +57,7 @@ jobs:
                       raise SystemExit(f"Size mismatch in archive: {name}")
                   if hashlib.sha256(data).hexdigest() != row["sha256"]:
                       raise SystemExit(f"SHA-256 mismatch in archive: {name}")
-                  if row["format"] == "PNG" and not data.startswith(b"\\x89PNG\\r\\n\\x1a\\n"):
+                  if row["format"] == "PNG" and data[:8] != bytes([137, 80, 78, 71, 13, 10, 26, 10]):
                       raise SystemExit(f"Invalid PNG: {name}")
                   if row["format"] == "WEBP" and not (data[:4] == b"RIFF" and data[8:12] == b"WEBP"):
                       raise SystemExit(f"Invalid WebP: {name}")
@@ -122,23 +122,17 @@ jobs:
 
           styles = root / "app/src/main/res/values-v31/styles.xml"
           text = styles.read_text(encoding="utf-8")
-          old = '''    <!-- Android 12+: the system launch screen plays the logo's story while the app loads,
-               instead of a still icon; MainActivity glides it into Home's header when Home is ready. -->
-          <style name="Theme.Rymusix.Splash" parent="Theme.Rymusix">
-              <item name="android:windowBackground">#000000</item>
-              <item name="android:windowSplashScreenBackground">#000000</item>
-              <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_icon_animated</item>
-              <item name="android:windowSplashScreenAnimationDuration">750</item>
-          </style>'''
-          new = '''    <!-- Android 12+: use the same current logo artwork as the launcher and home header. -->
-          <style name="Theme.Rymusix.Splash" parent="Theme.Rymusix">
-              <item name="android:windowBackground">#000000</item>
-              <item name="android:windowSplashScreenBackground">#000000</item>
-              <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_fg_rymusix</item>
-          </style>'''
-          if old not in text:
-              raise SystemExit("Could not find the expected Android 12 splash style block.")
-          styles.write_text(text.replace(old, new), encoding="utf-8")
+          pattern = r'(?s)    <!-- Android 12\\+:.*?-->\\s*<style name="Theme\\.Rymusix\\.Splash" parent="Theme\\.Rymusix">.*?</style>'
+          new_style = """    <!-- Android 12+: use the same cat artwork as the launcher and home header. -->
+              <style name="Theme.Rymusix.Splash" parent="Theme.Rymusix">
+                  <item name="android:windowBackground">#000000</item>
+                  <item name="android:windowSplashScreenBackground">#000000</item>
+                  <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_fg_rymusix</item>
+              </style>"""
+          text, count = re.subn(pattern, new_style, text, count=1)
+          if count != 1:
+              raise SystemExit("Could not find the Android 12 splash style block.")
+          styles.write_text(text, encoding="utf-8")
 
           xml_paths = [
               "app/src/main/res/drawable/ic_launcher_foreground_inset.xml",
