@@ -263,6 +263,7 @@ jobs:
               updated = updated.replace("/rymusix/", "/rym-usix/")
               updated = updated.replace("REPOS = ['rymusix', 'rymusix-desktop', 'rymusix-ios']", "REPOS = ['rym-usix', 'rym-usix-desktop', 'rym-usix-ios']")
               updated = updated.replace("rajendrapandey.info.np/projects/rymusix", "github.com/riy4nk/rym-usix/releases")
+              updated = updated.replace("Rajendra Pandey", "Riyank Azis")
               if docs in path.parents or "website-i18n" in path.parts:
                   updated = updated.replace("Rajendra Pandey", "Riyank Azis")
                   updated = updated.replace("https://www.rajendrapandey.info.np/", "https://riy4nk.github.io/rym-usix/")
@@ -282,6 +283,22 @@ jobs:
                   updated = updated.replace("/blob/main/LICENSE", "/blob/rymusix-v3/LICENSE")
                   updated = updated.replace("One developer, Riyank Azis, in Kathmandu, Nepal.", "Maintained by Riyank Azis.")
                   updated = updated.replace("It is made by one developer, Riyank Azis, in Kathmandu, Nepal.", "It is maintained by Riyank Azis.")
+              if docs in path.parents and path.suffix.lower() == ".html":
+                  cleaned_lines = []
+                  for line in updated.splitlines():
+                      if "Kathmandu" in line and "Kathmandu Blue" not in line:
+                          if 'class="role"' in line:
+                              label = "Pemelihara" if path.parent.name == "id" else "Maintainer"
+                              line = re.sub(r'(<div class="role">).*?(</div>)', lambda m: m.group(1) + label + m.group(2), line)
+                          elif "<p>" in line and "</p>" in line:
+                              if path.parent.name == "id":
+                                  line = "      <p>Perbedaan lainnya adalah jangkauan. <b>Hampir semuanya hanya berjalan di satu platform.</b> rymusix menggabungkan Android, Windows, Linux, dan iPhone, dengan pemutaran offline sebagai bagian utama.</p>"
+                              else:
+                                  line = "      <p>The other difference is reach. <b>Nearly all of them run on one platform.</b> rymusix brings Android, Windows, Linux and iPhone together, with offline listening at its core.</p>"
+                      line = line.replace("Made in Nepal.", "Made for everyday listening.")
+                      line = line.replace("Dibuat di Nepal.", "Dibuat untuk pengalaman mendengarkan musik sehari-hari.")
+                      cleaned_lines.append(line)
+                  updated = "\n".join(cleaned_lines)
               updated = updated.replace(upstream_token, "https://github.com/rajendra7169/blazify")
               if updated != original:
                   path.write_text(updated, encoding="utf-8")
@@ -300,7 +317,61 @@ jobs:
               s = "\n".join(line for line in s.splitlines() if "DeveloperApps()" not in line) + "\n"
               about.write_text(s, encoding="utf-8")
 
-          # Remove the upstream developer app portfolio, which is not part of rymusix.
+          # Standardize the maintainer identity in all Android resource locales.
+          resources_root = root / "app/src/main/res"
+          english_maintainer = {
+              "developer_name": "Riyank Azis",
+              "developer_role": "Maintains rymusix independently",
+              "developer_role_short": "Developer",
+              "developer_bio": "Rymusix is maintained independently as an open-source music player, with a focus on simple, personal and reliable everyday listening.",
+              "about_me_body": "Rymusix is maintained as an independent open-source music player, with a focus on simple, personal and reliable everyday listening. Thank you for supporting the project.",
+              "made_with_love": "Made with ❤️ by Riyank Azis",
+          }
+          indonesian_maintainer = {
+              "developer_name": "Riyank Azis",
+              "developer_role": "Memelihara rymusix secara independen",
+              "developer_role_short": "Pengembang",
+              "developer_bio": "Saya memelihara rymusix sebagai pemutar musik sumber terbuka independen. Proyek ini dibangun di atas karya sumber terbuka upstream dan terus dikembangkan untuk pengalaman mendengarkan sehari-hari.",
+              "about_me_body": "Saya Riyank Azis, pemelihara rymusix. Saya mengembangkan pemutar musik sumber terbuka ini agar mendengarkan musik sehari-hari terasa sederhana, personal, dan andal. Terima kasih telah menggunakan dan mendukung pengembangannya.",
+              "made_with_love": "Dibuat dengan ❤️ oleh Riyank Azis",
+          }
+          retired_string_keys = {
+              "developer_more_apps", "developer_app_blazix",
+              "developer_app_blazbuds", "developer_app_fitevo",
+          }
+          for resource in resources_root.rglob("*.xml"):
+              if not resource.parent.name.startswith("values"):
+                  continue
+              try:
+                  original = resource.read_text(encoding="utf-8")
+              except (UnicodeDecodeError, OSError):
+                  continue
+              selected_strings = indonesian_maintainer if resource.parent.name == "values-in" else english_maintainer
+              updated = original
+              for key in retired_string_keys:
+                  pattern = rf'^\s*<string name="{re.escape(key)}"[^>]*>.*?</string>\s*\n?'
+                  updated = re.sub(pattern, "", updated, flags=re.M)
+              for key, value in selected_strings.items():
+                  pattern = rf'(<string name="{re.escape(key)}"[^>]*>).*?(</string>)'
+                  updated, _ = re.subn(
+                      pattern,
+                      lambda match, value=value: match.group(1) + value + match.group(2),
+                      updated,
+                      count=1,
+                      flags=re.S,
+                  )
+              updated = updated.replace("Rajendra Pandey", "Riyank Azis")
+              if updated != original:
+                  resource.write_text(updated, encoding="utf-8")
+
+          # Remove every upstream developer app portfolio call from all app screens.
+          kotlin_root = root / "app/src/main/kotlin"
+          for source_file in kotlin_root.rglob("*.kt"):
+              original = source_file.read_text(encoding="utf-8")
+              updated = "\n".join(line for line in original.splitlines() if "DeveloperApps()" not in line) + "\n"
+              if updated != original:
+                  source_file.write_text(updated, encoding="utf-8")
+
           for relative in (
               "app/src/main/kotlin/app/riynk/rymusix/ui/component/DeveloperApps.kt",
               "app/src/main/res/drawable-nodpi/app_blazbuds.png",
@@ -346,9 +417,7 @@ jobs:
             echo "Legacy com/blazify package directory remains."
             exit 1
           fi
-          if grep -R -n --exclude='LICENSE' --exclude='NOTICE' --exclude-dir=.git --exclude-dir=build \
-            --include='*.kt' --include='*.java' --include='*.kts' --include='*.xml' --include='*.proto' \\
-            'com\.blazify\.' .; then
+          if grep -R -n --exclude='LICENSE' --exclude='NOTICE' --exclude-dir=.git --exclude-dir=build --include='*.kt' --include='*.java' --include='*.kts' --include='*.xml' --include='*.proto' 'com\.blazify\.' .; then
             echo "Legacy Java/Kotlin package reference remains."
             exit 1
           fi
@@ -363,6 +432,18 @@ jobs:
           test ! -e app/src/main/res/drawable-nodpi/app_blazbuds.png
           test ! -e app/src/main/res/drawable-nodpi/app_blazix.png
           test ! -e app/src/main/res/drawable-nodpi/app_fitevo.png
+          if grep -R -n 'DeveloperApps()' app/src/main/kotlin; then
+            echo "Upstream developer app portfolio reference remains."
+            exit 1
+          fi
+          if grep -R -n -E 'Rajendra Pandey|Builds rymusix, from Kathmandu|Developer, Kathmandu|Kathmandu' app/src/main/res; then
+            echo "Legacy maintainer identity remains in Android resources."
+            exit 1
+          fi
+          if grep -R -n -E 'one person in Kathmandu|written by one person in Kathmandu|Developer · Kathmandu|Made in Nepal' docs; then
+            echo "Legacy maintainer location remains on the website."
+            exit 1
+          fi
           if grep -R -n 'DeveloperApps()' app/src/main/kotlin; then
             echo "Upstream developer app portfolio reference remains."
             exit 1
