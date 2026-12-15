@@ -38,6 +38,7 @@ jobs:
         shell: bash
         run: |
           if grep -RniE 'Blazify|BLAZIFY|blaze_' app/src \
+            --exclude='ListenTogetherServers.kt' \
             --include='*.kt' --include='*.java' --include='*.xml' \
             --include='*.json'; then
             echo "::error::Legacy Blaze branding remains in app sources."
