@@ -182,7 +182,7 @@ internal fun rememberPhoneAssets(): PhoneAssets {
         logo = logo,
         hero = hero,
         greeting = stringResource(greetingRes()),
-        userName = stringResource(R.string.blaze_greeting_default_name),
+        userName = stringResource(R.string.rymusix_greeting_default_name),
         homeHint = stringResource(R.string.home_search_hint),
         quickPicks = stringResource(R.string.quick_picks),
         trending = stringResource(R.string.trending),
