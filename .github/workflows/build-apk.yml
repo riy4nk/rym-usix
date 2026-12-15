@@ -90,7 +90,6 @@ jobs:
           STORE_PASSWORD: ${{ secrets.RYMUSIX_RELEASE_STORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.RYMUSIX_RELEASE_KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.RYMUSIX_RELEASE_KEY_PASSWORD }}
-          VERSION_CODE: ${{ github.run_number }}
         run: |
           if [ "$BUILD_TYPE" != "debug" ]; then
             if [ -z "$STORE_PASSWORD" ] || [ -z "$KEY_ALIAS" ] || [ -z "$KEY_PASSWORD" ]; then
@@ -98,11 +97,7 @@ jobs:
               exit 1
             fi
           fi
-          if [ "$BUILD_TYPE" = "debug" ]; then
-            ./gradlew "$GRADLE_TASK"
-          else
-            ./gradlew "$GRADLE_TASK" -PversionCode="$VERSION_CODE"
-          fi
+          ./gradlew "$GRADLE_TASK"
       - name: Upload selected APK
         uses: actions/upload-artifact@v4
         with:
