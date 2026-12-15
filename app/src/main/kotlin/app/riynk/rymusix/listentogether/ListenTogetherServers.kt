@@ -17,18 +17,16 @@ data class ListenTogetherServer(
     val operator: String
 )
 
-// rymusix's own server comes first and is the default. The community server
-// it borrowed until now allows only clients on its list to host rooms, and
-// since September rymusix was not on it: every "Create room" was refused.
-// The Meowery stays as a choice — joining its rooms still works from here.
+// Temporarily use Blazify's hosted Listen Together server as the default.
+// The Meowery remains available as an alternative server.
 object ListenTogetherServers {
     private const val ServersJson = """
         [
           {
-            "name": "rymusix",
-            "url": "wss://rymusix-together.onrender.com/ws",
+            "name": "Blazify",
+            "url": "wss://blazify-together.onrender.com/ws",
             "location": "Singapore",
-            "operator": "Riyank Azis"
+            "operator": "Rajendra Pandey"
           },
           {
             "name": "The Meowery",
