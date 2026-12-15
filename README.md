@@ -1,49 +1,67 @@
 # rym-usix
 
-**rym-usix (rymusix)** adalah proyek aplikasi pemutar musik Android. Pengembangan versi baru dilakukan pada branch terpisah dengan menggunakan source project open-source [Blazify](https://github.com/rajendra7169/blazify) sebagai basis.
+**rym-usix (rymusix)** adalah proyek aplikasi pemutar musik Android yang dikembangkan dari basis source open-source Blazify. Branch `rymusix-v3` menjadi branch utama untuk modifikasi identitas dan pengembangan aplikasi rym-usix.
 
-## Alur kerja pengembangan
+## Identitas proyek
 
-1. Source Blazify diambil dari arsip ZIP resmi repository upstream.
-2. GitHub Actions mengunduh dan mengekstrak ZIP.
-3. Source diimpor ke branch `rymusix-v2`, bukan ke `main`.
-4. Source akan dimodifikasi menjadi rymusix: identitas aplikasi, package ID, tampilan, fitur, konfigurasi build, dan versi.
-5. Build dan pengujian dilakukan pada branch pengembangan.
-6. Perubahan yang sudah ditinjau diajukan melalui Pull Request.
+| Identitas asal | Identitas rym-usix |
+| --- | --- |
+| Blazify | rymusix |
+| Blaze | rym-usix |
+| Rajendra7169 / Rajendra Pandey | riy4nk / Riyank Azis |
+| `com.blazify.music` | `app.riynk.rymusix` |
 
-## Menjalankan impor source
+Penerapan perubahan identitas pada source dilakukan di branch `rymusix-v3`. Penggantian package ID juga perlu diselaraskan dengan konfigurasi Gradle, namespace, manifest, serta konfigurasi build dan distribusi aplikasi.
 
-Buka [workflow Import Blazify ZIP to rymusix branch](https://github.com/riy4nk/rym-usix/actions/workflows/import-blazify.yml), pilih **Run workflow**, lalu gunakan:
-
-- **Blazify ZIP URL:** `https://github.com/rajendra7169/blazify/archive/refs/heads/main.zip`
-- **Target branch:** `rymusix-v2`
-
-Workflow mempertahankan folder `.github` milik repository ini dan README pengelola, sementara source, konfigurasi build, serta file lisensi upstream disalin ke branch target.
-
-## Identitas commit workflow
-
-Workflow mengatur identitas Git sebagai:
-- **Nama:** `riy4nk`
-- **Email:** `aryaagusti30@gmail.com`
-
-Email perlu diverifikasi pada akun GitHub agar commit dapat dikaitkan dengan profil. Ini mengatur metadata author/committer, bukan tanda tangan kriptografis commit.
-
-## Struktur branch
+## Branch dan alur kerja
 
 | Branch | Fungsi |
 | --- | --- |
 | `main` | Dokumentasi proyek dan workflow impor |
-| `rymusix-v2` | Source hasil impor dan pengembangan versi baru |
+| `rymusix-v3` | Source Blazify hasil impor dan target modifikasi menjadi rymusix |
 
-## Sumber, atribusi, dan lisensi
+Alur pengembangan:
 
-Blazify dibuat oleh Rajendra Pandey dan didistribusikan di bawah **GNU General Public License v3.0 (GPL-3.0)**. Proyek ini merupakan pengembangan turunan yang menggunakan Blazify sebagai basis, bukan proyek yang mengklaim sebagai karya asli tanpa atribusi.
+1. Source diambil dari arsip ZIP upstream: [Blazify main.zip](https://github.com/rajendra7169/blazify/archive/refs/heads/main.zip).
+2. GitHub Actions mengunduh dan mengekstrak arsip tersebut.
+3. Source disinkronkan ke branch `rymusix-v3`.
+4. Identitas Blazify/Blaze diganti menjadi rymusix/rym-usix sesuai tabel identitas.
+5. Package ID `com.blazify.music` diarahkan menjadi `app.riynk.rymusix`.
+6. Build, pengujian, dan penyesuaian fitur dilakukan pada branch `rymusix-v3`.
+7. Perubahan yang sudah ditinjau dapat diajukan ke `main` melalui Pull Request.
 
-File `LICENSE`, `NOTICE`, serta pemberitahuan hak cipta upstream harus dipertahankan. Perubahan dan distribusi rymusix wajib mengikuti ketentuan GPL-3.0, termasuk penyediaan source code yang sesuai.
+## Menjalankan impor source
 
-- [Repository upstream Blazify](https://github.com/rajendra7169/blazify)
-- [Lisensi GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html)
+Workflow: [Import Blazify ZIP to rymusix branch](https://github.com/riy4nk/rym-usix/actions/workflows/import-blazify.yml).
 
-## Status
+- **Source ZIP:** `https://github.com/rajendra7169/blazify/archive/refs/heads/main.zip`
+- **Target branch:** `rymusix-v3`
 
-Source belum diimpor ke branch `rymusix-v2`. Jalankan workflow di atas untuk memulai proses impor. Build, fitur, dan versi rymusix akan didokumentasikan setelah source berhasil diimpor dan diverifikasi.
+Workflow impor menyinkronkan source upstream ke branch target. Jalankan ulang workflow impor sebelum modifikasi lokal dianggap final, karena sinkronisasi dapat mengganti file pada branch target sesuai isi ZIP upstream.
+
+## Identitas commit workflow
+
+Workflow mengatur identitas Git sebagai:
+
+- **Nama:** `riy4nk`
+- **Email:** `aryaagusti30@gmail.com`
+
+Email harus diverifikasi pada akun GitHub agar commit dapat dikaitkan dengan profil. Pengaturan ini menetapkan metadata author dan committer, bukan tanda tangan kriptografis commit.
+
+## Status modifikasi
+
+- [x] Source Blazify diimpor ke `rymusix-v3`.
+- [x] README source upstream tersedia pada branch hasil impor.
+- [ ] Rebranding seluruh nama aplikasi menjadi rymusix/rym-usix.
+- [ ] Migrasi package ID ke `app.riynk.rymusix` di seluruh konfigurasi aplikasi.
+- [ ] Verifikasi build dan instalasi menggunakan identitas aplikasi baru.
+- [ ] Tinjau perubahan dan integrasikan hasil yang siap ke `main`.
+
+Status daftar ini adalah catatan alur kerja; item modifikasi hanya ditandai selesai setelah perubahan source dan hasil build diverifikasi.
+
+## Sumber dan lisensi
+
+Source dasar berasal dari [repository Blazify](https://github.com/rajendra7169/blazify) dan menggunakan lisensi **GNU General Public License v3.0 (GPL-3.0)**. Identitas rymusix merupakan identitas proyek turunan ini. Pemberitahuan hak cipta, atribusi kontributor upstream, file `LICENSE`, dan `NOTICE` tetap dipertahankan sesuai ketentuan lisensi.
+
+- [Repository source upstream](https://github.com/rajendra7169/blazify)
+- [GNU GPL v3.0](https://www.gnu.org/licenses/gpl-3.0.html)
