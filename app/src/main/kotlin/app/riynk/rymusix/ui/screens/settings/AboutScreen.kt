@@ -58,6 +58,7 @@ import androidx.compose.ui.unit.sp
 import androidx.navigation.NavController
 import coil3.compose.AsyncImage
 import coil3.request.ImageRequest
+import coil3.request.crossfade
 import app.riynk.rymusix.BuildConfig
 import app.riynk.rymusix.LocalPlayerAwareWindowInsets
 import app.riynk.rymusix.R
