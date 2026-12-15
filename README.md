@@ -22,3 +22,9 @@ Rebranding otomatis menerapkan nama proyek, nama aplikasi, package path, namespa
 ## Lisensi
 
 GNU GPL-3.0. Lihat [LICENSE](LICENSE) dan [NOTICE](NOTICE). Atribusi upstream wajib tetap disertakan.
+
+## Website rym-usix
+
+Website proyek: https://riy4nk.github.io/rym-usix/
+
+Folder `docs/` pada branch ini menjadi sumber website GitHub Pages. Deep link aplikasi menggunakan host `riy4nk.github.io` dan path proyek `/rym-usix/...`. Deployment otomatis disiapkan melalui workflow pada branch `main`; aktifkan GitHub Pages dengan source **GitHub Actions** pada Settings → Pages.
