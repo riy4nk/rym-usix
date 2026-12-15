@@ -626,8 +626,8 @@ class MainActivity : ComponentActivity() {
                         description = "",
                         releaseDate = "",
                         assets = listOf(
-                            app.riynk.rymusix.utils.ReleaseAsset("rymusix-gms.apk", "https://github.com/rajendra7169/rymusix/releases/latest/download/rymusix-gms.apk", 0, "universal", "gms"),
-                            app.riynk.rymusix.utils.ReleaseAsset("rymusix.apk", "https://github.com/rajendra7169/rymusix/releases/latest/download/rymusix.apk", 0, "universal", "foss"),
+                            app.riynk.rymusix.utils.ReleaseAsset("rymusix-gms.apk", "https://github.com/riy4nk/rym-usix/releases/latest/download/rymusix-gms.apk", 0, "universal", "gms"),
+                            app.riynk.rymusix.utils.ReleaseAsset("rymusix.apk", "https://github.com/riy4nk/rym-usix/releases/latest/download/rymusix.apk", 0, "universal", "foss"),
                         ),
                     )
             }

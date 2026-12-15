@@ -47,7 +47,7 @@ object PlayerConfigStore {
             "configs_own",
         ),
         MIRROR(
-            "https://cdn.jsdelivr.net/gh/rajendra7169/rymusix@player-configs/player_configs.json",
+            "https://cdn.jsdelivr.net/gh/riy4nk/rym-usix@player-configs/player_configs.json",
             "configs_mirror",
         ),
 

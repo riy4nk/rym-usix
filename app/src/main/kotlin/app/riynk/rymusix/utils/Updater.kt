@@ -72,7 +72,7 @@ object Updater {
      * same key, so a wrong answer can at worst offer a download that will not
      * install. Only https addresses are accepted.
      */
-    internal var primaryApi = "https://api.github.com/repos/rajendra7169/rymusix"
+    internal var primaryApi = "https://api.github.com/repos/riy4nk/rym-usix"
     internal var backupHome = "https://rajendrapandey.info.np/rymusix/home.json"
 
     /** Which source the last answer came from, for the update screen to say. */
