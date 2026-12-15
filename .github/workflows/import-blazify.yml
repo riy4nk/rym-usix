@@ -55,16 +55,30 @@ jobs:
               ".strings", ".xcconfig"
           }
 
-          # Move Java/Kotlin package trees and Room schema namespace.
+          # Move package files individually so overlapping source-set trees merge safely.
+          import shutil
+          package_files = [
+              p for p in root.rglob("*")
+              if p.is_file()
+              and not any(part in excluded_parts for part in p.parts)
+              and "com/blazify/music" in p.as_posix()
+          ]
+          for path in sorted(package_files, key=lambda p: len(p.parts)):
+              new_path = Path(path.as_posix().replace("com/blazify/music", "app/riynk/rymusix"))
+              new_path.parent.mkdir(parents=True, exist_ok=True)
+              if new_path.exists():
+                  if path.read_bytes() != new_path.read_bytes():
+                      raise RuntimeError(f"Package migration collision: {path} -> {new_path}")
+                  path.unlink()
+              else:
+                  shutil.move(str(path), str(new_path))
+          # Remove now-empty legacy package directories.
           for path in sorted(root.rglob("*"), key=lambda p: len(p.parts), reverse=True):
-              if any(part in excluded_parts for part in path.parts):
-                  continue
-              old = "com/blazify/music"
-              if old in path.as_posix():
-                  new_path = Path(path.as_posix().replace(old, "app/riynk/rymusix"))
-                  new_path.parent.mkdir(parents=True, exist_ok=True)
-                  if path.exists():
-                      path.rename(new_path)
+              if path.is_dir() and "com" in path.parts and "blazify" in path.parts:
+                  try:
+                      path.rmdir()
+                  except OSError:
+                      pass
 
           # Rename localized branding resource files.
           for path in list(root.rglob("*blazify_strings.xml")):
