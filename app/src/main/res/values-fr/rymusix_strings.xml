@@ -248,7 +248,7 @@
     <string name="wrapped_total_artists_subtitle">artistes uniques !</string>
     <string name="wrapped_total_songs_title">Vous avez écouté</string>
     <string name="wrapped_total_songs_subtitle">titres uniques !</string>
-    <string name="wrapped_intro_title">RYMUSIX</string>
+    <string name="wrapped_intro_title">BLAZIFY</string>
     <string name="wrapped_intro_subtitle">Il est temps de découvrir ce que vous avez écouté tout au long de cette année…</string>
     <string name="wrapped_intro_button">allons-y !</string>
     <string name="wrapped_logo_content_description">Logo rymusix</string>
@@ -552,7 +552,7 @@
     <string name="credits_github">GitHub</string>
     <string name="credits_view_repo">Consulter le dépôt</string>
     <string name="app_version_info">%1$s • %2$s</string>
-    <string name="rymusix">rymusix</string>
+    <string name="rymusix">BLAZIFY</string>
     <string name="no_account_found">Aucun compte trouvé</string>
     <string name="checking_previous_account">Vérification du compte précédent…</string>
     <string name="restore">Restaurer</string>
@@ -579,7 +579,7 @@
     <string name="lyrics_provider_priority_desc">Faites glisser pour réorganiser les fournisseurs selon vos préférences. Plus la position est élevée, plus la priorité est grande</string>
     <string name="changelog">Journal des modifications</string>
     <string name="changelog_empty">Aucun journal des modifications disponible</string>
-    <string name="github_releases_url">https://github.com/riy4nk/rym-usix/releases</string>
+    <string name="github_releases_url">https://github.com/BlazifyGroup/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Voir sur GitHub</string>
     <string name="current_version">Version actuelle</string>
@@ -948,14 +948,21 @@
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">T %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="developer_heading">Découvrir le développeur</string>
+    <string name="developer_role">Développe rymusix depuis Katmandou</string>
+    <string name="developer_role_short">Développeur, Katmandou</string>
     <string name="developer_star">Étoile</string>
     <string name="update_check_idle">Appuyer pour vérifier</string>
     <string name="update_check_running">Vérification…</string>
     <string name="update_check_latest">Vous avez la dernière version</string>
     <string name="update_check_available">La %1$s est sortie. Appuyez pour l\'obtenir</string>
     <string name="update_check_failed">Vérification impossible. Appuyez pour réessayer</string>
+    <string name="developer_bio">Je développe rymusix seul, en open source. Tout a commencé parce que je voulais un lecteur de musique qui ressemble à ce que j\'imaginais, et les gens n\'arrêtaient pas de m\'en demander une copie. Ce qui entre dans chaque version, c\'est surtout ce que les gens me signalent comme cassé ou manquant.</string>
     <string name="developer_website">Site web</string>
     <string name="developer_github">GitHub</string>
+    <string name="developer_more_apps">Mes autres applis</string>
+    <string name="developer_app_blazix">Vidéos sans pub, hors ligne et en fenêtre</string>
+    <string name="developer_app_blazbuds">Contrôler vos écouteurs sans fil</string>
+    <string name="developer_app_fitevo">Forme, nutrition et entraînements par IA</string>
     <string name="sleep_timer_stop_music_after">Arrêter la musique après</string>
     <string name="sleep_timer_start">DÉMARRER</string>
     <string name="sleep_timer_reset">RÉINITIALISER</string>
@@ -1027,8 +1034,10 @@
     <string name="no_recently_played">Aucun titre écouté récemment.</string>
     <string name="no_recommendations">Pas encore de recommandations.</string>
     <string name="about_developer_role">Développeur</string>
+    <string name="about_me_body">Je suis Rajendra Pandey, un développeur indépendant du Népal qui adore transformer des idées en expériences soignées du quotidien. rymusix, c\'est ma vision du streaming musical — rapide, beau et personnel — construite de zéro avec Kotlin et Jetpack Compose. Je tiens aux petits détails qui rendent une application agréable, et je ne cesse de l\'améliorer. Merci d\'être là et de laisser mon travail faire partie de votre journée.</string>
     <string name="buy_me_a_coffee">M\'offrir un café</string>
     <string name="coffee_dialog_subtitle">Scannez le code pour soutenir rymusix</string>
+    <string name="made_with_love">Fait avec ❤️ par Rajendra Pandey</string>
     <string name="arrange">Organiser</string>
     <string name="created_by_you">Créées par vous</string>
     <string name="artists_you_liked">Artistes que vous aimez</string>
@@ -1713,7 +1722,7 @@
     </plurals>
     <string name="yv_artist_of_year">Artiste de l\'année</string>
     <string name="yv_artist_of_year_line">%1$s a été élu votre artiste de l\'année</string>
-    <string name="yv_folio">RYMUSIX — L\'ANNÉE EN MUSIQUE</string>
+    <string name="yv_folio">BLAZIFY — L\'ANNÉE EN MUSIQUE</string>
     <string name="yv_numbers">LES CHIFFRES</string>
     <string name="yv_contents">CONTENU</string>
     <string name="yv_number">N° %1$s</string>

@@ -48,8 +48,8 @@ signed out.
 
 - Android: https://github.com/riy4nk/rym-usix/releases/latest (the everyday build, casting included)
 - Android without Google services (de-Googled, LineageOS, Huawei): https://github.com/riy4nk/rym-usix/releases/latest
-- Windows and Linux: https://github.com/riy4nk/rym-usix/releases/releases/latest
-- iPhone: https://github.com/riy4nk/rym-usix/releases (sideloaded IPA)
+- Windows and Linux: https://github.com/riy4nk/rym-usix-desktop/releases/latest
+- iPhone: https://github.com/riy4nk/rym-usix-ios/releases/latest (sideloaded IPA)
 - Not on the Google Play Store, because apps that stream audio from YouTube are
   removed from it. Installed by sideloading the APK.
 

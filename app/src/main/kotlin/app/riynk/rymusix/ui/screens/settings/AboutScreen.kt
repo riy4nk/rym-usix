@@ -76,6 +76,7 @@ private const val GITHUB_URL = "https://github.com/riy4nk"
 // this is about the thing itself.
 private const val PROJECT_URL = "https://github.com/riy4nk/rym-usix"
 private const val LICENSE_URL = "https://github.com/riy4nk/rym-usix/blob/rymusix-v3/LICENSE"
+private const val INSTAGRAM_URL = "https://www.instagram.com/riy4nk"
 private const val GITHUB_AVATAR = "https://avatars.githubusercontent.com/u/353579729?v=4"
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -114,7 +115,7 @@ fun AboutScreen(
         ) {
             Column(horizontalAlignment = Alignment.CenterHorizontally) {
                 Image(
-                    painter = painterResource(R.drawable.rymusix_logo_white),
+                    painter = painterResource(R.drawable.blaze_logo_white),
                     contentDescription = null,
                     colorFilter = ColorFilter.tint(onHero),
                     modifier = Modifier.size(88.dp),
@@ -196,6 +197,7 @@ fun AboutScreen(
                 ) {
                     SocialButton(Modifier.weight(1f), R.drawable.language, stringResource(R.string.social_website)) { uriHandler.openUri(WEBSITE_URL) }
                     SocialButton(Modifier.weight(1f), R.drawable.github, stringResource(R.string.social_github)) { uriHandler.openUri(GITHUB_URL) }
+                    SocialButton(Modifier.weight(1f), R.drawable.instagram, stringResource(R.string.social_instagram)) { uriHandler.openUri(INSTAGRAM_URL) }
                 }
 
                 Spacer(Modifier.height(20.dp))
@@ -209,6 +211,8 @@ fun AboutScreen(
                 )
 
                 Spacer(Modifier.height(22.dp))
+
+                app.riynk.rymusix.ui.component.DeveloperApps()
 
                 Spacer(Modifier.height(22.dp))
 

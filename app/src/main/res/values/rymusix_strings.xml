@@ -341,20 +341,24 @@
 <string name="all_genres">All genres</string>
     <string name="fewer_genres">Fewer genres</string>
     <string name="developer_heading">Know about the developer</string>
-    <string name="developer_name" translatable="false">Riyank Azis</string>
-    <string name="developer_role">Maintains rymusix independently</string>
-    <string name="developer_role_short">Developer</string>
+    <string name="developer_name" translatable="false">Rajendra Pandey</string>
+    <string name="developer_role">Builds rymusix, from Kathmandu</string>
+    <string name="developer_role_short">Developer, Kathmandu</string>
     <string name="developer_star">Star</string>
     <string name="update_check_idle">Tap to check</string>
     <string name="update_check_running">Checking\u2026</string>
     <string name="update_check_latest">You have the newest version</string>
     <string name="update_check_available">%1$s is out. Tap to get it</string>
     <string name="update_check_failed">Could not check. Tap to try again</string>
-    <string name="developer_bio">I maintain rymusix as an independent open-source music player. The project builds on upstream open-source work and is improved with care for everyday listening.</string>
+    <string name="developer_bio">I build rymusix on my own, in the open. It began because I wanted a music player that looked the way I thought one should, and people kept asking me for a copy. What goes into each version is mostly what people tell me is broken or missing.</string>
     <string name="developer_website">Website</string>
     <string name="developer_github">GitHub</string>
-    <string name="developer_website_url" translatable="false">https://riy4nk.github.io/rym-usix/</string>
-    <string name="developer_github_url" translatable="false">https://github.com/riy4nk</string>
+    <string name="developer_more_apps">More apps by me</string>
+    <string name="developer_app_blazix">Videos with no ads, offline and in a popup</string>
+    <string name="developer_app_blazbuds">Control your wireless earbuds</string>
+    <string name="developer_app_fitevo">Fitness, food and workouts with AI</string>
+    <string name="developer_website_url" translatable="false">https://rajendrapandey.info.np</string>
+    <string name="developer_github_url" translatable="false">https://github.com/rajendra7169</string>
     <string name="rymusix_repo_url" translatable="false">https://github.com/riy4nk/rym-usix</string>
     <string name="current_version">Current version</string>
     <string name="version_format">Version: %s</string>
@@ -657,7 +661,7 @@
     <string name="wrapped_total_artists_subtitle">unique artists!</string>
     <string name="wrapped_total_songs_title">You\'ve listened to</string>
     <string name="wrapped_total_songs_subtitle">unique songs!</string>
-    <string name="wrapped_intro_title">RYMUSIX</string>
+    <string name="wrapped_intro_title">BLAZIFY</string>
     <string name="wrapped_intro_subtitle">it\'s time to see what you\'ve been listening to all this year…</string>
     <string name="wrapped_intro_button">let\'s go!</string>
     <string name="wrapped_logo_content_description">rymusix Logo</string>
@@ -1153,7 +1157,7 @@
     <string name="like_what_i_do">Like what I do?</string>
     <string name="buy_mo_a_coffee">Buy me a coffee!</string>
     <string name="community_and_info">Community &amp; Info</string>
-    <string name="rymusix">rymusix</string>
+    <string name="rymusix">BLAZIFY</string>
     <string name="wanna_play_favorite_song">Want to play their favorite song?</string>
     <string name="yeah">Yeah!</string>
     <string name="stands_with_palestine">This project stands with Palestine 🇵🇸</string>
@@ -1299,10 +1303,10 @@
     <string name="no_recommendations">No recommendations yet.</string>
     <!-- About page -->
     <string name="about_developer_role">Developer</string>
-    <string name="about_me_body">I'm Riyank Azis, maintainer of rymusix. I work on this open-source music player to make everyday listening simple, personal and reliable. Thanks for using the project and supporting its development.</string>
+    <string name="about_me_body">I\'m Rajendra Pandey, an independent app developer from Nepal who loves turning ideas into polished, everyday experiences. rymusix is my take on music streaming: fast, beautiful and personal, crafted from the ground up with Kotlin and Jetpack Compose. I care about the little details that make an app feel effortless, and I\'m always tinkering to make it better. Thanks for being here and letting my work be part of your day.</string>
     <string name="buy_me_a_coffee">Buy me a coffee</string>
     <string name="coffee_dialog_subtitle">Scan the code to support rymusix</string>
-    <string name="made_with_love">Made with ❤️ by Riyank Azis</string>
+    <string name="made_with_love">Made with ❤️ by Rajendra Pandey</string>
     <string name="about_open_source">Free and open source under GPL-3.0</string>
     <string name="arrange">Arrange</string>
     <!-- Library redesign -->
@@ -1919,7 +1923,7 @@
     </plurals>
     <string name="yv_artist_of_year">Artist of the year</string>
     <string name="yv_artist_of_year_line">%1$s was your artist of the year</string>
-    <string name="yv_folio">RYMUSIX — YEAR IN MUSIC</string>
+    <string name="yv_folio">BLAZIFY — YEAR IN MUSIC</string>
     <string name="yv_numbers">THE NUMBERS</string>
     <string name="yv_contents">CONTENTS</string>
     <string name="yv_number">NO. %1$s</string>

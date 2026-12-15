@@ -217,7 +217,7 @@
     <string name="lyrics_offset">歌詞のタイミングを調整</string>
     <string name="google_cast_description">Chromecastなどのキャスト対応のデバイスに音声をキャストできます</string>
     <string name="last_fm_send_likes">高評価/低評価を反映</string>
-    <string name="last_fm_send_likes_description">rymusixで曲に高評価/低評価をつけると、Last.fmでもラブ/アンラブされます</string>
+    <string name="last_fm_send_likes_description">Blazifyで曲に高評価/低評価をつけると、Last.fmでもラブ/アンラブされます</string>
     <string name="edit_desc">タイトルやアーティスト名を編集します</string>
     <string name="start_radio_desc">この項目をもとにラジオを開始します</string>
     <string name="play_next_desc">キューの先頭に追加します</string>
@@ -234,7 +234,7 @@
     <string name="pure_black_mini_player">ピュアブラックのミニプレーヤー</string>
     <string name="listen_together">rym-usix Together</string>
     <string name="play_pause">再生/停止</string>
-    <string name="wrapped_intro_title">RYMUSIX</string>
+    <string name="wrapped_intro_title">BLAZIFY</string>
     <string name="apple_music_style">Apple Music</string>
     <string name="karaoke">カラオケ</string>
     <string name="none">なし</string>
@@ -298,7 +298,7 @@
     <string name="crash_title">アプリがクラッシュしました</string>
     <string name="crash_share_logs">クラッシュログを共有</string>
     <string name="crash_share_title">クラッシュレポートを共有</string>
-    <string name="crash_report_subject">rymusixのクラッシュレポート</string>
+    <string name="crash_report_subject">Blazifyのクラッシュレポート</string>
     <string name="crash_close">閉じる</string>
     <string name="crash_no_log">クラッシュログがありません</string>
     <string name="palette_dynamic">ダイナミック</string>
@@ -369,7 +369,7 @@
     <string name="wrapped_total_songs_subtitle">ユニークな曲たち！</string>
     <string name="wrapped_intro_subtitle">今年聴いてきた曲を振り返る時が来ました…</string>
     <string name="wrapped_intro_button">さあ、始めよう！</string>
-    <string name="wrapped_logo_content_description">rymusixロゴ</string>
+    <string name="wrapped_logo_content_description">Blazifyロゴ</string>
     <string name="wrapped_ready_title">あなたのWrappedが完成しました！</string>
     <string name="wrapped_ready_subtitle">今年あなたが夢中になった音楽を見てみましょう…</string>
     <string name="wrapped_thank_you">聴いてくれてありがとう！</string>
@@ -388,15 +388,15 @@
     <string name="error_eq_apply_failed">イコライザープロファイルを適用できません：%1$s</string>
     <string name="casting_to">%sにキャスト中</string>
     <string name="progress_percent">進行状況：%s%%</string>
-    <string name="listening_to_rymusix">rymusixで再生中</string>
+    <string name="listening_to_rymusix">Blazifyで再生中</string>
     <string name="failed_to_create_image">画像の作成に失敗しました：%s</string>
     <string name="error_playing">再生中にエラーが発生しました</string>
     <string name="failed_to_parse_proxy">プロキシURLを解析できません</string>
     <string name="error_playback_failed">再生に失敗しました</string>
     <string name="no_song_playing">再生中の曲はありません</string>
-    <string name="tap_to_open">タップしてrymusixを開く</string>
+    <string name="tap_to_open">タップしてBlazifyを開く</string>
     <string name="previous">前へ</string>
-    <string name="tap_to_play">タップしてrymusixを開く</string>
+    <string name="tap_to_play">タップしてBlazifyを開く</string>
     <string name="listen_together_you_are_host">あなたはホストです</string>
     <string name="listen_together_you_are_guest">あなたはゲストです</string>
     <string name="listen_together_join_requests">参加リクエスト</string>
@@ -481,7 +481,7 @@
     <string name="clear_recognition_history_confirm">認識履歴をすべて削除しますか？</string>
     <string name="delete_from_history">履歴から削除</string>
     <string name="re_listen">もう一度聴く</string>
-    <string name="play_on_app">rymusixで再生</string>
+    <string name="play_on_app">Blazifyで再生</string>
     <string name="map_csv_columns">CSV列の対応設定</string>
     <string name="first_row_is_header">1行目をヘッダーとして扱う</string>
     <string name="artist_name_column">アーティスト名の列</string>
@@ -561,7 +561,7 @@
     <string name="lyrics_provider_priority_desc">ドラッグして提供元を並び替えます。上にあるほど優先順位が高くなります</string>
     <string name="changelog">変更履歴</string>
     <string name="changelog_empty">変更履歴はありません</string>
-    <string name="github_releases_url">https://github.com/riy4nk/rym-usix/releases</string>
+    <string name="github_releases_url">https://github.com/BlazifyGroup/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">GitHubを開く</string>
     <string name="current_version">バージョン</string>
@@ -604,7 +604,7 @@
     <string name="like_what_i_do">私の活動を気に入ってもらえましたか？</string>
     <string name="buy_mo_a_coffee">コーヒーをおごる</string>
     <string name="community_and_info">コミュニティと情報</string>
-    <string name="rymusix">rymusix</string>
+    <string name="rymusix">BLAZIFY</string>
     <string name="wanna_play_favorite_song">お気に入りの曲を再生しますか？</string>
     <string name="yeah">はい</string>
     <string name="stands_with_palestine">このプロジェクトはパレスチナを支持しています 🇵🇸</string>
@@ -748,7 +748,7 @@
     <string name="recognition_notification_processing">認識中…</string>
     <string name="recognition_notification_no_match">一致する曲が見つかりませんでした</string>
     <string name="recognition_notification_failed">認識に失敗しました</string>
-    <string name="listen_on_rymusix">rymusixで聴く</string>
+    <string name="listen_on_rymusix">Blazifyで聴く</string>
     <string name="android_auto">Android Auto</string>
     <string name="android_auto_visible_sections">表示する項目</string>
     <string name="android_auto_reorder_hint">項目をタップするとオン/オフを切り替えられます。長押しで並び替えができます。先頭の項目がデフォルトで表示されます</string>
@@ -884,14 +884,21 @@
     <string name="auto_radio_queue">自動ラジオキュー</string>
     <string name="auto_radio_queue_desc">検索やホームから曲を再生したときに、ラジオのキューを自動で作成</string>
     <string name="developer_heading">開発者について</string>
+    <string name="developer_role">カトマンズで rymusix を開発</string>
+    <string name="developer_role_short">開発者、カトマンズ</string>
     <string name="developer_star">スター</string>
     <string name="update_check_idle">タップして確認</string>
     <string name="update_check_running">確認中…</string>
     <string name="update_check_latest">最新バージョンです</string>
     <string name="update_check_available">%1$s が公開されました。タップして入手</string>
     <string name="update_check_failed">確認できませんでした。タップして再試行</string>
+    <string name="developer_bio">rymusix は私ひとりで、オープンに作っています。自分が思い描く見た目の音楽プレーヤーが欲しくて始めたところ、コピーが欲しいという声が続きました。各バージョンに入る内容の多くは、壊れている・足りないと皆さんが教えてくれたことです。</string>
     <string name="developer_website">ウェブサイト</string>
     <string name="developer_github">GitHub</string>
+    <string name="developer_more_apps">私が作った他のアプリ</string>
+    <string name="developer_app_blazix">広告なし・オフライン・ポップアップで動画</string>
+    <string name="developer_app_blazbuds">ワイヤレスイヤホンを操作</string>
+    <string name="developer_app_fitevo">AIでフィットネス・食事・ワークアウト</string>
     <string name="sleep_timer_stop_music_after">音楽を停止するまで</string>
     <string name="sleep_timer_start">開始</string>
     <string name="sleep_timer_reset">リセット</string>
@@ -1013,8 +1020,10 @@
     <string name="no_recently_played">最近再生した曲はまだありません。</string>
     <string name="no_recommendations">おすすめはまだありません。</string>
     <string name="about_developer_role">開発者</string>
+    <string name="about_me_body">ネパールの個人アプリ開発者、Rajendra Pandey です。アイデアを、毎日使える丁寧な体験に仕上げるのが好きです。rymusix は、速く、美しく、自分らしい音楽ストリーミングを目指して、Kotlin と Jetpack Compose でゼロから作ったアプリです。アプリを心地よく使えるようにする小さなこだわりを大切にしていて、いつも改良を続けています。ここに来てくれて、私の作品をあなたの一日の一部にしてくれてありがとうございます。</string>
     <string name="buy_me_a_coffee">コーヒーをおごる</string>
     <string name="coffee_dialog_subtitle">コードをスキャンして rymusix を応援</string>
+    <string name="made_with_love">Rajendra Pandey が ❤️ を込めて制作</string>
     <string name="arrange">並べ替え</string>
     <string name="created_by_you">あなたが作成</string>
     <string name="artists_you_liked">高く評価したアーティスト</string>
@@ -1204,7 +1213,7 @@
     <string name="listenbrainz_get_token_desc">ListenBrainzの設定ページを開きます</string>
     <string name="listenbrainz_forget">このトークンを削除</string>
     <string name="listenbrainz_forget_desc">送信を停止し、このスマートフォンからトークンを削除します</string>
-    <string name="sponsorblock_desc">SponsorBlockのコミュニティによるマークを使って、ミュージックビデオのトーク、クレジット、スポンサー部分をスキップします。rymusixはコードの先頭数文字だけで問い合わせるため、何を再生しているかがサーバーに伝わることはありません。</string>
+    <string name="sponsorblock_desc">SponsorBlockのコミュニティによるマークを使って、ミュージックビデオのトーク、クレジット、スポンサー部分をスキップします。Blazifyはコードの先頭数文字だけで問い合わせるため、何を再生しているかがサーバーに伝わることはありません。</string>
     <string name="sponsorblock_categories">スキップする内容</string>
     <string name="sponsorblock_non_music">音楽以外のすべて</string>
     <string name="sponsorblock_sponsor">スポンサー</string>
@@ -1237,7 +1246,7 @@
     <string name="lastfm_own_key">自分のLast.fm APIキー</string>
     <string name="lastfm_own_key_set">追加済み</string>
     <string name="lastfm_own_key_missing">ログインする前に必要です</string>
-    <string name="lastfm_own_key_explain">このバージョンのrymusixにはLast.fmのキーが含まれていません。Last.fmで無料のキーを2分ほどで作成し、APIキーと共有シークレットをここに貼り付けてください。</string>
+    <string name="lastfm_own_key_explain">このバージョンのBlazifyにはLast.fmのキーが含まれていません。Last.fmで無料のキーを2分ほどで作成し、APIキーと共有シークレットをここに貼り付けてください。</string>
     <string name="lastfm_own_key_create">Last.fmでキーを作成</string>
     <string name="lastfm_api_key">APIキー</string>
     <string name="lastfm_shared_secret">共有シークレット</string>
@@ -1248,7 +1257,7 @@
     <string name="add_to_library_hint">ライブラリに保存します</string>
     <string name="remove_from_library_hint">ライブラリから外します</string>
     <string name="listen_together_song_hint">ルームで友達と同時に再生します</string>
-    <string name="listen_together_host_not_allowed">このサーバーではまだrymusixでルームを作成できません。他の人が作ったルームには参加できます。</string>
+    <string name="listen_together_host_not_allowed">このサーバーではまだBlazifyでルームを作成できません。他の人が作ったルームには参加できます。</string>
     <string name="song_not_found">曲が見つかりませんでした</string>
     <string name="song_not_found_hint">スマートフォンを音楽に近づけ、歌声やはっきりしたメロディーの部分で、もう一度お試しください。</string>
     <string name="finding_the_song">曲を探しています…</string>
@@ -1263,7 +1272,7 @@
     <string name="jump_to_playing">再生中の曲へ移動</string>
     <string name="share_playlist">プレイリストを共有</string>
     <string name="share_playlist_ways">リンク、またはカメラで読み取るコード</string>
-    <string name="share_playlist_hint">rymusixがあれば誰でもこれを開いてプレイリストを保存できます。曲の情報はリンク自体に含まれ、どのウェブサイトも経由しません。</string>
+    <string name="share_playlist_hint">Blazifyがあれば誰でもこれを開いてプレイリストを保存できます。曲の情報はリンク自体に含まれ、どのウェブサイトも経由しません。</string>
     <string name="shared_playlist_title">このプレイリストを保存しますか？</string>
     <string name="shared_playlist_kept">%2$d曲中%1$d曲を保存しました</string>
     <string name="shared_playlist_failed">プレイリストを保存できませんでした</string>
@@ -1295,7 +1304,7 @@
     <string name="offline_mix">このスマートフォンに保存済み</string>
     <string name="offline_mix_empty">接続がなく、このスマートフォンに保存された曲もまだありません。オフラインで聴くには曲をダウンロードしてください。</string>
     <string name="accounts_and_channels">アカウントとチャンネル</string>
-    <string name="accounts_restart_note">選んだアカウントでrymusixが再起動し、そのプレイリストとライブラリが読み込まれます。ダウンロードはそのまま残ります。</string>
+    <string name="accounts_restart_note">選んだアカウントでBlazifyが再起動し、そのプレイリストとライブラリが読み込まれます。ダウンロードはそのまま残ります。</string>
     <string name="accounts_channels_heading">このアカウントのチャンネル</string>
     <string name="accounts_other_heading">その他のアカウント</string>
     <string name="accounts_add_another">別のアカウントを追加</string>
@@ -1478,7 +1487,7 @@
     <string name="together_up_next">次に%d曲</string>
     <string name="together_suggested_by">%sさんが提案</string>
     <string name="together_share_invite">共有</string>
-    <string name="together_invite_text">rymusixで一緒に聴こう。ルーム %1$s: %2$s</string>
+    <string name="together_invite_text">Blazifyで一緒に聴こう。ルーム %1$s: %2$s</string>
     <string name="together_qr">QRコード</string>
     <string name="together_scan_to_join">スキャンして参加</string>
     <string name="together_scan_desc">スマホのカメラをこのコードに向けると招待が開きます。</string>
@@ -1490,7 +1499,7 @@
     <string name="wrapped_msg_3_reveal">**%d分**。短く、潔く、要点だけ。</string>
     <string name="wrapped_msg_4_tease">沈黙は金、と言うけれど…</string>
     <string name="wrapped_msg_4_reveal">あなたが選んだのは**%d分**の音でした。</string>
-    <string name="wrapped_msg_5_tease">rymusixに来たばかりみたいですね…</string>
+    <string name="wrapped_msg_5_tease">Blazifyに来たばかりみたいですね…</string>
     <string name="wrapped_msg_5_reveal">それでも**%d分**も音楽に捧げてくれました。</string>
     <string name="wrapped_msg_6_tease">音楽以外の毎日も充実してるんですね。</string>
     <string name="wrapped_msg_6_reveal">**%d分**はちょうどいいバランス。素敵です。</string>

@@ -263,7 +263,7 @@
     <string name="wrapped_total_artists_subtitle">ulike artistar</string>
     <string name="wrapped_total_songs_title">Du høyrde på</string>
     <string name="wrapped_total_songs_subtitle">ulike songar</string>
-    <string name="wrapped_intro_title">RYMUSIX</string>
+    <string name="wrapped_intro_title">BLAZIFY</string>
     <string name="wrapped_intro_subtitle">Det er på tide å sjå på kva du har høyrt på i år!</string>
     <string name="wrapped_intro_button">Set i gang!</string>
     <string name="wrapped_logo_content_description">rymusix-merket</string>
@@ -351,4 +351,8 @@
     <string name="report_problem_email">Send det som e-post</string>
     <string name="report_problem_open">Opna feilsporinga</string>
     <string name="report_problem_copy">Kopier det til utklippstavla</string>
+    <string name="developer_more_apps">Fleire appar frå meg</string>
+    <string name="developer_app_blazix">Videoar utan reklame, fråkopla og i eige vindauge</string>
+    <string name="developer_app_blazbuds">Styr dei trådlause øyreproppane dine</string>
+    <string name="developer_app_fitevo">Trening, mat og økter med KI</string>
 </resources>
