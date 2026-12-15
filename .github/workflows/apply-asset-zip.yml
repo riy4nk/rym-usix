@@ -19,7 +19,7 @@ jobs:
         shell: bash
         run: |
           python3 - <<'PY'
-          import csv, hashlib, io, pathlib, re, zipfile
+          import csv, hashlib, io, pathlib, zipfile
           from xml.etree import ElementTree as ET
 
           root = pathlib.Path(".")
@@ -122,16 +122,16 @@ jobs:
 
           styles = root / "app/src/main/res/values-v31/styles.xml"
           text = styles.read_text(encoding="utf-8")
-          pattern = r'(?s)    <!-- Android 12\\+:.*?-->\\s*<style name="Theme\\.Rymusix\\.Splash" parent="Theme\\.Rymusix">.*?</style>'
+          comment_start = text.index("    <!-- Android 12+:")
+          style_start = text.index('<style name="Theme.Rymusix.Splash"', comment_start)
+          style_end = text.index("</style>", style_start) + len("</style>")
           new_style = """    <!-- Android 12+: use the same cat artwork as the launcher and home header. -->
               <style name="Theme.Rymusix.Splash" parent="Theme.Rymusix">
                   <item name="android:windowBackground">#000000</item>
                   <item name="android:windowSplashScreenBackground">#000000</item>
                   <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_fg_rymusix</item>
               </style>"""
-          text, count = re.subn(pattern, new_style, text, count=1)
-          if count != 1:
-              raise SystemExit("Could not find the Android 12 splash style block.")
+          text = text[:comment_start] + new_style + text[style_end:]
           styles.write_text(text, encoding="utf-8")
 
           xml_paths = [
