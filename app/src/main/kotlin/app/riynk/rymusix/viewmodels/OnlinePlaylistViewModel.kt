@@ -13,8 +13,6 @@ import androidx.lifecycle.viewModelScope
 import app.riynk.rymusix.innertube.YouTube
 import app.riynk.rymusix.innertube.models.PlaylistItem
 import app.riynk.rymusix.innertube.models.SongItem
-import app.riynk.rymusix.innertube.models.filterVideoSongs
-import app.riynk.rymusix.constants.HideVideoSongsKey
 import app.riynk.rymusix.db.MusicDatabase
 import app.riynk.rymusix.utils.dataStore
 import app.riynk.rymusix.utils.get
@@ -324,13 +322,12 @@ class OnlinePlaylistViewModel @Inject constructor(
         fetchInitialPlaylistData() // This will also restart proactive loading if applicable
     }
 
-    private fun applySongFilters(songs: List<SongItem>): List<SongItem> {
-        val hideVideoSongs = context.dataStore.get(HideVideoSongsKey, false)
-        return songs
+    // A playlist someone opened shows all of it: with "Hide video songs" on, a playlist of music
+    // videos said "The playlist is empty". That setting is for search results and radio.
+    private fun applySongFilters(songs: List<SongItem>): List<SongItem> =
+        songs
             .filterNot { it.setVideoId != null && it.setVideoId in removedSetVideoIds }
             .distinctBy { it.id }
-            .filterVideoSongs(hideVideoSongs)
-    }
 
     override fun onCleared() {
         super.onCleared()

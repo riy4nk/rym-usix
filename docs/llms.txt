@@ -57,5 +57,5 @@ signed out.
 
 - Website: https://riy4nk.github.io/rym-usix/
 - Source: https://github.com/riy4nk/rym-usix
-- Roadmap: https://github.com/riy4nk/rym-usix/blob/rymusix-v3/ROADMAP.md
+- Roadmap: https://github.com/riy4nk/rym-usix/blob/main/ROADMAP.md
 - Licence: GPL-3.0
