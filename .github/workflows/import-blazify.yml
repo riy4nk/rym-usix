@@ -106,6 +106,8 @@ jobs:
 
           replacements = [
               ("com.blazify.music", "app.riynk.rymusix"),
+              ("rajendra7169.github.io", "riy4nk.github.io"),
+              ("/blazify/", "/rym-usix/"),
               ("com.blazify.innertube", "app.riynk.rymusix.innertube"),
               ("com/blazify/innertube", "app/riynk/rymusix/innertube"),
               ("com/blazify/music", "app/riynk/rymusix"),
