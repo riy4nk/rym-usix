@@ -36,24 +36,32 @@ jobs:
             ln -s android-37.0 "$ANDROID_SDK_ROOT/platforms/android-37"
           fi
       - uses: gradle/actions/setup-gradle@v4
-      - name: Restore persistent Android debug keystore
+      - name: Restore persistent release keystore
         env:
-          RYMUSIX_DEBUG_KEYSTORE_BASE64: ${{ secrets.RYMUSIX_DEBUG_KEYSTORE_BASE64 }}
+          RYMUSIX_RELEASE_KEYSTORE_BASE64: ${{ secrets.RYMUSIX_RELEASE_KEYSTORE_BASE64 }}
         run: |
-          if [ -z "$RYMUSIX_DEBUG_KEYSTORE_BASE64" ]; then
-            echo "::error::Add RYMUSIX_DEBUG_KEYSTORE_BASE64 to GitHub Actions secrets."
+          if [ -z "$RYMUSIX_RELEASE_KEYSTORE_BASE64" ]; then
+            echo "::error::Add RYMUSIX_RELEASE_KEYSTORE_BASE64 to GitHub Actions secrets."
             exit 1
           fi
-          mkdir -p "$HOME/.android"
-          printf '%s' "$RYMUSIX_DEBUG_KEYSTORE_BASE64" | base64 --decode > "$HOME/.android/debug.keystore"
-          test -s "$HOME/.android/debug.keystore"
-          keytool -list -keystore "$HOME/.android/debug.keystore" -storepass android -alias androiddebugkey
-      - name: Build FOSS debug APK
-        run: ./gradlew :app:assembleFossDebug
-      - name: Upload FOSS debug APK
+          mkdir -p app/keystore
+          printf '%s' "$RYMUSIX_RELEASE_KEYSTORE_BASE64" | base64 --decode > app/keystore/release.keystore
+          test -s app/keystore/release.keystore
+      - name: Build FOSS release APK
+        env:
+          STORE_PASSWORD: ${{ secrets.RYMUSIX_RELEASE_STORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.RYMUSIX_RELEASE_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.RYMUSIX_RELEASE_KEY_PASSWORD }}
+        run: |
+          if [ -z "$STORE_PASSWORD" ] || [ -z "$KEY_ALIAS" ] || [ -z "$KEY_PASSWORD" ]; then
+            echo "::error::Add RYMUSIX_RELEASE_STORE_PASSWORD, RYMUSIX_RELEASE_KEY_ALIAS, and RYMUSIX_RELEASE_KEY_PASSWORD to GitHub Actions secrets."
+            exit 1
+          fi
+          ./gradlew :app:assembleFossRelease
+      - name: Upload FOSS release APK
         uses: actions/upload-artifact@v4
         with:
-          name: rym-usix-foss-debug-apk
-          path: app/build/outputs/apk/foss/debug/*.apk
+          name: rym-usix-foss-release-apk
+          path: app/build/outputs/apk/foss/release/*.apk
           if-no-files-found: error
           retention-days: 14
