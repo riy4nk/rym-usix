@@ -114,7 +114,7 @@ fun AboutScreen(
         ) {
             Column(horizontalAlignment = Alignment.CenterHorizontally) {
                 Image(
-                    painter = painterResource(R.drawable.blaze_logo_white),
+                    painter = painterResource(R.drawable.rymusix_logo_white),
                     contentDescription = null,
                     colorFilter = ColorFilter.tint(onHero),
                     modifier = Modifier.size(88.dp),
