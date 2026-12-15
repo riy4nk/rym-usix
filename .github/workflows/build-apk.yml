@@ -37,10 +37,12 @@ jobs:
       - name: Check for legacy app branding
         shell: bash
         run: |
-          if grep -RniE 'Blazify|BLAZIFY|blaze_' app/src \
-            --exclude='ListenTogetherServers.kt' \
+          MATCHES="$(grep -RniE 'Blazify|BLAZIFY|blaze_' app/src \
             --include='*.kt' --include='*.java' --include='*.xml' \
-            --include='*.json'; then
+            --include='*.json' \
+            | grep -vE 'ListenTogetherServers[.]kt:|baseline-prof[.]txt:' || true)"
+          if [ -n "$MATCHES" ]; then
+            echo "$MATCHES"
             echo "::error::Legacy Blaze branding remains in app sources."
             exit 1
           fi
