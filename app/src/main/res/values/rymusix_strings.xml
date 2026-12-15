@@ -657,7 +657,7 @@
     <string name="wrapped_total_artists_subtitle">unique artists!</string>
     <string name="wrapped_total_songs_title">You\'ve listened to</string>
     <string name="wrapped_total_songs_subtitle">unique songs!</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">RYMUSIX</string>
     <string name="wrapped_intro_subtitle">it\'s time to see what you\'ve been listening to all this year…</string>
     <string name="wrapped_intro_button">let\'s go!</string>
     <string name="wrapped_logo_content_description">rymusix Logo</string>
@@ -1153,7 +1153,7 @@
     <string name="like_what_i_do">Like what I do?</string>
     <string name="buy_mo_a_coffee">Buy me a coffee!</string>
     <string name="community_and_info">Community &amp; Info</string>
-    <string name="rymusix">BLAZIFY</string>
+    <string name="rymusix">RYMUSIX</string>
     <string name="wanna_play_favorite_song">Want to play their favorite song?</string>
     <string name="yeah">Yeah!</string>
     <string name="stands_with_palestine">This project stands with Palestine 🇵🇸</string>
@@ -1919,7 +1919,7 @@
     </plurals>
     <string name="yv_artist_of_year">Artist of the year</string>
     <string name="yv_artist_of_year_line">%1$s was your artist of the year</string>
-    <string name="yv_folio">BLAZIFY — YEAR IN MUSIC</string>
+    <string name="yv_folio">RYMUSIX — YEAR IN MUSIC</string>
     <string name="yv_numbers">THE NUMBERS</string>
     <string name="yv_contents">CONTENTS</string>
     <string name="yv_number">NO. %1$s</string>
