@@ -277,7 +277,6 @@ jobs:
                   updated = updated.replace("Blaze", "Rymusix")
                   updated = updated.replace("blaze", "rymusix")
                   updated = updated.replace("https://www.instagram.com/raja.indra7169", "https://www.instagram.com/riy4nk")
-# Keep relative maintainer.svg paths intact for localized pages.
                   updated = updated.replace("https://www.github.com/riy4nk/", "https://github.com/riy4nk")
                   updated = updated.replace("/blob/main/ROADMAP.md", "/blob/rymusix-v3/ROADMAP.md")
                   updated = updated.replace("/blob/main/LICENSE", "/blob/rymusix-v3/LICENSE")
@@ -447,6 +446,10 @@ jobs:
             exit 1
           fi
           if grep -R -n -E 'one person in Kathmandu|written by one person in Kathmandu|Developer · Kathmandu|Made in Nepal' docs; then
+          if grep -R -n -F '../https://' docs; then
+            echo "Broken localized image URL remains on the website."
+            exit 1
+          fi
             echo "Legacy maintainer location remains on the website."
             exit 1
           fi
