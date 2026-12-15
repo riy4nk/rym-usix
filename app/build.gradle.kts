@@ -205,6 +205,27 @@ android {
     }
 
     buildTypes {
+        beta {
+            initWith(getByName("release"))
+            applicationIdSuffix = ".beta"
+            versionNameSuffix = "-beta"
+            isDebuggable = false
+            if (appNameOverride == null) {
+                resValue("string", "app_name", "rymusix Beta")
+            }
+            // Beta builds use the same persistent signing identity as release so
+            // beta APKs can be updated in place across workflow runs.
+            signingConfig =
+                if (file("keystore/release.keystore").exists() &&
+                    releaseStorePassword != null &&
+                    releaseKeyAlias != null &&
+                    releaseKeyPassword != null
+                ) {
+                    signingConfigs.getByName("release")
+                } else {
+                    signingConfigs.getByName("debug")
+                }
+        }
         release {
             // AGP stamps the git commit into META-INF/version-control-info.textproto,
             // which makes the APK depend on how the source arrived rather than
