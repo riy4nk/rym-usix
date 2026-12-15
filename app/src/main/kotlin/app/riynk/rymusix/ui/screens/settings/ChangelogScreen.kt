@@ -89,9 +89,10 @@ fun ChangelogScreen(
                     Updater.compareVersions(BuildConfig.VERSION_NAME, release.tagName) >= 0 &&
                     bundled.none { it.tagName == release.tagName }
             }
+            // Keep this screen focused on the single newest release.
             releases = (bundled + extra).sortedWith { a, b ->
                 Updater.compareVersions(b.tagName, a.tagName)
-            }
+            }.take(1)
         }
         isLoading = false
     }
