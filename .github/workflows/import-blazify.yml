@@ -282,7 +282,7 @@ jobs:
               s = s.replace('https://www.instagram.com/raja.indra7169', 'https://github.com/riy4nk')
               s = s.replace('https://github.com/riy4nk.png', 'https://avatars.githubusercontent.com/u/353579729?v=4')
               s = s.replace("Rajendra Pandey", "Riyank Azis")
-              s = "\\n".join(line for line in s.splitlines() if "R.drawable.instagram" not in line and "INSTAGRAM_URL" not in line) + "\\n"
+              s = "\n".join(line for line in s.splitlines() if "R.drawable.instagram" not in line and "INSTAGRAM_URL" not in line) + "\n"
               about.write_text(s, encoding="utf-8")
 
           readme = """# rym-usix
