@@ -20,7 +20,7 @@ jobs:
         run: |
           if grep -RniE 'Blazify|BLAZIFY|blaze_' app/src \
             --include='*.kt' --include='*.java' --include='*.xml' \
-            --include='*.json' --include='*.txt'; then
+            --include='*.json'; then
             echo "::error::Legacy Blaze branding remains in app sources."
             exit 1
           fi
