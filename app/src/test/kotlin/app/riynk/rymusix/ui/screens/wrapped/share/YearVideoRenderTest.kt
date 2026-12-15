@@ -82,7 +82,7 @@ class YearVideoRenderTest {
                 introYour = "Your 2026", introInMusic = "in music.", minutesLabel = "Minutes listened", days = "That's 33 days of sound.",
                 songsPlayed = "songs played", artists = "artists", topSong = "Your top song", plays = { "$it plays this year" }, playsShort = { "$it plays" },
                 artistOfYear = "Artist of the year", artistOfYearLine = { "$it was your artist of the year" }, title = "Rajendra's 2026",
-                folio = "BLAZIFY — YEAR IN MUSIC", numbers = "THE NUMBERS", contents = "CONTENTS", number = { "NO. $it" },
+                folio = "RYM-USIX — YEAR IN MUSIC", numbers = "THE NUMBERS", contents = "CONTENTS", number = { "NO. $it" },
                 inThisIssue = "In this issue", issueFor = "Five songs, one year.", noLyrics = { "No synced lyrics for this one. It played $it times anyway." },
                 recap = "48,213 minutes · 2,941 songs · 418 artists",
             )

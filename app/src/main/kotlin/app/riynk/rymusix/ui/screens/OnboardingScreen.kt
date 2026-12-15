@@ -85,7 +85,7 @@ import app.riynk.rymusix.ui.screens.settings.ThemePhoneMock
 import app.riynk.rymusix.ui.screens.settings.MockPhoneWidth
 import app.riynk.rymusix.ui.screens.settings.MockPhoneHeight
 import app.riynk.rymusix.ui.screens.settings.ThemePhonePreview
-import app.riynk.rymusix.ui.theme.BlazifyTheme
+import app.riynk.rymusix.ui.theme.RymusixTheme
 import app.riynk.rymusix.ui.theme.RymusixGradientEnd
 import app.riynk.rymusix.ui.theme.RymusixThemeColor
 import com.materialkolor.PaletteStyle
@@ -396,7 +396,7 @@ private fun OnboardInterior(screen: OnboardScreen) {
  */
 @Composable
 private fun TogetherSampleInterior(accent: Color, pureBlack: Boolean) {
-    BlazifyTheme(darkTheme = true, pureBlack = pureBlack, themeColor = accent) {
+    RymusixTheme(darkTheme = true, pureBlack = pureBlack, themeColor = accent) {
         val cs = MaterialTheme.colorScheme
         Column(
             modifier = Modifier
@@ -414,7 +414,7 @@ private fun TogetherSampleInterior(accent: Color, pureBlack: Boolean) {
                 Spacer(Modifier.width(6.dp))
                 Image(painterResource(R.drawable.rymusix_logo), null, modifier = Modifier.size(9.dp))
                 Spacer(Modifier.width(4.dp))
-                Text(stringResource(R.string.blaze_together), color = cs.onSurface, fontSize = 9.sp, lineHeight = 10.sp)
+                Text(stringResource(R.string.rymusix_together), color = cs.onSurface, fontSize = 9.sp, lineHeight = 10.sp)
             }
 
             // Connection card.
@@ -608,7 +608,7 @@ private val HubPreviewHeight = 425.dp
  */
 @Composable
 private fun LookAndFeelSampleInterior(accent: Color, pureBlack: Boolean) {
-    BlazifyTheme(darkTheme = true, pureBlack = pureBlack, themeColor = accent) {
+    RymusixTheme(darkTheme = true, pureBlack = pureBlack, themeColor = accent) {
         val cs = MaterialTheme.colorScheme
         BoxWithConstraints(Modifier.fillMaxSize().background(cs.background)) {
             // The hub's own preview, laid out at its real size and shrunk to fit,

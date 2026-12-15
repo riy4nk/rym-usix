@@ -33,7 +33,7 @@ import java.util.concurrent.TimeUnit
  * may have it cached from before the move.
  */
 object PlayerDatesStore {
-    private const val TAG = "Blazify_CipherDates"
+    private const val TAG = "Rymusix_CipherDates"
 
     // Our copy first, then its CDN mirror for networks that block raw GitHub, then the
     // registry our copy is kept in step with. The first one that gives any dates wins.

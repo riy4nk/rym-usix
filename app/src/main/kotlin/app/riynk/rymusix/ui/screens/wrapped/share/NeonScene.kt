@@ -105,7 +105,7 @@ internal class NeonScene(
     private val introYour = bakeGlowText(s.introYour.substringBefore(d.year.toString()).trim().uppercase().ifEmpty { s.introYour.uppercase() }, paint(f.bigShoulders, 210f, TEXT), CYAN)
     private val introYear = bakeGlowText(d.year.toString(), paint(f.bigShoulders, 400f, TEXT), AMBER, 1.4f)
     private val introMusic = bakeGlowText(s.introInMusic.trimEnd('.').uppercase(), paint(f.bigShoulders, 210f, TEXT), CYAN)
-    private val introName = layout(s.title.uppercase() + " · BLAZIFY", paint(f.mono, 30f, text70, 500, .08f), 936)
+    private val introName = layout(s.title.uppercase() + " · RYM-USIX", paint(f.mono, 30f, text70, 500, .08f), 936)
 
     private val statLabel = bakeGlowText(s.minutesLabel.uppercase(), paint(f.mono, 32f, TEXT, 500, .08f), CYAN, .6f)
     private val bigNum = paint(f.bigShoulders, 360f, tube(AMBER)).apply { fontFeatureSettings = "tnum"; setShadowLayer(24f, 0f, 0f, withAlpha(AMBER, .5f)) }

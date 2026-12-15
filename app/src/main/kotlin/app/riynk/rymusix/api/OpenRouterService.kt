@@ -167,7 +167,7 @@ Output MUST be a JSON array with EXACTLY $lineCount strings."""
                                     addHeader("Authorization", "Bearer ${apiKey.trim()}")
                                 }
                             }.addHeader("Content-Type", "application/json")
-                            .addHeader("HTTP-Referer", "https://github.com/BlazifyGroup/rymusix")
+                            .addHeader("HTTP-Referer", "https://github.com/RymusixGroup/rymusix")
                             .addHeader("X-Title", "rymusix")
                             .post(jsonBody.toString().toRequestBody(JSON))
                             .build()

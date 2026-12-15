@@ -44,7 +44,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.FileProvider
 import app.riynk.rymusix.R
-import app.riynk.rymusix.ui.theme.BlazifyTheme
+import app.riynk.rymusix.ui.theme.RymusixTheme
 import app.riynk.rymusix.utils.CrashHandler
 import java.io.File
 import java.text.SimpleDateFormat
@@ -61,7 +61,7 @@ class CrashActivity : ComponentActivity() {
         
         setContent {
             val darkTheme = isSystemInDarkTheme()
-            BlazifyTheme(darkTheme = darkTheme) {
+            RymusixTheme(darkTheme = darkTheme) {
                 CrashScreen(
                     crashLog = crashLog,
                     onClose = { finishAffinity() },

@@ -51,7 +51,7 @@ internal fun YearVideoDemo(
     val note = painterResource(R.drawable.music_note)
     val share = painterResource(R.drawable.share)
     val year = WrappedConstants.year()
-    val eyebrow = "BLAZIFY · " + stringResource(R.string.wrapped_group_title).uppercase() + " $year"
+    val eyebrow = "RYM-USIX · " + stringResource(R.string.wrapped_group_title).uppercase() + " $year"
     val title = stringResource(R.string.year_video_title)
     val themes =
         listOf(

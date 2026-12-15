@@ -151,7 +151,7 @@ private fun createExportFile(
     filename: String,
 ): File {
     // Create directory if it doesn't exist
-    val exportDir = File(context.getExternalFilesDir(Environment.DIRECTORY_DOCUMENTS), "BlazifyExports")
+    val exportDir = File(context.getExternalFilesDir(Environment.DIRECTORY_DOCUMENTS), "RymusixExports")
     if (!exportDir.exists()) {
         exportDir.mkdirs()
     }
@@ -193,14 +193,14 @@ fun getExportFileUri(
 ): Uri = getFileUri(context, file)
 
 /**
- * Copy a generated export file into the public Documents/BlazifyExports folder using MediaStore (scoped storage).
+ * Copy a generated export file into the public Documents/RymusixExports folder using MediaStore (scoped storage).
  * Returns the Uri to the public copy on success.
  */
 fun saveToPublicDocuments(
     context: Context,
     source: File,
     mimeType: String,
-    subdirectory: String = "BlazifyExports",
+    subdirectory: String = "RymusixExports",
 ): Result<Uri> {
     return try {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {

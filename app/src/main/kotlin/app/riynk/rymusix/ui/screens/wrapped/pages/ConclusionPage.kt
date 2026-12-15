@@ -55,7 +55,7 @@ fun ConclusionPage(
         Spacer(Modifier.height(6.dp))
         Reveal(shown, 600) {
             Text(
-                text = "BLAZIFY · " + stringResource(R.string.wrapped_group_title).uppercase() + " " + WrappedConstants.year(),
+                text = "RYM-USIX · " + stringResource(R.string.wrapped_group_title).uppercase() + " " + WrappedConstants.year(),
                 color = WrappedColors.Accent,
                 fontSize = 13.sp,
                 fontWeight = FontWeight.Bold,

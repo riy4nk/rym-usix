@@ -238,7 +238,7 @@ fun YearVideoDialog(
                             Column(Modifier.fillMaxSize()) {
                                 Spacer(Modifier.height(12.dp))
                                 Text(
-                                    "BLAZIFY · " + stringResource(R.string.wrapped_group_title).uppercase() + " " + WrappedConstants.year(),
+                                    "RYM-USIX · " + stringResource(R.string.wrapped_group_title).uppercase() + " " + WrappedConstants.year(),
                                     color = Amber,
                                     fontSize = 12.sp,
                                     fontWeight = FontWeight.Bold,

@@ -24,7 +24,7 @@ import java.io.File
  * refreshes swap wholesale.
  */
 object PlayerConfigStore {
-    private const val TAG = "Blazify_CipherConfig"
+    private const val TAG = "Rymusix_CipherConfig"
     private const val ASSET_NAME = "player_configs.json"
 
     /**

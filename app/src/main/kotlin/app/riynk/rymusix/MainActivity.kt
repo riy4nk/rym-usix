@@ -231,7 +231,7 @@ import app.riynk.rymusix.ui.theme.RymusixGradientEnd
 import app.riynk.rymusix.ui.theme.RymusixThemeColor
 import app.riynk.rymusix.ui.theme.ColorSaver
 import app.riynk.rymusix.ui.theme.DefaultThemeColor
-import app.riynk.rymusix.ui.theme.BlazifyTheme
+import app.riynk.rymusix.ui.theme.RymusixTheme
 import app.riynk.rymusix.ui.theme.extractThemeColor
 import app.riynk.rymusix.ui.utils.appBarScrollBehavior
 import app.riynk.rymusix.ui.utils.resetHeightOffset
@@ -573,7 +573,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             // No splash of our own: Android's launch screen (the logo on black)
             // covers the real loading, and the app opens straight onto Home.
-            BlazifyApp(
+            RymusixApp(
                 latestVersionName = latestVersionName,
                 onLatestVersionNameChange = { latestVersionName = it },
                 playerConnection = playerConnectionSnapshot,
@@ -599,7 +599,7 @@ class MainActivity : ComponentActivity() {
     @SuppressLint("UnusedMaterial3ScaffoldPaddingParameter")
     @OptIn(ExperimentalMaterial3Api::class)
     @Composable
-    private fun BlazifyApp(
+    private fun RymusixApp(
         latestVersionName: String,
         onLatestVersionNameChange: (String) -> Unit,
         playerConnection: PlayerConnection?,
@@ -824,7 +824,7 @@ class MainActivity : ComponentActivity() {
                 }
         }
 
-        BlazifyTheme(
+        RymusixTheme(
             darkTheme = useDarkTheme,
             pureBlack = pureBlack,
             themeColor = themeColor,
@@ -1429,7 +1429,7 @@ class MainActivity : ComponentActivity() {
                                                         modifier = Modifier.size(20.dp),
                                                     )
                                                     Spacer(Modifier.width(6.dp))
-                                                    Text(stringResource(R.string.blaze_together))
+                                                    Text(stringResource(R.string.rymusix_together))
                                                 }
                                             }
                                             IconButton(onClick = { showAccountDialog = true }) {

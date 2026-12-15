@@ -839,7 +839,7 @@ fun SwipeHint(modifier: Modifier = Modifier) {
 
 /**
  * The cover of the year's playlist, drawn here rather than shipped as a picture: black, faint rings,
- * the amber glyph, BLAZIFY / WRAPPED and the year in amber.
+ * the amber glyph, RYM-USIX / WRAPPED and the year in amber.
  */
 object WrappedCover {
     fun render(
@@ -883,7 +883,7 @@ object WrappedCover {
             textSize = s * 0.05f
             letterSpacing = 0.32f
         }
-        canvas.drawText("BLAZIFY", s * 0.07f + s * 0.135f, s * 0.07f + s * 0.075f, brand)
+        canvas.drawText("RYM-USIX", s * 0.07f + s * 0.135f, s * 0.07f + s * 0.075f, brand)
 
         val word = Paint(Paint.ANTI_ALIAS_FLAG).apply {
             color = android.graphics.Color.WHITE

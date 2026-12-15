@@ -292,14 +292,14 @@ object BetterLyricsClient {
                             }
                         }
                     },
-                    "BlazifyBridge",
+                    "RymusixBridge",
                 )
                 wv.webViewClient = object : WebViewClient() {
                     override fun onPageFinished(view: WebView?, url: String?) {
                         view?.evaluateJavascript(
                             """
                             window.addEventListener('message', function(e) {
-                                try { BlazifyBridge.onMessage(JSON.stringify(e.data)); } catch (err) {}
+                                try { RymusixBridge.onMessage(JSON.stringify(e.data)); } catch (err) {}
                             });
                             """.trimIndent(),
                             null,

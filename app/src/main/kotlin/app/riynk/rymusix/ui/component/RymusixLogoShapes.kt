@@ -10,7 +10,7 @@ package app.riynk.rymusix.ui.component
  * its own: the headband with its outer ear cups, the two inner ear cups, the
  * flame (with the play button cut out of it) and the play button.
  *
- * Traced from drawable-nodpi/blaze_logo.png scaled to 1024 px, so every
+ * Traced from drawable-nodpi/rymusix_logo.png scaled to 1024 px, so every
  * coordinate is in a 1024 × 1024 box. The loader draws the part of it that
  * holds the logo: [VIEW_LEFT], [VIEW_TOP], [VIEW_SIZE].
  */

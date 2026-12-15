@@ -18,7 +18,7 @@ import timber.log.Timber
  * n-parameter transformation (for throttle avoidance / 403 fix).
  */
 object CipherDeobfuscator {
-    private const val TAG = "Blazify_CipherDeobfusc"
+    private const val TAG = "Rymusix_CipherDeobfusc"
 
     lateinit var appContext: Context
         private set

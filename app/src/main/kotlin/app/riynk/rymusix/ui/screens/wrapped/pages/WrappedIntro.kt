@@ -36,7 +36,7 @@ import app.riynk.rymusix.ui.screens.wrapped.components.WrappedPage
 import app.riynk.rymusix.ui.screens.wrapped.components.WrappedSubline
 import kotlinx.coroutines.delay
 
-/** The opening page: the flame, BLAZIFY, the year in fire and WRAPPED. */
+/** The opening page: the flame, RYM-USIX, the year in fire and WRAPPED. */
 @Composable
 fun WrappedIntro(onNext: () -> Unit) {
     var visible by remember { mutableStateOf(false) }

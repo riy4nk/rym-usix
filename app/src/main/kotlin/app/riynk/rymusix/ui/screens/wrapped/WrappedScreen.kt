@@ -266,7 +266,7 @@ fun WrappedScreenContent(startWithVideo: Boolean = false) {
         topBar = {
             TopAppBar(
                 title = {
-                    // The rym-usix stamp on every page: glyph, BLAZIFY WRAPPED and the year.
+                    // The rym-usix stamp on every page: glyph, RYM-USIX WRAPPED and the year.
                     androidx.compose.foundation.layout.Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
                         Icon(
                             painterResource(R.drawable.small_icon),
@@ -275,10 +275,10 @@ fun WrappedScreenContent(startWithVideo: Boolean = false) {
                             modifier = androidx.compose.ui.Modifier.size(22.dp).then(androidx.compose.ui.Modifier.beatScale(0.18f)),
                         )
                         androidx.compose.foundation.layout.Spacer(androidx.compose.ui.Modifier.width(8.dp))
-                        // Two lines, so the year can be big: a small BLAZIFY over "Wrapped 2026".
+                        // Two lines, so the year can be big: a small RYM-USIX over "Wrapped 2026".
                         androidx.compose.foundation.layout.Column {
                             Text(
-                                text = "BLAZIFY",
+                                text = "RYM-USIX",
                                 color = palette.text.copy(alpha = 0.7f),
                                 fontSize = 10.sp,
                                 lineHeight = 11.sp,

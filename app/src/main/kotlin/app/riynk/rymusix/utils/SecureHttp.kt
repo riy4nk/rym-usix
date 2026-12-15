@@ -7,7 +7,7 @@ import java.util.concurrent.TimeUnit
  * A client for the few plain requests that are not made through Ktor.
  *
  * It exists instead of HttpURLConnection on purpose: the extractor library
- * (BlazifyExtractor, inherited from PipePipe) replaces the process-wide default
+ * (RymusixExtractor, inherited from PipePipe) replaces the process-wide default
  * TLS settings of HttpsURLConnection with ones that accept any certificate
  * every time it is initialised, which happens on the first song played. A
  * request made that way afterwards, such as the one carrying the Discord token,

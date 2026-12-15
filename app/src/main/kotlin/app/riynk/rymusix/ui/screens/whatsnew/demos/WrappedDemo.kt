@@ -54,7 +54,7 @@ internal fun WrappedDemo(
         val measurer = rememberTextMeasurer()
         val note = painterResource(R.drawable.music_note)
         val year = WrappedConstants.year()
-        val eyebrow = "BLAZIFY · " + stringResource(R.string.wrapped_group_title).uppercase() + " $year"
+        val eyebrow = "RYM-USIX · " + stringResource(R.string.wrapped_group_title).uppercase() + " $year"
         val number = NumberFormat.getIntegerInstance()
         val minutesLine =
             stringResource(R.string.wrapped_card_minutes, number.format(YEAR_MINUTES)) + " · " +

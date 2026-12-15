@@ -245,7 +245,7 @@ import app.riynk.rymusix.utils.cipher.CipherDeobfuscator
 import app.riynk.rymusix.utils.dataStore
 import app.riynk.rymusix.utils.get
 import app.riynk.rymusix.utils.reportException
-import app.riynk.rymusix.widget.BlazifyWidgetManager
+import app.riynk.rymusix.widget.RymusixWidgetManager
 import app.riynk.rymusix.widget.MusicWidgetReceiver
 import app.riynk.rymusix.widget.PlaylistWidgetReceiver
 import app.riynk.rymusix.ui.utils.resize
@@ -327,7 +327,7 @@ class MusicService :
     lateinit var eqProfileRepository: EQProfileRepository
 
     @Inject
-    lateinit var widgetManager: BlazifyWidgetManager
+    lateinit var widgetManager: RymusixWidgetManager
 
     @Inject
     lateinit var listenTogetherManager: app.riynk.rymusix.listentogether.ListenTogetherManager
