@@ -60,7 +60,6 @@ jobs:
           package_mappings = [
               ("com/blazify/music", "app/riynk/rymusix"),
               ("com/blazify/innertube", "app/riynk/rymusix/innertube"),
-              ("com/blazify/innertube", "app/riynk/rymusix/innertube"),
           ]
           package_files = [
               p for p in root.rglob("*")
@@ -95,6 +94,10 @@ jobs:
                       path.rmdir()
                   except OSError:
                       pass
+
+          widget_file = root / "app/src/main/kotlin/app/riynk/rymusix/widget/BlazifyWidgetManager.kt"
+          if widget_file.exists():
+              widget_file.rename(widget_file.with_name("RymusixWidgetManager.kt"))
 
           # Rename localized branding resource files.
           for path in list(root.rglob("*blazify_strings.xml")):
