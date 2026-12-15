@@ -108,7 +108,9 @@ android {
         applicationId = applicationIdOverride ?: baseApplicationId
         minSdk = 26
         targetSdk = 36
-        versionCode = 2
+        // Release/Beta workflows may override this with the GitHub Actions run number.
+        // Local builds and Debug keep the committed baseline.
+        versionCode = maxOf(2, providers.gradleProperty("versionCode").orElse("2").get().toInt())
         versionName = "1.0.1"
         resValue("string", "app_name", appNameOverride ?: "rymusix")
 
