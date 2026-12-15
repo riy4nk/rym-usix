@@ -1,4 +1,4 @@
-name: Import Blazify source into rymusix-v2
+name: Import Blazify source into rymusix-v3
 
 on:
   push:
@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: blazify-import-rymusix-v2
+  group: blazify-import-rymusix-v3
   cancel-in-progress: false
 
 jobs:
@@ -20,7 +20,7 @@ jobs:
       - name: Checkout destination branch
         uses: actions/checkout@v4
         with:
-          ref: rymusix-v2
+          ref: rymusix-v3
           fetch-depth: 0
 
       - name: Download and replace project files
@@ -37,32 +37,6 @@ jobs:
           test -f "$source_dir/README.md"
           rsync -a --delete --exclude='.git/' "$source_dir/" "$GITHUB_WORKSPACE/"
 
-      - name: Set rymusix project README
-        shell: bash
-        run: |
-          cat > README.md <<'README'
-          # rymusix
-
-          rymusix is a customized distribution based on the upstream
-          [Blazify](https://github.com/rajendra7169/blazify) Android music player.
-
-          ## Upstream and license
-
-          The upstream source is imported from the `main` branch of Blazify.
-          Original license, copyright notices, and attribution files are retained.
-          Blazify is licensed under GNU GPL-3.0; modifications and redistribution
-          must comply with that license and retain required notices.
-
-          ## Development
-
-          - Working branch: `rymusix-v2`
-          - Upstream: https://github.com/rajendra7169/blazify
-          - Commit author and committer: `riy4nk <aryaagusti30@gmail.com>`
-
-          Build instructions and rymusix-specific changes will be documented here
-          as the imported source is customized and validated.
-          README
-
       - name: Commit and push as riy4nk
         shell: bash
         run: |
@@ -78,5 +52,5 @@ jobs:
             echo "Import produced no changes."
             exit 0
           fi
-          git commit -m "chore: import Blazify source for rymusix"
-          git push origin HEAD:refs/heads/rymusix-v2
+          git commit -m "chore: sync Blazify source for rymusix"
+          git push origin HEAD:refs/heads/rymusix-v3
