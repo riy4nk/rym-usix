@@ -176,7 +176,7 @@
     <string name="scrobble_delay_percent">Odstotek zakasnitve beleženja</string>
     <string name="scrobble_delay_minutes">Zakasnitev beleženja v minutah</string>
     <string name="last_fm_send_likes">Pošlji všečke/nevšečke</string>
-    <string name="last_fm_send_likes_description">Dodaj/odstrani pesmi med priljubljenimi na Last.fm, ko jih všečkaš/odvšečkaš v Blazifyu</string>
+    <string name="last_fm_send_likes_description">Dodaj/odstrani pesmi med priljubljenimi na Last.fm, ko jih všečkaš/odvšečkaš v rymusixu</string>
     <string name="lyrics_romanize_chinese">Romaniziraj kitajska besedila</string>
     <string name="edit_playlist_cover_note">Opomba: Vaš račun mora biti povezan s telefonsko številko in preverjen na YouTube Music, da lahko spremenite naslovnico seznama predvajanja.</string>
     <string name="settings_section_player_content">Predvajalnik in vsebina</string>
@@ -305,8 +305,4 @@
     <string name="report_problem_email">Pošlji po e-pošti</string>
     <string name="report_problem_open">Odpri sledilnik težav</string>
     <string name="report_problem_copy">Kopiraj v odložišče</string>
-    <string name="developer_more_apps">Še več mojih aplikacij</string>
-    <string name="developer_app_blazix">Videi brez oglasov, brez povezave in v oknu</string>
-    <string name="developer_app_blazbuds">Upravljaj brezžične slušalke</string>
-    <string name="developer_app_fitevo">Fitnes, prehrana in vadba z UI</string>
 </resources>
