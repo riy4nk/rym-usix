@@ -274,6 +274,10 @@ jobs:
                   updated = updated.replace("Blaze", "Rymusix")
                   updated = updated.replace("blaze", "rymusix")
                   updated = updated.replace("assets/maintainer.svg", "https://avatars.githubusercontent.com/u/353579729?v=4")
+                  updated = updated.replace("https://www.github.com/riy4nk/", "https://github.com/riy4nk")
+                  updated = re.sub(r'<a href=\\?"https://www\\.instagram\\.com/riy4nk\\?">.*?</a>', "", updated)
+                  updated = updated.replace("One developer, Riyank Azis, in Kathmandu, Nepal.", "Maintained by Riyank Azis.")
+                  updated = updated.replace("It is made by one developer, Riyank Azis, in Kathmandu, Nepal.", "It is maintained by Riyank Azis.")
               updated = updated.replace(upstream_token, "https://github.com/rajendra7169/blazify")
               if updated != original:
                   path.write_text(updated, encoding="utf-8")
