@@ -255,6 +255,13 @@ jobs:
               updated = updated.replace("api.github.com/repos/rajendra7169/rym-usix", "api.github.com/repos/riy4nk/rym-usix")
               updated = updated.replace("rajendra7169/rymusix", "riy4nk/rym-usix")
               updated = updated.replace("rajendra7169/rym-usix", "riy4nk/rym-usix")
+              updated = updated.replace("github.com/riy4nk/rymusix-ios", "github.com/riy4nk/rym-usix/releases")
+              updated = updated.replace("github.com/riy4nk/rymusix-desktop", "github.com/riy4nk/rym-usix/releases")
+              updated = updated.replace("github.com/riy4nk/rymusix", "github.com/riy4nk/rym-usix")
+              updated = updated.replace("api.github.com/repos/riy4nk/rymusix", "api.github.com/repos/riy4nk/rym-usix")
+              updated = updated.replace("riy4nk.github.io/rymusix", "riy4nk.github.io/rym-usix")
+              updated = updated.replace("/rymusix/", "/rym-usix/")
+              updated = updated.replace("REPOS = ['rymusix', 'rymusix-desktop', 'rymusix-ios']", "REPOS = ['rym-usix']")
               updated = updated.replace("rajendrapandey.info.np/projects/rymusix", "github.com/riy4nk/rym-usix/releases")
               if docs in path.parents or "website-i18n" in path.parts:
                   updated = updated.replace("Rajendra Pandey", "Riyank Azis")
@@ -333,6 +340,14 @@ jobs:
           test ! -e app/src/main/res/drawable-nodpi/developer_photo.webp
           test ! -e docs/assets/dev.jpg
           test ! -e docs/assets/dev.webp
+          if grep -R -n -E 'BLAZIFY|Blazify|blazify|Rajendra Pandey|rajendra7169|rajendrapandey.info.np|github.com/riy4nk/rymusix|riy4nk.github.io/rymusix' docs website-i18n; then
+            echo "Legacy developer or website identity remains."
+            exit 1
+          fi
+          if grep -n -E 'Rajendra Pandey|rajendra7169|rajendrapandey.info.np|rymusix-ios|rymusix-desktop|github.com/riy4nk/rymusix' app/src/main/kotlin/app/riynk/rymusix/ui/screens/settings/AboutScreen.kt; then
+            echo "Legacy developer identity remains in the app About screen."
+            exit 1
+          fi
 
       - name: Commit and push as riy4nk
         shell: bash
