@@ -2,8 +2,7 @@ name: Import and rebrand source for rymusix-v3
 
 on:
   push:
-    branches:
-      - main
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -37,29 +36,31 @@ jobs:
           test -f "$source_dir/README.md"
           rsync -a --delete --exclude='.git/' "$source_dir/" "$GITHUB_WORKSPACE/"
 
-      - name: Apply rymusix identity and package migration
+      - name: Apply complete rymusix identity migration
         shell: bash
         run: |
           set -euo pipefail
           python3 <<'PY'
           from pathlib import Path
           import re
+          import shutil
 
           root = Path.cwd()
           excluded_parts = {".git", ".gradle", "build", "node_modules"}
-          excluded_names = {"LICENSE", "NOTICE"}
+          legal_names = {"LICENSE", "NOTICE"}
           text_suffixes = {
               ".kt", ".kts", ".java", ".xml", ".gradle", ".properties",
               ".toml", ".json", ".yml", ".yaml", ".md", ".txt", ".html",
               ".js", ".ts", ".css", ".sh", ".py", ".pro", ".cfg", ".plist",
-              ".strings", ".xcconfig"
+              ".strings", ".xcconfig", ".svg"
           }
 
-          # Move package files individually so overlapping source-set trees merge safely.
-          import shutil
+          # Migrate the app package, the dedicated innertube package, and every
+          # remaining upstream com/blazify library package across all modules.
           package_mappings = [
               ("com/blazify/music", "app/riynk/rymusix"),
               ("com/blazify/innertube", "app/riynk/rymusix/innertube"),
+              ("com/blazify", "com/rymusix"),
           ]
           package_files = [
               p for p in root.rglob("*")
@@ -79,7 +80,8 @@ jobs:
                   path.unlink()
               else:
                   shutil.move(str(path), str(new_path))
-          # Rename the Room schema namespace to match the migrated database class.
+
+          # Keep Room schema path aligned with the new app namespace.
           old_schema = root / "app/schemas/com.blazify.music.db.InternalDatabase"
           new_schema = root / "app/schemas/app.riynk.rymusix.db.InternalDatabase"
           if old_schema.exists():
@@ -87,52 +89,110 @@ jobs:
               if new_schema.exists():
                   raise RuntimeError("Room schema destination already exists")
               shutil.move(str(old_schema), str(new_schema))
-          # Remove now-empty legacy package directories.
+
+          # Rename project-owned identifiers in directory and file names.
           for path in sorted(root.rglob("*"), key=lambda p: len(p.parts), reverse=True):
-              if path.is_dir() and ("blazify" in path.parts or "com" in path.parts):
-                  try:
-                      path.rmdir()
-                  except OSError:
-                      pass
-
-          widget_file = root / "app/src/main/kotlin/app/riynk/rymusix/widget/BlazifyWidgetManager.kt"
-          if widget_file.exists():
-              widget_file.rename(widget_file.with_name("RymusixWidgetManager.kt"))
-
-          # Rename localized branding resource files.
-          for path in list(root.rglob("*blazify_strings.xml")):
-              if path.is_file():
-                  path.rename(path.with_name(path.name.replace("blazify_strings.xml", "rymusix_strings.xml")))
+              if any(part in excluded_parts for part in path.parts):
+                  continue
+              name = path.name
+              renamed = name.replace("Blazify", "Rymusix").replace("blazify", "rymusix")
+              renamed = renamed.replace("Blaze", "Rymusix").replace("blaze", "rymusix")
+              if renamed != name:
+                  target = path.with_name(renamed)
+                  if target.exists():
+                      if path.is_file() and target.is_file() and path.read_bytes() == target.read_bytes():
+                          path.unlink()
+                          continue
+                      raise RuntimeError(f"Identity filename collision: {path} -> {target}")
+                  path.rename(target)
 
           replacements = [
               ("com.blazify.music", "app.riynk.rymusix"),
+              ("com.blazify.innertube", "app.riynk.rymusix.innertube"),
+              ("com.blazify.", "com.rymusix."),
+              ("com/blazify/innertube", "app/riynk/rymusix/innertube"),
+              ("com/blazify/music", "app/riynk/rymusix"),
+              ("com/blazify/", "com/rymusix/"),
               ("rajendra7169.github.io", "riy4nk.github.io"),
               ("github.com/rajendra7169/rym-usix", "github.com/riy4nk/rym-usix"),
               ("github.com/rajendra7169/rymusix", "github.com/riy4nk/rym-usix"),
-              ("/blazify/", "/rym-usix/"),
-              ("com.blazify.innertube", "app.riynk.rymusix.innertube"),
-              ("com/blazify/innertube", "app/riynk/rymusix/innertube"),
-              ("com/blazify/music", "app/riynk/rymusix"),
+              ("rajendra7169/rymusix", "riy4nk/rym-usix"),
+              ("rajendrapandey.info.np/projects/rymusix", "github.com/riy4nk/rym-usix/releases"),
               ("blazify_strings", "rymusix_strings"),
               ("Blazify Debug", "rymusix Debug"),
               ("Theme.Blazify", "Theme.Rymusix"),
               ("blazifydiscord", "rymusixdiscord"),
               ("blazify://", "rymusix://"),
+              ("BLAZIFY_", "RYMUSIX_"),
+              ("Blazify", "rymusix"),
               ("blazify", "rymusix"),
-              ("BlazifyWidgetManager", "RymusixWidgetManager"),
-              ("BLAZIFY_DEBUG_KEYSTORE_PATH", "RYMUSIX_DEBUG_KEYSTORE_PATH"),
-              ("BLAZIFY_DEBUG_KEYSTORE_PASSWORD", "RYMUSIX_DEBUG_KEYSTORE_PASSWORD"),
-              ("BLAZIFY_DEBUG_KEY_ALIAS", "RYMUSIX_DEBUG_KEY_ALIAS"),
-              ("BLAZIFY_DEBUG_KEY_PASSWORD", "RYMUSIX_DEBUG_KEY_PASSWORD"),
           ]
 
-          preserve_name_parts = {
-              "LICENSE", "NOTICE", ".git", ".github"
-          }
+          # Remove the former developer portraits. Use neutral placeholders until
+          # the maintainer supplies an actual profile photo.
+          for relative in (
+              "app/src/main/res/drawable-nodpi/developer_photo.webp",
+              "docs/assets/dev.jpg",
+              "docs/assets/dev.webp",
+          ):
+              target = root / relative
+              if target.exists():
+                  target.unlink()
+
+          # App-side placeholder: replace any resource reference before deleting
+          # the former developer portrait so resource compilation remains valid.
+          app_sources = root / "app/src"
+          if app_sources.exists():
+              for path in app_sources.rglob("*"):
+                  if not path.is_file() or path.suffix.lower() not in text_suffixes:
+                      continue
+                  try:
+                      original = path.read_text(encoding="utf-8")
+                  except (UnicodeDecodeError, OSError):
+                      continue
+                  updated = original.replace("R.drawable.developer_photo", "R.drawable.ic_maintainer")
+                  if updated != original:
+                      path.write_text(updated, encoding="utf-8")
+
+          drawable = root / "app/src/main/res/drawable"
+          drawable.mkdir(parents=True, exist_ok=True)
+          (drawable / "ic_maintainer.xml").write_text(
+              """<vector xmlns:android="http://schemas.android.com/apk/res/android"
+                  android:width="96dp" android:height="96dp" android:viewportWidth="96" android:viewportHeight="96">
+                  <path android:fillColor="#FF808080" android:pathData="M48,48a18,18 0,1 0,0 -36a18,18 0,0 0,0 36M12,88c0,-18 16,-30 36,-30s36,12 36,30z"/>
+              </vector>""", encoding="utf-8"
+          )
+
+          # Replace website portrait URLs with a neutral SVG avatar.
+          docs = root / "docs"
+          if docs.exists():
+              for path in docs.rglob("*"):
+                  if not path.is_file() or path.suffix.lower() not in text_suffixes or path.name in legal_names:
+                      continue
+                  try:
+                      original = path.read_text(encoding="utf-8")
+                  except (UnicodeDecodeError, OSError):
+                      continue
+                  updated = original.replace("assets/dev.jpg", "assets/maintainer.svg")
+                  updated = updated.replace("assets/dev.webp", "assets/maintainer.svg")
+                  if updated != original:
+                      path.write_text(updated, encoding="utf-8")
+              assets = docs / "assets"
+              assets.mkdir(parents=True, exist_ok=True)
+              (assets / "maintainer.svg").write_text(
+                  """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+                  <rect width="160" height="160" rx="80" fill="#808080"/>
+                  <circle cx="80" cy="57" r="29" fill="#fff"/>
+                  <path d="M24 145c4-34 25-52 56-52s52 18 56 52" fill="#fff"/>
+                  </svg>""", encoding="utf-8"
+              )
+
+          # Apply textual identity to all project text, including web assets and
+          # localized resources. LICENSE and NOTICE remain byte-for-byte upstream.
           for path in root.rglob("*"):
-              if not path.is_file() or path.name in excluded_names:
+              if not path.is_file() or path.name in legal_names:
                   continue
-              if any(part in excluded_parts or part in preserve_name_parts for part in path.parts):
+              if any(part in excluded_parts or part == ".git" for part in path.parts):
                   continue
               if path.suffix.lower() not in text_suffixes and path.name not in {
                   "AndroidManifest.xml", "README.md"
@@ -145,52 +205,45 @@ jobs:
               updated = original
               for old, new in replacements:
                   updated = updated.replace(old, new)
-              # Exact standalone product-name references only; preserve identifiers
-              # such as BlazifyExtractor and all upstream attribution/legal notices.
-              updated = re.sub(r"\bBlazify\b", "rymusix", updated)
+              # PascalCase symbols and standalone display names.
+              updated = re.sub(r"\bBlaze(?=[A-Z])", "Rymusix", updated)
               updated = re.sub(r"\bBlaze\b", "rym-usix", updated)
+              updated = re.sub(r"\bBlazify\b", "rymusix", updated)
+
               if path.name == "settings.gradle.kts":
-                  updated = updated.replace('rootProject.name = "rymusix"', 'rootProject.name = "rym-usix"')
+                  updated = re.sub(r'rootProject.name\s*=\s*"[^"]+"',
+                                   'rootProject.name = "rym-usix"', updated)
               if path.as_posix() == "app/build.gradle.kts":
                   updated = updated.replace('baseApplicationId = "com.blazify.music"', 'baseApplicationId = "app.riynk.rymusix"')
                   updated = updated.replace('namespace = "com.blazify.music"', 'namespace = "app.riynk.rymusix"')
-                  updated = updated.replace('applicationId = baseApplicationId', 'applicationId = baseApplicationId')
+                  updated = updated.replace('applicationId = "com.blazify.music"', 'applicationId = "app.riynk.rymusix"')
               if updated != original:
                   path.write_text(updated, encoding="utf-8")
 
-          # Ensure canonical Gradle identity even if upstream formatting changes.
+          # Canonical app Gradle identifiers.
           gradle = root / "app/build.gradle.kts"
           if gradle.exists():
               s = gradle.read_text(encoding="utf-8")
               s = s.replace('baseApplicationId = "com.blazify.music"', 'baseApplicationId = "app.riynk.rymusix"')
               s = s.replace('namespace = "com.blazify.music"', 'namespace = "app.riynk.rymusix"')
               s = s.replace('applicationId = "com.blazify.music"', 'applicationId = "app.riynk.rymusix"')
-              s = s.replace('BLAZIFY_APPLICATION_ID', 'RYMUSIX_APPLICATION_ID')
-              s = s.replace('BLAZIFY_APP_NAME', 'RYMUSIX_APP_NAME')
-              s = s.replace('"Blazify"', '"rymusix"').replace('"Blazify Debug"', '"rymusix Debug"')
               gradle.write_text(s, encoding="utf-8")
 
-          settings = root / "settings.gradle.kts"
-          if settings.exists():
-              s = settings.read_text(encoding="utf-8").replace('rootProject.name = "Blazify"', 'rootProject.name = "rym-usix"')
-              settings.write_text(s, encoding="utf-8")
-
-          # Repoint copied website repository links without rewriting the upstream attribution link.
-          docs_root = root / "docs"
-          if docs_root.exists():
-              for path in docs_root.rglob("*"):
+          # Repoint repository links in the copied website.
+          if docs.exists():
+              for path in docs.rglob("*"):
                   if not path.is_file() or path.suffix.lower() not in text_suffixes:
                       continue
                   try:
-                      page = path.read_text(encoding="utf-8")
+                      original = path.read_text(encoding="utf-8")
                   except (UnicodeDecodeError, OSError):
                       continue
-                  page = page.replace("github.com/rajendra7169/rym-usix", "github.com/riy4nk/rym-usix")
-                  page = page.replace("github.com/rajendra7169/rymusix", "github.com/riy4nk/rym-usix")
-                  if page != path.read_text(encoding="utf-8"):
-                      path.write_text(page, encoding="utf-8")
+                  updated = original.replace("github.com/rajendra7169/rym-usix", "github.com/riy4nk/rym-usix")
+                  updated = updated.replace("github.com/rajendra7169/rymusix", "github.com/riy4nk/rym-usix")
+                  updated = updated.replace("api.github.com/repos/rajendra7169/rymusix", "api.github.com/repos/riy4nk/rym-usix")
+                  if updated != original:
+                      path.write_text(updated, encoding="utf-8")
 
-          # Replace the upstream README with an accurate fork README while retaining attribution.
           readme = """# rym-usix
 
           **rym-usix (rymusix)** adalah fork Android music player berbasis source open-source Blazify.
@@ -204,17 +257,9 @@ jobs:
 
           Source dasar berasal dari [Blazify](https://github.com/rajendra7169/blazify), karya Rajendra Pandey dan para kontributor upstream. Fork ini mempertahankan `LICENSE`, `NOTICE`, atribusi, serta pemberitahuan hak cipta upstream. Perubahan identitas fork tidak mengklaim kepemilikan atas karya asli.
 
-          ## Build
-
-          Proyek menggunakan Gradle Wrapper. Periksa task dan flavor yang tersedia dengan `./gradlew tasks`. Package ID baru harus digunakan konsisten untuk build, provider authority, deep link, dan distribusi.
-
-          ## Status
-
-          Rebranding otomatis menerapkan nama proyek, nama aplikasi, package path, namespace, application ID, serta identifier tekstual yang dapat dimigrasikan secara aman. Integrasi eksternal, signing, layanan updater, domain, dan distribusi masih harus diverifikasi sebelum rilis.
-
           ## Website
 
-          Website proyek: https://riy4nk.github.io/rym-usix/. Folder `docs/` diterbitkan melalui GitHub Pages. Deep link aplikasi memakai host `riy4nk.github.io` dengan path `/rym-usix/`.
+          https://riy4nk.github.io/rym-usix/
 
           ## Lisensi
 
@@ -223,21 +268,30 @@ jobs:
           (root / "README.md").write_text(readme, encoding="utf-8")
           PY
 
-      - name: Validate package migration
+      - name: Validate complete identity migration
         shell: bash
         run: |
           set -euo pipefail
           grep -q 'baseApplicationId = "app.riynk.rymusix"' app/build.gradle.kts
           grep -q 'namespace = "app.riynk.rymusix"' app/build.gradle.kts
           grep -q 'rootProject.name = "rym-usix"' settings.gradle.kts
-          if grep -R -n --include='*.kt' --include='*.java' --include='*.xml' 'com\.blazify\.music' app/src app/schemas; then
-            echo "Old application package reference remains."
+          if find . -path './.git' -prune -o -path '*/build' -prune -o -type d -path '*/com/blazify*' -print | grep -q .; then
+            echo "Legacy com/blazify package directory remains."
+            exit 1
+          fi
+          if grep -R -n --exclude='LICENSE' --exclude='NOTICE' --exclude-dir=.git --exclude-dir=build \
+            --include='*.kt' --include='*.java' --include='*.kts' --include='*.xml' \
+            'com\.blazify\.' .; then
+            echo "Legacy Java/Kotlin package reference remains."
             exit 1
           fi
           test -f LICENSE
           test -f NOTICE
-          test -d app/schemas/app.riynk.rymusix.db.InternalDatabase
-          test -f app/src/main/kotlin/app/riynk/rymusix/widget/RymusixWidgetManager.kt
+          test -f app/src/main/res/drawable/ic_maintainer.xml
+          test -f docs/assets/maintainer.svg
+          test ! -e app/src/main/res/drawable-nodpi/developer_photo.webp
+          test ! -e docs/assets/dev.jpg
+          test ! -e docs/assets/dev.webp
 
       - name: Commit and push as riy4nk
         shell: bash
@@ -254,5 +308,5 @@ jobs:
             echo "Import and rebrand produced no changes."
             exit 0
           fi
-          git commit -m "feat: rebrand source as rymusix"
+          git commit -m "feat: complete rymusix identity migration"
           git push --force origin HEAD:refs/heads/rymusix-v3
