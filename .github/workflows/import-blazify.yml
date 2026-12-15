@@ -297,7 +297,19 @@ jobs:
               s = s.replace('https://www.instagram.com/raja.indra7169', 'https://www.instagram.com/riy4nk')
               s = s.replace('https://github.com/riy4nk.png', 'https://avatars.githubusercontent.com/u/353579729?v=4')
               s = s.replace("Rajendra Pandey", "Riyank Azis")
+              s = "\n".join(line for line in s.splitlines() if "DeveloperApps()" not in line) + "\n"
               about.write_text(s, encoding="utf-8")
+
+          # Remove the upstream developer app portfolio, which is not part of rymusix.
+          for relative in (
+              "app/src/main/kotlin/app/riynk/rymusix/ui/component/DeveloperApps.kt",
+              "app/src/main/res/drawable-nodpi/app_blazbuds.png",
+              "app/src/main/res/drawable-nodpi/app_blazix.png",
+              "app/src/main/res/drawable-nodpi/app_fitevo.png",
+          ):
+              candidate = root / relative
+              if candidate.exists():
+                  candidate.unlink()
 
           readme = """# rym-usix
 
@@ -347,6 +359,14 @@ jobs:
           test ! -e app/src/main/res/drawable-nodpi/developer_photo.webp
           test ! -e docs/assets/dev.jpg
           test ! -e docs/assets/dev.webp
+          test ! -e app/src/main/kotlin/app/riynk/rymusix/ui/component/DeveloperApps.kt
+          test ! -e app/src/main/res/drawable-nodpi/app_blazbuds.png
+          test ! -e app/src/main/res/drawable-nodpi/app_blazix.png
+          test ! -e app/src/main/res/drawable-nodpi/app_fitevo.png
+          if grep -R -n 'DeveloperApps()' app/src/main/kotlin; then
+            echo "Upstream developer app portfolio reference remains."
+            exit 1
+          fi
           if grep -R -n -E 'BLAZIFY|Blazify|blazify|Rajendra Pandey|rajendra7169|rajendrapandey.info.np|github.com/riy4nk/rymusix|riy4nk.github.io/rymusix' docs website-i18n; then
             echo "Legacy developer or website identity remains."
             exit 1
