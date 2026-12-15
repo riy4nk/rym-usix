@@ -52,7 +52,7 @@ jobs:
               ".kt", ".kts", ".java", ".xml", ".gradle", ".properties",
               ".toml", ".json", ".yml", ".yaml", ".md", ".txt", ".html",
               ".js", ".ts", ".css", ".sh", ".py", ".pro", ".cfg", ".plist",
-              ".strings", ".xcconfig", ".svg"
+              ".strings", ".xcconfig", ".svg", ".proto"
           }
 
           # Migrate the app package, the dedicated innertube package, and every
@@ -284,7 +284,7 @@ jobs:
             exit 1
           fi
           if grep -R -n --exclude='LICENSE' --exclude='NOTICE' --exclude-dir=.git --exclude-dir=build \
-            --include='*.kt' --include='*.java' --include='*.kts' --include='*.xml' \
+            --include='*.kt' --include='*.java' --include='*.kts' --include='*.xml' --include='*.proto' \\
             'com\.blazify\.' .; then
             echo "Legacy Java/Kotlin package reference remains."
             exit 1
