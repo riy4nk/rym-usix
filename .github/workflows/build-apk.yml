@@ -6,6 +6,25 @@ on:
   pull_request:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      build_type:
+        description: Build type
+        required: true
+        type: choice
+        default: release
+        options:
+          - debug
+          - beta
+          - release
+      flavor:
+        description: Application variant
+        required: true
+        type: choice
+        default: foss
+        options:
+          - foss
+          - gms
+          - izzy
 
 permissions:
   contents: read
@@ -36,7 +55,23 @@ jobs:
             ln -s android-37.0 "$ANDROID_SDK_ROOT/platforms/android-37"
           fi
       - uses: gradle/actions/setup-gradle@v4
-      - name: Restore persistent release keystore
+      - name: Select build target
+        id: target
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_BUILD_TYPE: ${{ inputs.build_type }}
+          INPUT_FLAVOR: ${{ inputs.flavor }}
+        run: |
+          BUILD_TYPE="${INPUT_BUILD_TYPE:-release}"
+          FLAVOR="${INPUT_FLAVOR:-foss}"
+          case "$BUILD_TYPE" in debug|beta|release) ;; *) echo "::error::Invalid build type"; exit 1 ;; esac
+          case "$FLAVOR" in foss|gms|izzy) ;; *) echo "::error::Invalid flavor"; exit 1 ;; esac
+          echo "build_type=$BUILD_TYPE" >> "$GITHUB_OUTPUT"
+          echo "flavor=$FLAVOR" >> "$GITHUB_OUTPUT"
+          echo "gradle_task=:app:assemble${FLAVOR^}${BUILD_TYPE^}" >> "$GITHUB_OUTPUT"
+      - name: Restore persistent signing keystore
+        if: steps.target.outputs.build_type != 'debug'
         env:
           RYMUSIX_RELEASE_KEYSTORE_BASE64: ${{ secrets.RYMUSIX_RELEASE_KEYSTORE_BASE64 }}
         run: |
@@ -47,21 +82,25 @@ jobs:
           mkdir -p app/keystore
           printf '%s' "$RYMUSIX_RELEASE_KEYSTORE_BASE64" | base64 --decode > app/keystore/release.keystore
           test -s app/keystore/release.keystore
-      - name: Build FOSS release APK
+      - name: Build selected APK
         env:
+          BUILD_TYPE: ${{ steps.target.outputs.build_type }}
+          GRADLE_TASK: ${{ steps.target.outputs.gradle_task }}
           STORE_PASSWORD: ${{ secrets.RYMUSIX_RELEASE_STORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.RYMUSIX_RELEASE_KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.RYMUSIX_RELEASE_KEY_PASSWORD }}
         run: |
-          if [ -z "$STORE_PASSWORD" ] || [ -z "$KEY_ALIAS" ] || [ -z "$KEY_PASSWORD" ]; then
-            echo "::error::Add RYMUSIX_RELEASE_STORE_PASSWORD, RYMUSIX_RELEASE_KEY_ALIAS, and RYMUSIX_RELEASE_KEY_PASSWORD to GitHub Actions secrets."
-            exit 1
+          if [ "$BUILD_TYPE" != "debug" ]; then
+            if [ -z "$STORE_PASSWORD" ] || [ -z "$KEY_ALIAS" ] || [ -z "$KEY_PASSWORD" ]; then
+              echo "::error::Release signing secrets are incomplete."
+              exit 1
+            fi
           fi
-          ./gradlew :app:assembleFossRelease
-      - name: Upload FOSS release APK
+          ./gradlew "$GRADLE_TASK"
+      - name: Upload selected APK
         uses: actions/upload-artifact@v4
         with:
-          name: rym-usix-foss-release-apk
-          path: app/build/outputs/apk/foss/release/*.apk
+          name: rym-usix-${{ steps.target.outputs.flavor }}-${{ steps.target.outputs.build_type }}-apk
+          path: app/build/outputs/apk/${{ steps.target.outputs.flavor }}/${{ steps.target.outputs.build_type }}/*.apk
           if-no-files-found: error
           retention-days: 14
