@@ -63,7 +63,7 @@ enum class Festival(
             LocalDate.of(2027, 12, 24)..LocalDate.of(2027, 12, 26),
         ),
         notIn = setOf(
-            "CN", "JP", "TW", "TH", "VN", "KH", "LA", "MN", "BT", "MV", "AF", "IR", "SA", "AE", "QA",
+            "CN", "JP", "TW", "TH", "VN", "KH", "LA", "MN", "BT", "MV", "AF", "IR", "SA", "AE", "QA", "ID",
             "KW", "BH", "OM", "YE", "TR", "IL", "LY", "MA", "TN", "MR", "SO", "DZ", "KP",
             // Orthodox Christmas on 7 January, with no holiday on 25 December: New Year shows there.
             "RU", "RS", "ME", "MK", "GE", "AM", "KZ", "KG", "UZ", "TJ", "TM", "AZ", "EG", "ET", "ER",
