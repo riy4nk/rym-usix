@@ -6,7 +6,6 @@
 
 package app.riynk.rymusix.ui.screens.settings
 
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -46,7 +45,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.painterResource
@@ -74,6 +72,7 @@ import app.riynk.rymusix.constants.UseLoginForBrowse
 import app.riynk.rymusix.constants.VisitorDataKey
 import app.riynk.rymusix.constants.YtmSyncKey
 import app.riynk.rymusix.ui.component.DefaultDialog
+import app.riynk.rymusix.ui.component.DeveloperAvatar
 import app.riynk.rymusix.ui.component.InfoLabel
 import app.riynk.rymusix.ui.component.Material3SettingsGroup
 import app.riynk.rymusix.ui.component.Material3SettingsItem
@@ -484,14 +483,7 @@ fun AccountSettings(
                 .clickable { showDeveloperDialog = true }
                 .padding(horizontal = 12.dp, vertical = 10.dp),
         ) {
-            Image(
-                painter = painterResource(R.drawable.ic_maintainer),
-                contentDescription = null,
-                contentScale = ContentScale.Crop,
-                modifier = Modifier
-                    .size(40.dp)
-                    .clip(CircleShape),
-            )
+            DeveloperAvatar(size = 40.dp)
 
             Spacer(Modifier.width(12.dp))
 
@@ -545,14 +537,7 @@ fun AccountSettings(
             onDismiss = { showDeveloperDialog = false },
             modifier = Modifier.verticalScroll(rememberScrollState()),
         ) {
-            Image(
-                painter = painterResource(R.drawable.ic_maintainer),
-                contentDescription = null,
-                contentScale = ContentScale.Crop,
-                modifier = Modifier
-                    .size(96.dp)
-                    .clip(CircleShape),
-            )
+            DeveloperAvatar(size = 96.dp)
 
             Spacer(Modifier.height(12.dp))
 
