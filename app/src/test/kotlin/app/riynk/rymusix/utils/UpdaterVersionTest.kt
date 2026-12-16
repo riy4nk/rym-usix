@@ -25,6 +25,13 @@ class UpdaterVersionTest {
     }
 
     @Test
+    fun uppercaseVPrefixIsNormalizedLikeLowercaseV() {
+        assertEquals(0, Updater.compareVersions("V1.0.1", "v1.0.1"))
+        assertTrue(Updater.isUpdateAvailable("1.0.1", "V1.0.2"))
+        assertEquals(0, Updater.compareVersions("V1.0.2-beta.1", "v1.0.2-beta.1"))
+    }
+
+    @Test
     fun aBetaSortsBetweenTheReleaseBeforeItAndTheOneItLeadsTo() {
         assertEquals(1, Updater.compareVersions("9.14.1-beta.1", "9.14.0"))
         assertEquals(-1, Updater.compareVersions("9.14.1-beta.1", "9.14.1"))
