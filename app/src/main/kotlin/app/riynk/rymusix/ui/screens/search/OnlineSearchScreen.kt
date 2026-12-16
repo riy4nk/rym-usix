@@ -161,10 +161,14 @@ fun OnlineSearchScreen(
     // and the rest behind "All genres" rather than a page of languages nobody
     // here has played.
     val moodTiles =
-        remember(moods, genreTitles) { moods.filter { it.title !in genreTitles } }
+        remember(moods, genreTitles) {
+            moods.distinctBy { it.endpoint.browseId to it.endpoint.params }
+                .filter { it.title !in genreTitles }
+        }
     val genreTiles =
         remember(moods, genreScores, genreTitles) {
-            moods.withIndex()
+            moods.distinctBy { it.endpoint.browseId to it.endpoint.params }
+                .withIndex()
                 .filter { it.value.title in genreTitles }
                 .sortedWith(
                     compareByDescending<IndexedValue<MoodAndGenres.Item>> { genreScores[it.value.title] ?: 0.0 }
@@ -529,7 +533,7 @@ fun OnlineSearchScreen(
             }
             items(
                 items = moodTiles.chunked(2),
-                key = { row -> "browse_${row.first().title}" },
+                key = { row -> "mood_${row.first().endpoint.browseId}_${row.first().endpoint.params}" },
             ) { row ->
                 BrowseTileRow(
                     row = row,
@@ -558,7 +562,7 @@ fun OnlineSearchScreen(
                 }
                 items(
                     items = genreTiles.take(genresShown).chunked(2),
-                    key = { row -> "genre_${row.first().title}" },
+                    key = { row -> "genre_${row.first().endpoint.browseId}_${row.first().endpoint.params}" },
                 ) { row ->
                     BrowseTileRow(
                         row = row,
