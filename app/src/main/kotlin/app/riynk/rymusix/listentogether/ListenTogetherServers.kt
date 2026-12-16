@@ -17,22 +17,22 @@ data class ListenTogetherServer(
     val operator: String
 )
 
-// Temporarily use Blazify's hosted Listen Together server as the default.
-// The Meowery remains available as an alternative server.
+// Prefer The Meowery: its Metroserver endpoint uses the Metrolist Listen Together
+// protocol. Keep Blazify as a fallback/alternative server.
 object ListenTogetherServers {
     private const val ServersJson = """
         [
-          {
-            "name": "Blazify",
-            "url": "wss://blazify-together.onrender.com/ws",
-            "location": "Singapore",
-            "operator": "Rajendra Pandey"
-          },
           {
             "name": "The Meowery",
             "url": "wss://metroserverx.meowery.eu/ws",
             "location": "Poland",
             "operator": "Nyx"
+          },
+          {
+            "name": "Blazify",
+            "url": "wss://blazify-together.onrender.com/ws",
+            "location": "Singapore",
+            "operator": "Rajendra Pandey"
           }
         ]
     """
