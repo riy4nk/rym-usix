@@ -17,8 +17,6 @@ data class ListenTogetherServer(
     val operator: String
 )
 
-// Prefer The Meowery: its Metroserver endpoint uses the Metrolist Listen Together
-// protocol. Keep Blazify as a fallback/alternative server.
 object ListenTogetherServers {
     private const val ServersJson = """
         [
@@ -27,12 +25,6 @@ object ListenTogetherServers {
             "url": "wss://metroserverx.meowery.eu/ws",
             "location": "Poland",
             "operator": "Nyx"
-          },
-          {
-            "name": "Blazify",
-            "url": "wss://blazify-together.onrender.com/ws",
-            "location": "Singapore",
-            "operator": "Rajendra Pandey"
           }
         ]
     """
