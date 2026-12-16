@@ -230,7 +230,9 @@ fun RymusixHomeHeader(
         ) {
             // Her full size on any ordinary phone. On a very narrow screen she shrinks with the
             // card, or she would cover all of it and the name and buttons with it.
-            val photoWidth = minOf(200.dp, maxWidth * 0.62f)
+            // Use the high-resolution square cat master without cropping it.
+            // A slightly shorter frame keeps the illustration lower in the greeting card.
+            val photoWidth = minOf(190.dp, maxWidth * 0.58f)
             val photoHeight = photoWidth * 1.2f
             // Where the photo begins. Words that reach it go behind her and fade out.
             val photoLeft = maxWidth - photoWidth
@@ -266,15 +268,14 @@ fun RymusixHomeHeader(
                     if (isDark) R.drawable.rymusix_home_dark else R.drawable.rymusix_home_light,
                 ),
                 contentDescription = null,
-                contentScale = ContentScale.Crop,
+                contentScale = ContentScale.Fit,
                 modifier = Modifier
                     .align(Alignment.BottomEnd)
                     .requiredWidth(photoWidth)
                     .requiredHeight(photoHeight)
                     // requiredHeight overflows evenly, top and bottom;
                     // shift up so the bottom edge sits flush with the card
-                    .offset(y = (160.dp - photoHeight) / 2)
-                    .clip(RoundedCornerShape(12.dp)),
+                    .offset(y = (160.dp - photoHeight) / 2),
             )
 
             // The buttons come last, in front of her. They are laid out as a copy of the
