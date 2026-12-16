@@ -79,7 +79,7 @@ class OnlineSearchSuggestionViewModel
                     // The same mood appears under more than one section — "Commute"
                     // sits in both moods and activities — and a grid with it in
                     // twice looks like a bug.
-                    moods.value = sections.flatMap { it.items }.distinctBy { it.title }
+                    moods.value = sections.flatMap { it.items }.distinctBy { it.endpoint.browseId to it.endpoint.params }
                     // The listener's genres first, learned from their history; the
                     // tiles shown get their covers, and a few more are read for the
                     // taste at the same time.
