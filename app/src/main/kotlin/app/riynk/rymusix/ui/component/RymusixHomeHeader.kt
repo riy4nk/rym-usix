@@ -230,10 +230,10 @@ fun RymusixHomeHeader(
         ) {
             // Her full size on any ordinary phone. On a very narrow screen she shrinks with the
             // card, or she would cover all of it and the name and buttons with it.
-            // Keep the portrait closer to the card instead of letting it dominate
-            // the header row. Fit preserves the existing artwork without cropping it.
-            val photoWidth = minOf(190.dp, maxWidth * 0.58f)
-            val photoHeight = photoWidth
+            // Match Blazify's hero proportions: a portrait image sits bottom-aligned
+            // with the card and extends upward, keeping the cat visually lower.
+            val photoWidth = minOf(200.dp, maxWidth * 0.62f)
+            val photoHeight = photoWidth * 1.2f
             // Where the photo begins. Words that reach it go behind her and fade out.
             val photoLeft = maxWidth - photoWidth
             val greeting = stringResource(greetingRes())
