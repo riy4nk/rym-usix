@@ -484,10 +484,13 @@ fun AccountSettings(
                 .clickable { showDeveloperDialog = true }
                 .padding(horizontal = 12.dp, vertical = 10.dp),
         ) {
-            Image(
-                painter = painterResource(R.drawable.ic_maintainer),
-                contentDescription = null,
+            AsyncImage(
+                model = "https://github.com/riy4nk.png",
+                contentDescription = "riynk azis",
                 contentScale = ContentScale.Crop,
+                placeholder = painterResource(R.drawable.ic_maintainer),
+                fallback = painterResource(R.drawable.ic_maintainer),
+                error = painterResource(R.drawable.ic_maintainer),
                 modifier = Modifier
                     .size(40.dp)
                     .clip(CircleShape),
@@ -545,10 +548,13 @@ fun AccountSettings(
             onDismiss = { showDeveloperDialog = false },
             modifier = Modifier.verticalScroll(rememberScrollState()),
         ) {
-            Image(
-                painter = painterResource(R.drawable.ic_maintainer),
-                contentDescription = null,
+            AsyncImage(
+                model = "https://github.com/riy4nk.png",
+                contentDescription = "riynk azis",
                 contentScale = ContentScale.Crop,
+                placeholder = painterResource(R.drawable.ic_maintainer),
+                fallback = painterResource(R.drawable.ic_maintainer),
+                error = painterResource(R.drawable.ic_maintainer),
                 modifier = Modifier
                     .size(96.dp)
                     .clip(CircleShape),
