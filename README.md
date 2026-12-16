@@ -6,6 +6,7 @@
 - **Repository:** `riy4nk/rym-usix`
 - **Package / namespace:** `app.riynk.rymusix`
 - **Pemelihara:** [riy4nk](https://github.com/riy4nk)
+- **Website:** [riy4nk.github.io/rym-usix](https://riy4nk.github.io/rym-usix/)
 - **Versi source saat ini:** `1.0.2`
 
 ## Unduhan
@@ -39,7 +40,8 @@ Ketersediaan fitur, latensi, dan sinkronisasi bergantung pada kondisi server pih
 
 Persyaratan dasar:
 
-- JDK 21.
+- Android 8.0 (API 26) atau lebih baru untuk menjalankan aplikasi.
+- JDK 21 untuk membangun dari source.
 - Android SDK yang dapat menyediakan platform compile SDK 37.
 - Git dan koneksi internet untuk mengambil dependensi Gradle.
 
