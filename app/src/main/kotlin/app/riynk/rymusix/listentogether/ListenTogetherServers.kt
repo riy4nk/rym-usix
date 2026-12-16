@@ -25,6 +25,12 @@ object ListenTogetherServers {
             "url": "wss://metroserverx.meowery.eu/ws",
             "location": "Poland",
             "operator": "Nyx"
+          },
+          {
+            "name": "Blazify",
+            "url": "wss://blazify-together.onrender.com/ws",
+            "location": "Singapore",
+            "operator": "Rajendra Pandey"
           }
         ]
     """
