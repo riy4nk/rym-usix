@@ -230,8 +230,10 @@ fun RymusixHomeHeader(
         ) {
             // Her full size on any ordinary phone. On a very narrow screen she shrinks with the
             // card, or she would cover all of it and the name and buttons with it.
-            val photoWidth = minOf(200.dp, maxWidth * 0.62f)
-            val photoHeight = photoWidth * 1.2f
+            // Keep the portrait closer to the card instead of letting it dominate
+            // the header row. Fit preserves the existing artwork without cropping it.
+            val photoWidth = minOf(190.dp, maxWidth * 0.58f)
+            val photoHeight = photoWidth
             // Where the photo begins. Words that reach it go behind her and fade out.
             val photoLeft = maxWidth - photoWidth
             val greeting = stringResource(greetingRes())
@@ -266,7 +268,7 @@ fun RymusixHomeHeader(
                     if (isDark) R.drawable.rymusix_home_dark else R.drawable.rymusix_home_light,
                 ),
                 contentDescription = null,
-                contentScale = ContentScale.Crop,
+                contentScale = ContentScale.Fit,
                 modifier = Modifier
                     .align(Alignment.BottomEnd)
                     .requiredWidth(photoWidth)
