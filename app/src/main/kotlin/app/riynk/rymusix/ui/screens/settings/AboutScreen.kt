@@ -209,7 +209,7 @@ fun AboutScreen(
                     lineHeight = 22.sp,
                 )
 
-                // Voluntary developer support via the developer's verified QRIS image.
+                // Voluntary developer support. Render the QRIS locally at high resolution.
                 ElevatedCard(
                     modifier = Modifier.fillMaxWidth(),
                     shape = RoundedCornerShape(24.dp),
@@ -219,14 +219,14 @@ fun AboutScreen(
                         horizontalAlignment = Alignment.CenterHorizontally,
                     ) {
                         Text(
-                            text = "Support RYM Usix",
+                            text = "Dukung RYM Usix",
                             style = MaterialTheme.typography.titleLarge,
                             fontWeight = FontWeight.Bold,
                             color = MaterialTheme.colorScheme.onSurface,
                         )
                         Spacer(Modifier.height(6.dp))
                         Text(
-                            text = "Suka dengan RYM Usix? Kamu bisa mendukung pengembang secara sukarela melalui QRIS.",
+                            text = "Suka dengan RYM Usix? Kamu bisa mendukung pengembang secara sukarela.",
                             style = MaterialTheme.typography.bodyMedium,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                             textAlign = TextAlign.Center,
@@ -242,21 +242,36 @@ fun AboutScreen(
                                 }
                             }
                         }
-                        Image(
-                            bitmap = qrBitmap.asImageBitmap(),
-                            contentDescription = "QRIS Sawer Developer atas nama Riyank Azis",
-                            modifier = Modifier.size(240.dp).clip(RoundedCornerShape(12.dp)),
-                        )
-                        Spacer(Modifier.height(8.dp))
+                        Surface(
+                            shape = RoundedCornerShape(20.dp),
+                            color = Color.White,
+                            tonalElevation = 2.dp,
+                        ) {
+                            Image(
+                                bitmap = qrBitmap.asImageBitmap(),
+                                contentDescription = "QRIS Sawer Developer atas nama Riyank Azis",
+                                contentScale = ContentScale.Fit,
+                                modifier = Modifier.size(248.dp).padding(8.dp),
+                            )
+                        }
+                        Spacer(Modifier.height(12.dp))
                         Text(
                             text = "QRIS • Riyank Azis",
-                            style = MaterialTheme.typography.labelLarge,
-                            fontWeight = FontWeight.SemiBold,
+                            style = MaterialTheme.typography.titleSmall,
+                            fontWeight = FontWeight.Bold,
                             color = MaterialTheme.colorScheme.primary,
                         )
+                        Spacer(Modifier.height(4.dp))
                         Text(
-                            text = "Donasi bersifat sukarela. Terima kasih atas dukunganmu!",
+                            text = "Pindai kode ini melalui aplikasi pembayaran pilihanmu.",
                             style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            textAlign = TextAlign.Center,
+                        )
+                        Spacer(Modifier.height(4.dp))
+                        Text(
+                            text = "Sepenuhnya sukarela. Terima kasih sudah mendukung!",
+                            style = MaterialTheme.typography.labelSmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                             textAlign = TextAlign.Center,
                         )
