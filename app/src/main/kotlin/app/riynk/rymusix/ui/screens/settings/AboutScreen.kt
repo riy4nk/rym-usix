@@ -68,6 +68,7 @@ private const val GITHUB_URL = "https://github.com/riy4nk"
 // The project, not the profile. The social row above is about who made it;
 // this is about the thing itself.
 private const val PROJECT_URL = "https://github.com/riy4nk/rym-usix"
+private const val RELEASES_URL = "https://github.com/riy4nk/rym-usix/releases"
 private const val LICENSE_URL = "https://github.com/riy4nk/rym-usix/blob/main/LICENSE"
 private const val INSTAGRAM_URL = "https://www.instagram.com/riynkk_/"
 private const val GITHUB_AVATAR = "https://github.com/riy4nk.png"
@@ -202,8 +203,58 @@ fun AboutScreen(
                     lineHeight = 22.sp,
                 )
 
-                Spacer(Modifier.height(22.dp))
-
+                Surface(
+                    modifier = Modifier.fillMaxWidth(),
+                    shape = RoundedCornerShape(24.dp),
+                    color = MaterialTheme.colorScheme.surfaceContainer,
+                ) {
+                    Column(modifier = Modifier.padding(20.dp)) {
+                        Text(
+                            text = "App version",
+                            style = MaterialTheme.typography.titleSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                        Spacer(Modifier.height(4.dp))
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.SpaceBetween,
+                        ) {
+                            Text(
+                                text = "v${BuildConfig.VERSION_NAME}",
+                                style = MaterialTheme.typography.headlineSmall,
+                                fontWeight = FontWeight.Bold,
+                                color = MaterialTheme.colorScheme.onSurface,
+                            )
+                            HeroChip("STABLE", MaterialTheme.colorScheme.primary)
+                        }
+                        Text(
+                            text = if (BuildConfig.CAST_AVAILABLE) "Google Cast build" else "FOSS build",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                        if (BuildConfig.UPDATER_AVAILABLE) {
+                            Spacer(Modifier.height(16.dp))
+                            FilledTonalButton(
+                                onClick = { navController.navigate("settings/updater") },
+                                modifier = Modifier.fillMaxWidth(),
+                            ) {
+                                Icon(painterResource(R.drawable.update), contentDescription = null)
+                                Spacer(Modifier.width(8.dp))
+                                Text("Check for updates")
+                            }
+                        }
+                        Spacer(Modifier.height(8.dp))
+                        FilledTonalButton(
+                            onClick = { uriHandler.openUri(RELEASES_URL) },
+                            modifier = Modifier.fillMaxWidth(),
+                        ) {
+                            Icon(painterResource(R.drawable.newspaper), contentDescription = null)
+                            Spacer(Modifier.width(8.dp))
+                            Text("Release notes")
+                        }
+                    }
+                }
 
                 Spacer(Modifier.height(22.dp))
 

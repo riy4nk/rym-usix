@@ -110,8 +110,8 @@ android {
         targetSdk = 36
         // Release/Beta workflows may override this with the GitHub Actions run number.
         // Local builds and Debug keep the committed baseline.
-        versionCode = maxOf(2, providers.gradleProperty("versionCode").orElse("2").get().toInt())
-        versionName = "1.0.1"
+        versionCode = maxOf(3, providers.gradleProperty("versionCode").orElse("3").get().toInt())
+        versionName = "1.0.2"
         resValue("string", "app_name", appNameOverride ?: "rymusix")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
