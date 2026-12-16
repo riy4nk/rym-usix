@@ -4,5 +4,11 @@
     "versionName": "1.0.2",
     "releaseDate": "2026-12-16T00:00:00Z",
     "description": "## rymusix 1.0.2\nPenyegaran tampilan dan persiapan pengujian updater.\n\n## Perubahan\n- Menggunakan font Plus Jakarta Sans pada tipografi utama aplikasi.\n- Menambahkan ringkasan versi, tombol pemeriksaan pembaruan, dan tautan catatan rilis pada halaman About.\n- Memperbaiki normalisasi tag versi agar awalan `v` dan `V` dibaca sama.\n- Memperbarui dokumentasi repository dan informasi Listen Together.\n\n## Catatan\nUntuk menawarkan pembaruan, tag GitHub Release harus lebih tinggi daripada versi aplikasi yang terpasang."
+  },
+  {
+    "tagName": "v1.0.1",
+    "versionName": "1.0.1",
+    "releaseDate": "2026-12-16T00:00:00Z",
+    "description": "## rymusix 1.0.1\nRilis ini mencatat perubahan yang dikerjakan khusus pada repository rymusix. Riwayat rilis aplikasi ini dipisahkan dari riwayat proyek sumbernya.\n\n## Perubahan\n- Pembaruan identitas visual dan aset aplikasi rymusix.\n- Perbaikan tata letak artwork utama agar tetap utuh dan sejajar.\n- Penyesuaian konfigurasi serta aset Android untuk branding rymusix.\n- Penyempurnaan konfigurasi build debug Android.\n\n## Tentang proyek\nrymusix dikembangkan secara independen dari basis kode open-source upstream. Atribusi dan lisensi proyek upstream tetap dipertahankan.\n\n**Kode sumber:** https://github.com/riy4nk/rym-usix"
   }
 ]
