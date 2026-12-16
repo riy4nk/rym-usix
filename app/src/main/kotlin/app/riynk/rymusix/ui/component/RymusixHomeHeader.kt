@@ -266,14 +266,13 @@ fun RymusixHomeHeader(
                     if (isDark) R.drawable.rymusix_home_dark else R.drawable.rymusix_home_light,
                 ),
                 contentDescription = null,
-                contentScale = ContentScale.Crop,
+                contentScale = ContentScale.Fit,
                 modifier = Modifier
                     .align(Alignment.BottomEnd)
                     .requiredWidth(photoWidth)
                     .requiredHeight(photoHeight)
-                    // requiredHeight overflows evenly, top and bottom;
-                    // shift up so the bottom edge sits flush with the card
-                    .offset(y = (160.dp - photoHeight) / 2)
+                    // Bottom alignment already keeps the artwork's lower edge flush
+                    // with the greeting card while allowing the top to overflow.
                     .clip(RoundedCornerShape(12.dp)),
             )
 
