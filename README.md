@@ -27,13 +27,14 @@ Build FOSS adalah pilihan standar untuk instalasi langsung. Build GMS disediakan
 
 ## Listen Together
 
-RYM Usix saat ini menggunakan **The Meowery** sebagai server Listen Together:
+RYM Usix menyediakan **The Meowery** sebagai server default dan **Blazify** sebagai server opsional yang dapat dipilih:
 
-| Server | Alamat WebSocket |
-| --- | --- |
-| The Meowery (default) | `wss://metroserverx.meowery.eu/ws` |
+| Server | Alamat WebSocket | Status |
+| --- | --- | --- |
+| The Meowery | `wss://metroserverx.meowery.eu/ws` | Default |
+| Blazify | `wss://blazify-together.onrender.com/ws` | Opsional |
 
-Ketersediaan fitur, latensi, dan sinkronisasi bergantung pada kondisi server pihak ketiga. Source backend RYM Usix tersedia di [riy4nk/metroserver](https://github.com/riy4nk/metroserver); keberadaan source atau image container tidak berarti server publik selalu aktif.
+Ketersediaan fitur, latensi, dan sinkronisasi bergantung pada kondisi serta kebijakan server pihak ketiga. Source backend RYM Usix tersedia di [riy4nk/metroserver](https://github.com/riy4nk/metroserver); keberadaan source atau image container tidak berarti server publik selalu aktif.
 
 ## Build dari source
 
