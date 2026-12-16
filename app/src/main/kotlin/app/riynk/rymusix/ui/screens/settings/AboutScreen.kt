@@ -42,6 +42,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ColorFilter
 import androidx.compose.ui.graphics.lerp
@@ -54,6 +55,10 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import android.graphics.Bitmap
+import com.google.zxing.BarcodeFormat
+import com.google.zxing.qrcode.QRCodeWriter
+import androidx.compose.runtime.remember
 import androidx.navigation.NavController
 import coil3.compose.AsyncImage
 import app.riynk.rymusix.BuildConfig
@@ -72,6 +77,7 @@ private const val RELEASES_URL = "https://github.com/riy4nk/rym-usix/releases"
 private const val LICENSE_URL = "https://github.com/riy4nk/rym-usix/blob/main/LICENSE"
 private const val INSTAGRAM_URL = "https://www.instagram.com/riynkk_/"
 private const val GITHUB_AVATAR = "https://github.com/riy4nk.png"
+private const val DONATION_QRIS = "00020101021126570011ID.DANA.WWW011893600915399583356202099958335620303UMI51440014ID.CO.QRIS.WWW0215ID10254335779760303UMI5204654053033605802ID5911Riyank azis600461056105927726304EB5B"
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -202,6 +208,62 @@ fun AboutScreen(
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     lineHeight = 22.sp,
                 )
+
+                // Voluntary developer support via the developer's verified QRIS image.
+                ElevatedCard(
+                    modifier = Modifier.fillMaxWidth(),
+                    shape = RoundedCornerShape(24.dp),
+                ) {
+                    Column(
+                        modifier = Modifier.fillMaxWidth().padding(20.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                    ) {
+                        Text(
+                            text = "Support RYM Usix",
+                            style = MaterialTheme.typography.titleLarge,
+                            fontWeight = FontWeight.Bold,
+                            color = MaterialTheme.colorScheme.onSurface,
+                        )
+                        Spacer(Modifier.height(6.dp))
+                        Text(
+                            text = "Suka dengan RYM Usix? Kamu bisa mendukung pengembang secara sukarela melalui QRIS.",
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            textAlign = TextAlign.Center,
+                        )
+                        Spacer(Modifier.height(16.dp))
+                        val qrBitmap = remember {
+                            val matrix = QRCodeWriter().encode(DONATION_QRIS, BarcodeFormat.QR_CODE, 720, 720)
+                            Bitmap.createBitmap(720, 720, Bitmap.Config.ARGB_8888).apply {
+                                for (x in 0 until 720) {
+                                    for (y in 0 until 720) {
+                                        setPixel(x, y, if (matrix[x, y]) android.graphics.Color.BLACK else android.graphics.Color.WHITE)
+                                    }
+                                }
+                            }
+                        }
+                        Image(
+                            bitmap = qrBitmap.asImageBitmap(),
+                            contentDescription = "QRIS Sawer Developer atas nama Riyank Azis",
+                            modifier = Modifier.size(240.dp).clip(RoundedCornerShape(12.dp)),
+                        )
+                        Spacer(Modifier.height(8.dp))
+                        Text(
+                            text = "QRIS • Riyank Azis",
+                            style = MaterialTheme.typography.labelLarge,
+                            fontWeight = FontWeight.SemiBold,
+                            color = MaterialTheme.colorScheme.primary,
+                        )
+                        Text(
+                            text = "Donasi bersifat sukarela. Terima kasih atas dukunganmu!",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            textAlign = TextAlign.Center,
+                        )
+                    }
+                }
+
+                Spacer(Modifier.height(16.dp))
 
                 Surface(
                     modifier = Modifier.fillMaxWidth(),
