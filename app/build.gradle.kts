@@ -253,7 +253,12 @@ android {
             // rather than fall back. A keystore you have no credentials for is
             // the same situation as not having one.
             signingConfig =
-                if (file("keystore/release.keystore").exists() && releaseStorePassword != null) {
+                if (
+                    file("keystore/release.keystore").exists() &&
+                    releaseStorePassword != null &&
+                    releaseKeyAlias != null &&
+                    releaseKeyPassword != null
+                ) {
                     signingConfigs.getByName("release")
                 } else {
                     signingConfigs.getByName("debug")
