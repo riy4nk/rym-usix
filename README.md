@@ -7,7 +7,7 @@
 - **Package / namespace:** `app.riynk.rymusix`
 - **Pemelihara:** [riy4nk](https://github.com/riy4nk)
 - **Website:** [riy4nk.github.io/rym-usix](https://riy4nk.github.io/rym-usix/)
-- **Versi source saat ini:** `1.0.2`
+- **Versi source saat ini:** `1.1.0`
 
 ## Unduhan
 
@@ -68,7 +68,7 @@ Versi aplikasi ditentukan di `app/build.gradle.kts`:
 - `versionName` adalah versi yang ditampilkan kepada pengguna.
 - `versionCode` adalah angka internal Android dan harus selalu dinaikkan.
 
-Updater membaca tag GitHub Release, misalnya `v1.0.2`. Tag rilis harus lebih tinggi daripada versi yang sedang terpasang agar aplikasi menawarkan pembaruan.
+Updater membaca tag GitHub Release, misalnya `v1.1.0`. Tag rilis harus lebih tinggi daripada versi yang sedang terpasang agar aplikasi menawarkan pembaruan.
 
 ## Source dan atribusi
 
