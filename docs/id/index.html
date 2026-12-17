@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>rymusix: Pemutar Musik Gratis dan Klien YouTube Music | Unduh</title>
-<meta name="description" content="Unduh rymusix, pemutar musik gratis dan open source sekaligus klien YouTube Music untuk Android, iPhone, Windows, dan Linux. Unduhan offline, lirik sinkron, dan equalizer.">
+<title>rymusix untuk Android | Pemutar Musik Gratis</title>
+<meta name="description" content="Unduh rymusix untuk Android, pemutar musik gratis dan open source sekaligus klien YouTube Music dengan lirik sinkron, pemutaran offline, dan equalizer.">
 <meta name="keywords" content="open source music player android, youtube music alternative, spotify alternative android, ad free music player, free music player no ads, offline music player android, foss music player, synced lyrics app, innertune alternative, metrolist">
 <!-- 64px, not the 512px logo. A browser fetches the icon early and at high
      priority, so the old one spent 82KB of a slow connection on something
@@ -39,7 +39,7 @@
 <meta property="og:url" content="https://riy4nk.github.io/rym-usix/id/">
 <meta property="og:site_name" content="rymusix">
 <meta property="og:title" content="rymusix | Putar. Rasakan. Nyalakan.">
-<meta property="og:description" content="Pemutar musik gratis dan open source sekaligus klien YouTube Music untuk Android, iPhone, Windows, dan Linux. Lirik yang tersinkron kata demi kata, equalizer sepuluh band, dan tanpa iklan atau pelacakan dari aplikasinya sendiri.">
+<meta property="og:description" content="Pemutar musik Android gratis dan open source sekaligus klien YouTube Music dengan lirik sinkron, pemutaran offline, dan equalizer.">
 <meta property="og:image" content="https://riy4nk.github.io/rym-usix/assets/share-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -47,7 +47,7 @@
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="rymusix | Putar. Rasakan. Nyalakan.">
-<meta name="twitter:description" content="Pemutar musik gratis dan open source sekaligus klien YouTube Music untuk Android, iPhone, Windows, dan Linux. Lirik sinkron, equalizer, tanpa iklan atau pelacakan dari aplikasinya sendiri.">
+<meta name="twitter:description" content="Pemutar musik Android gratis dan open source dengan lirik sinkron dan equalizer.">
 <meta name="twitter:image" content="https://riy4nk.github.io/rym-usix/assets/share-card.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -895,8 +895,8 @@ footer{border-top:1px solid var(--line);padding:56px 0 104px;position:relative;z
       "name": "rymusix",
       "applicationCategory": "MultimediaApplication",
       "applicationSubCategory": "Music Player",
-      "operatingSystem": "Android 8.0+, Windows, Linux, iOS",
-      "softwareVersion": "9.21.0",
+      "operatingSystem": "Android 8.0+",
+      "softwareVersion": "1.0.2",
       "url": "https://riy4nk.github.io/rym-usix/",
       "downloadUrl": "https://github.com/riy4nk/rym-usix/releases/latest",
       "installUrl": "https://github.com/riy4nk/rym-usix/releases/latest",
@@ -905,7 +905,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 104px;position:relative;z
       "image": "https://riy4nk.github.io/rym-usix/assets/logo-512.png",
       "license": "https://www.gnu.org/licenses/gpl-3.0.html",
       "isAccessibleForFree": true,
-      "description": "A free, open-source music player and YouTube Music client for Android, iPhone, Windows and Linux, with word-by-word synced lyrics and a ten-band equalizer. No advertising or tracking of its own, and no account required.",
+      "description": "A free, open-source Android music player and YouTube Music client with synced lyrics, offline playback and an equalizer.",
       "featureList": [
         "Word-by-word synced lyrics",
         "Ten-band equalizer with 13 presets",
@@ -961,7 +961,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 104px;position:relative;z
           "name": "Which rymusix APK should I download, and are both safe?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Take rymusix-gms.apk, the everyday build, which can also cast to a television. On a phone without Google services, take rymusix.apk, the same app without casting. Both are built from the same public source code and both are safe. Download them only from the official website, the GitHub releases page or F-Droid; APK mirror sites often carry an old version."
+            "text": "Rilis stabil saat ini diterbitkan dengan nama file app-foss-release.apk. Gunakan APK yang terlampir pada GitHub Release resmi terbaru."
           }
         },
         {
@@ -1030,6 +1030,10 @@ footer{border-top:1px solid var(--line);padding:56px 0 104px;position:relative;z
   ]
 }
 </script>
+<style>
+/* RYM Usix currently publishes the Android app only. */
+.plat > .card:not(:first-child), #compare, #roadmap { display: none !important; }
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -1167,7 +1171,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 104px;position:relative;z
       <div><svg class="ic"><use href="#i-account"/></svg> Sign in with Google</div>
       <div><svg class="ic"><use href="#i-bgplay"/></svg> Background playback</div>
       <div><svg class="ic"><use href="#i-down"/></svg> Offline downloads</div>
-      <div><svg class="ic"><use href="#i-devices"/></svg> Phone and desktop</div>
+      <div><svg class="ic"><use href="#i-devices"/></svg> Android</div>
       <div><svg class="ic"><use href="#i-code"/></svg> Free and open source</div>
     </div>
   </div>
@@ -1175,8 +1179,8 @@ footer{border-top:1px solid var(--line);padding:56px 0 104px;position:relative;z
 
 <section id="get">
   <div class="shell">
-    <h2 class="title rise">Di mana pun <em>Anda mendengarkan</em></h2>
-    <p class="lede rise">Satu pemutar, dibuat secara native untuk setiap tempat Anda memakainya. Pilih punya Anda.</p>
+    <h2 class="title rise">Dibuat untuk <em>Android</em></h2>
+    <p class="lede rise">Unduh aplikasi resmi Android dari halaman GitHub Releases RYM Usix.</p>
 
     <div class="plat">
       <article class="card rise">
@@ -1185,7 +1189,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 104px;position:relative;z
 <path fill="url(#gflame)" d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.14-.52.38.38 0 0 0-.52.14l-1.86 3.23a11.5 11.5 0 0 0-9.84 0L5.22 5.92a.38.38 0 0 0-.52-.14.38.38 0 0 0-.14.52L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
         <button class="howto" type="button" data-guide="android"><svg class="ic" aria-hidden="true"><use href="#i-help"/></svg>How to install</button>
         <h3>Android</h3>
-        <div class="ver" id="verAndroid">Versi 9.21.0 · 17 MB · Android 8+</div>
+        <div class="ver" id="verAndroid">Versi 1.0.2 · Android 8+</div>
         <p>Unduh APK rymusix: streaming, lirik sinkron, equalizer, Android Auto, dan widget layar utama.</p>
         <button class="dl" type="button" data-pick="android">Unduh APK</button>
         <a id="dlAndroidCast" hidden href="https://github.com/riy4nk/rym-usix/releases/latest"></a>
@@ -1344,13 +1348,12 @@ footer{border-top:1px solid var(--line);padding:56px 0 104px;position:relative;z
 
       <details class="rise"><summary>APK mana yang harus saya unduh, dan apakah keduanya aman?</summary>
         <p>Ambil <b>rymusix-gms.apk</b>, versi sehari-hari yang juga bisa mentransmisikan ke televisi. Di ponsel tanpa layanan Google (tanpa Google, LineageOS, Huawei), ambil <b>rymusix.apk</b>: aplikasi yang sama tanpa transmisi ke TV.</p>
-        <p>Keduanya dibuat dari kode sumber publik yang sama, dan keduanya aman. Unduh hanya dari halaman ini, <a href="https://github.com/riy4nk/rym-usix/releases/latest">halaman rilis</a>, atau <a href="https://f-droid.org/packages/app.riynk.rymusix/" rel="noopener">F-Droid</a>. Situs cermin APK sering menyimpan versi lama.</p></details>
+        <p>Keduanya dibuat dari kode sumber publik yang sama, dan keduanya aman. Unduh APK hanya dari website ini atau <a href="https://github.com/riy4nk/rym-usix/releases/latest">halaman GitHub Releases resmi</a>.</p></details>
 
       <details class="rise"><summary>Apakah rymusix sudah dihapus?</summary>
-        <p>Tidak. rymusix masih aktif dan mendapat versi baru kira-kira setiap dua minggu. Setiap rilis tetap ada di halaman rilis dan di F-Droid, dan aplikasinya sendiri memberi tahu Anda saat ada versi baru.</p></details>
+        <p>Tidak. Versi stabil terbaru ditampilkan di halaman GitHub Releases. Catatan rilis dan unduhan APK tersedia di sana.</p></details>
 
-      <details class="rise"><summary>Apakah rymusix ada di iPhone?</summary>
-        <p>Ya. Versi iPhone dipasang sebagai file IPA, karena App Store tidak mengizinkan aplikasi seperti ini. Halaman <a href="iphone/">rymusix di iPhone</a> menjelaskan caranya langkah demi langkah, dengan video.</p></details>
+      
 
       <details class="rise"><summary>Bagaimana cara mengimpor playlist dari file CSV?</summary>
         <p>Buka <b>Pustaka › Playlist</b>, ketuk tombol tambah, lalu pilih <b>Impor playlist CSV</b> (juga ada di Pengaturan › Pencadangan dan Pemulihan). Pilih filenya, tentukan kolom mana yang berisi judul lagu dan artis, lalu ketuk Lanjutkan.</p>
